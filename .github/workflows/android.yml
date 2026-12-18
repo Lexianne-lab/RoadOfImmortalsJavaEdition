@@ -11,6 +11,9 @@ jobs:
         with: { gradle-version: "8.7" }
       - run: unzip -o '*.zip' -d project
       - run: mkdir -p project/app/src/main/assets/players && cp -r players/. project/app/src/main/assets/players/ 2>/dev/null || true
+      - run: mkdir -p project/app/src/main/assets/ui && cp -r assets/ui/. project/app/src/main/assets/ui/ 2>/dev/null || true
+      - run: mkdir -p project/app/src/main/assets/audio && cp -r audio/. project/app/src/main/assets/audio/ 2>/dev/null || true
+      - run: find project/app/src/main/assets \( -name 'README*' -o -name '*.md' -o -name 'CREDITS*' -o -name '.gitkeep' \) -delete
       - run: gradle -p project assembleDebug
       - uses: actions/upload-artifact@v4
         with: { name: apk, path: project/app/build/outputs/apk/debug/app-debug.apk }
