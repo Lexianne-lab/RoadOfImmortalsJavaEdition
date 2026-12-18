@@ -18,11 +18,7 @@ All generated from scratch for this project with a Python synth script (no sampl
 
 | File | Used for |
 |---|---|
-| sfx_shout.ogg | Crowd "HEY!" on each SR/SSR clue and on good plays |
-| sfx_cheer.ogg | Crowd roar + applause on SR/SSR reveal, game wins, victory |
-| sfx_clap.ogg | Applause after reveals, recycler |
-| sfx_aww.ogg | Crowd groan on lost games and defeat |
-| sfx_hit.ogg | Clash on every play in a match |
-| sfx_boom.ogg | Heavy impact on bad plays and SSR reveal |
+| sfx_hit.ogg | Sword clash on every play in a match |
+| sfx_boom.ogg | Heavy impact: each SR/SSR clue (rising pitch), card reveal, bad plays, game and series results, recycler |
 | sfx_whoosh.ogg | Pack and match start |
-| sfx_chant.ogg | Looping stadium stomp-stomp-clap chant during matches |
+| sfx_chant.ogg | Looping stadium stomp drum during matches |
