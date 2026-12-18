@@ -1,6 +1,6 @@
 # UI assets
 
-`assets/ui/` is copied into the app (`assets/ui/`) at build time.
+Everything in `assets/` is copied into the app at build time (`assets/ui`, `assets/fonts`).
 
 - `crown.png`: ROI crown mark (white on transparent), used in the top bar, card watermark.
 - `splash.jpg`: portrait splash / loading art.

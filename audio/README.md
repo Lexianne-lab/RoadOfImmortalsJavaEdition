@@ -8,4 +8,6 @@ Only add tracks you are allowed to ship: your own, or ones with a clear open lic
 
 | File | Title | Author | License |
 |---|---|---|---|
-| bgm_main.ogg | ROI Main Theme (placeholder) | Procedurally generated for this project | CC0 |
+| 01_run_away_feat_kianna.m4a | Run Away (feat. Kianna) | TODO: artist | TODO: license / source link |
+| 02_no_complaints.m4a | No Complaints | TODO: artist | TODO: license / source link |
+| 03_spring_break.m4a | Spring Break | TODO: artist | TODO: license / source link |
