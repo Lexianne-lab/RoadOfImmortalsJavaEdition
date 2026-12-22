@@ -27,6 +27,7 @@ You run an esports club. Pull player cards, build a Main Five, out-draft the oth
 <td align="center"><img src="docs/pull.gif" width="270" alt="Opening a rainbow SSR card"><br><b>Pull a rainbow SSR</b></td>
 <td align="center"><img src="docs/match.gif" width="270" alt="A live match on the three-lane map"><br><b>Watch the match live</b></td>
 <td align="center"><img src="docs/draft.jpg" width="270" alt="The hero draft"><br><b>Win the draft</b></td>
+<td align="center"><img src="docs/mvp.jpg" width="270" alt="The series MVP and the stats of the players"><br><b>Crown the MVP</b></td>
 </tr>
 </table>
 </div>
@@ -57,6 +58,7 @@ Two banners, **Balanghai** and **UAAP**. Each has a weekly featured card that ta
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - An SSR is guaranteed within 50 pulls.
 - A duplicate upgrades the first card you got: **+1 OVR and stats** up to OVR 105, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
+- **🏋️ Training:** tap a card in Club and pay diamonds for +1 OVR and stats. A card has 5 levels and stops at OVR 104. Each player trains once a day, and your club 3 times a day.
 - Got separate copies from a trade or an older version? Tap **Merge duplicates** in Club.
 - The fictional UAAP players have 600 different anime faces, all drawn by the game's own code.
 
@@ -92,6 +94,10 @@ Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to B
 
 - They wait in one of every three Collegiate Cup finals, where the prize doubles to 💎 6,000.
 - Your first win unlocks the *Tidebreaker* mission: 💎 5,000 and a Rainbow Ticket.
+
+**⭐ MVP.** Every game and series ends with the MVP's card and the stats of all ten players: takedowns, deaths, assists, kill participation, gold and a rating. Tap a card in Club to see that player's career.
+
+**🔮 Match predictor.** Put 💎 100, 250 or 500 on your own team before a scrim, up to 5 times a day. The game shows your chance and your prize first. Diamonds have no real value and can't be bought or cashed out.
 
 | Strategy | Stronger | Weaker |
 |:--|:-:|:-:|
@@ -133,7 +139,7 @@ Eight teams play a full season, and a new one starts when it ends.
 <table>
 <tr>
 <td align="center"><img src="docs/story.gif" width="230" alt="Two rivals talk at the Green Gate in the rain"><br><b>A visual novel</b></td>
-<td align="center"><img src="docs/story-careers.jpg" width="230" alt="The list of careers"><br><b>One career per role</b></td>
+<td align="center"><img src="docs/story-careers.jpg" width="230" alt="The Story tab with its careers and chapters"><br><b>One career per role</b></td>
 <td align="center"><img src="docs/story-heart.jpg" width="230" alt="A romance scene at four in the morning"><br><b>Optional romance</b></td>
 </tr>
 <tr>
@@ -178,8 +184,8 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
-- Collect **141 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
-- Chase **82 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
+- Collect **146 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
+- Chase **86 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns the profile into a picture you can send to friends.
 
@@ -211,7 +217,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The story moves to Caraga State University with a new script, 44 covers and Rainbow Immortals |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | MVP screen with stats for all ten players, player training, match predictor, save files, and a calmer layout that fits one screen |
+| **[Beta 168](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-168)** | The story moves to Caraga State University with a new script, 44 covers and Rainbow Immortals |
 | **[Beta 164](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-164)** | Story mode with five careers, optional romance and its own tab |
 | **[Beta 157](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-157)** | Duplicates raise OVR, five card stats and stars, AFK diamonds, a new diamond icon, 77 achievements and 50 new collectibles |
 | **[Beta 152](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-152)** | Profile page with match history, trophies and 41 collectibles, and a picture to share |
@@ -249,6 +256,7 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 1. Download the newest `RoadOfImmortals-b….apk` from [Releases](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest).
 2. Open it on your phone and allow installs from unknown apps if Android asks.
 3. For later versions, open **Home** and tap **Updates** in the game. Your save is kept.
+4. Changing phones? Open **Home**, tap **Save file** and export your save. Then import the file on the new phone.
 
 > [!IMPORTANT]
 > Coming from an Alpha or from Beta1 (b122)? Uninstall it first. This erases your save, and you only need to do it once.
@@ -283,10 +291,14 @@ The build is signed with the `ROI_KEYSTORE` secret in **Settings → Secrets and
 - [x] Weekly missions and events
 - [x] Sound effects for the intro and SSR pulls
 - [x] Season mode with a league table and playoffs
-- [ ] MVP stats for every player
-- [ ] Player training
-- [ ] Match predictor
-- [ ] Save export and import
+- [x] MVP stats for every player
+- [x] Player training
+- [x] Match predictor
+- [x] Save export and import
+- [ ] Tutorial for new players
+- [ ] Friend matches on the same Wi-Fi
+- [ ] Team chemistry
+- [ ] Feedback button
 
 ---
 
