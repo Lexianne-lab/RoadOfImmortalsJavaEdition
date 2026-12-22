@@ -175,7 +175,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Duplicates raise OVR, five card stats and stars, AFK diamonds, a new diamond icon, 77 achievements and 50 new collectibles |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A black pause between the two logos in the intro |
+| **[Beta 157](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-157)** | Duplicates raise OVR, five card stats and stars, AFK diamonds, a new diamond icon, 77 achievements and 50 new collectibles |
 | **[Beta 152](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-152)** | Profile page with match history, trophies and 41 collectibles, and a picture to share |
 | **[Beta 149](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-149)** | Immortals League: seasons with a table, play-ins, playoffs, a bracket and a Best of 9 final |
 | **[Beta 146](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-146)** | Update pop-up with the changelog when you open the game online |

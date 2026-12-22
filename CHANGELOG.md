@@ -3,6 +3,7 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Smoother intro: the CSU GaMEE logo fades to black before the Balanghai Esports logo appears.
 - 77 achievements in 232 tiers, for scouting, your club, matches, every mode, the league and daily play. 10 of them are secret.
 - 50 new icons, borders, covers and photos to collect, 91 in total. Achievement points unlock some of them.
 - Progress you already made counts where your save shows it.
