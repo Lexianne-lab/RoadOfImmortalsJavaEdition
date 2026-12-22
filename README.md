@@ -1,154 +1,214 @@
 <div align="center">
 
-<img src="banner.png" alt="Road of Immortals Mobile" width="100%">
+<img src="docs/hero.jpg" alt="Road of Immortals Mobile" width="100%">
 
-# 👑 ROAD OF IMMORTALS MOBILE
+### Scout legends. Win the draft. Take the crown.
 
-### *Row your destiny.*
+[![Latest Beta](https://img.shields.io/github/v/release/Lexianne-lab/RoadOfImmortalsJavaEdition?style=for-the-badge&label=latest&color=8A00C4)](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)
+![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Java](https://img.shields.io/badge/Java-native-C764F5?style=for-the-badge&logo=openjdk&logoColor=white)
+![Free](https://img.shields.io/badge/100%25-free-E8C872?style=for-the-badge)
 
-A gacha esports-manager game for Android. Scout legends, build your Main Five, and fight your way to the crown.
-
-![Platform](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Language](https://img.shields.io/badge/Java-native-C764F5?style=for-the-badge&logo=openjdk&logoColor=white)
-![Status](https://img.shields.io/badge/status-BETA-8A00C4?style=for-the-badge)
-![Build](https://img.shields.io/badge/build-GitHub%20Actions-FFD700?style=for-the-badge&logo=githubactions&logoColor=black)
+**[📲 Download](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** &nbsp;·&nbsp;
+**[✨ Features](#-features)** &nbsp;·&nbsp;
+**[🆕 Beta changes](#-whats-new-in-the-beta)** &nbsp;·&nbsp;
+**[🤝 Contribute](#-contribute)** &nbsp;·&nbsp;
+**[👑 Credits](#-credits)**
 
 </div>
 
 ---
 
-## ⚡ The Loop
+You run an esports club. Pull player cards, build a Main Five, out-draft the other team and watch every play called live. The whole game is free, with no in-app purchases.
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="docs/pull.gif" width="270" alt="Opening a rainbow SSR card"><br><b>Pull a rainbow SSR</b></td>
+<td align="center"><img src="docs/match.gif" width="270" alt="A live match on the three-lane map"><br><b>Watch the match live</b></td>
+<td align="center"><img src="docs/draft.jpg" width="270" alt="The hero draft"><br><b>Win the draft</b></td>
+</tr>
+</table>
+</div>
 
 ```mermaid
 flowchart LR
   A[🎫 Scout players] --> B[👥 Build your Main Five]
-  B --> C[⚔️ Scrims and the Cup]
-  C --> D[💎 Earn diamonds]
-  D --> A
+  B --> C[🧠 Draft heroes]
+  C --> D[⚔️ Win scrims and the Cup]
+  D --> E[💎 Earn rewards]
+  E --> A
 ```
 
 ## ✨ Features
 
-### 🎫 Scout and SSR reveals
-- **1x scout** for 💎 300, or **10x scout** for 💎 3,000. The 10th pull is always **SR or better**.
-- **Pity system:** an SSR is guaranteed within 50 pulls.
-- **Duplicates level you up:** each copy gives +1 OVR, up to ★5.
-- **SSR pulls get the full show:** a charging orb, screen shake, golden rays, a particle burst and haptic feedback.
+### 🎫 Scout
 
-| Rarity | Base chance | OVR |
-|---|---|---|
-| Base | 50% | 80–84 |
-| R | 35% | 85–89 |
-| SR | 14% | 90–94 |
-| **SSR** | **1%** | **95–99** |
+Two banners, **Balanghai** and **UAAP**. Each has a weekly featured card that takes half of all SR and SSR pulls.
 
-### 👥 Roster and chemistry
-Fill all five roles: **EXP · Jungle · Mid · Gold · Roam**.
+| Rarity | Chance | OVR |
+|:--|:-:|:-:|
+| Base | 50% | 80 to 84 |
+| Rare | 35% | 85 to 89 |
+| 🟪 SR | 14% | 90 to 94 |
+| 🟨 **SSR** | **1%** | **95 to 99** |
+| 🌈 **Rainbow SSR** | Rainbow Ticket or duplicates | **100+** |
+
+- One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
+- An SSR is guaranteed within 50 pulls.
+- A duplicate gives +1 OVR and a star, up to ★5.
+- The fictional UAAP players have 600 different anime faces, all drawn by the game's own code.
+
+### 👥 Build your Main Five
+
+<img src="docs/club.jpg" align="right" width="230" alt="The Club screen with the Main Five">
+
+Fill all five roles: **EXP, Jungle, Mid, Gold and Roam**. Start as **Balanghai Esports** or **Balanghai Empress**, then recruit from across the league.
 
 | Rule | Effect |
-|---|---|
+|:--|:--|
 | Player in the wrong role | −5 OVR |
-| 3 or more teammates from one team | +2 team OVR |
+| 3 or 4 players from one team | +2 team OVR |
 | All five from one team | +4 team OVR |
 
-Start as **Balanghai Esports** or **Balanghai Empress**, then recruit rivals from across the league.
+**Card trade:** two phones on the same Wi-Fi or hotspot swap a card with a one-time 7-digit code. Both players type the code again to approve.
 
-### ⚔️ Arena
-Every game starts with a **10-ban draft** against the other team, then a live simulation of about three minutes: early, mid and late game, one minute each. Ten role circles (E, J, M, G, R) move on the map while the text box calls each macro and micro play. Pick **Best of 1, 3 or 5** against seven opponents:
+**Recycler:** turn spare Base, Rare and SR cards into diamonds. You choose which SR cards go.
 
-| Opponent | OVR |
-|---|---|
-| Urian Vanguards | 82 |
-| UP Maroons | 86 |
-| UST Teletigers | 88 |
-| ADMU Loyola | 90 |
-| NU Bulldogs | 94 |
-| DLSU Viridis | 96 |
-| **Blacklist Intl** | **98** |
+<br clear="right">
 
-**Strategies** shift your odds between phases:
+### ⚔️ Draft and battle
 
-| Strategy | Boost | Cost |
-|---|---|---|
-| Balanced | none | none |
-| Early aggression | +5 early | −4 late |
-| Objective control | +5 mid | −4 early |
-| Late game | +5 late | −4 mid |
+Every game opens with a **10-ban draft** from **40 original heroes**, with 30 seconds a turn. The match then plays out in about three minutes across early, mid and late game. Role circles move over the three lanes, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**.
 
-🏆 **Collegiate Cup:** pay 💎 500 to enter, win three rounds, and take home 💎 3,000.
+Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
 
-### 📋 Missions and events
-- **Daily, weekly and legacy missions** pay diamonds and XP. Each manager level pays 💎 300, and every 5th level a Golden Ticket (SR or better).
-- **Weekly events** rotate every Monday: Violet Storm, Scrim Rush, Road to the Cup, Recycler Rave, Knockout Week, Campus Clash.
-- **Two Scout banners**, Balanghai and UAAP. Each has a weekly featured card that takes half of all SR and SSR pulls.
-- **Login streak:** 💎 500 on day 1, up to 💎 1,100 and a Golden Ticket on day 7.
+| Strategy | Stronger | Weaker |
+|:--|:-:|:-:|
+| Balanced | | |
+| Early aggression | Early +5 | Late −4 |
+| Objective control | Mid +5 | Early −4 |
+| Late game | Late +5 | Mid −4 |
 
-### 🤝 Card trade
-Two phones on the same Wi-Fi or hotspot swap one reserve card each with a one-time 7-digit code. Codes expire after 5 minutes.
+### 🎁 Rewards every day
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="docs/login.jpg" width="230" alt="The 7-day login pop-up"><br><b>7-day login</b></td>
+<td align="center"><img src="docs/ticket.jpg" width="230" alt="Choosing a card with a Rainbow Ticket"><br><b>Rainbow Ticket</b></td>
+<td align="center"><img src="docs/events.jpg" width="230" alt="Weekly event rewards"><br><b>Weekly events</b></td>
+</tr>
+</table>
+</div>
+
+- **Daily login:** the reward claims itself when a new day starts. Day 4 adds a Golden Ticket and day 7 a Rainbow Ticket, then the 7 days start again.
+- **🌈 Rainbow Ticket:** pick any player from any team and get them as an SSR at OVR 100. You also earn one at 1,000 weekly event points and by winning 10 Cups.
+- **Golden Ticket:** one pull that is always SR or better.
+- **Weekly events** change every Monday: Violet Storm, Scrim Rush, Road to the Cup, Recycler Rave, Knockout Week and Campus Clash.
+- **Missions:** daily, weekly and legacy missions pay diamonds and XP for your manager level.
 
 ### 🎧 Music
-Play mp3 and m4a files from the phone at original quality, or paste a YT Music link.
 
-### 🎬 Intro
-CSU GaMEE fades into Balanghai Esports over 10 seconds, with two 8-bit notes. The loading screen follows on black for 7 seconds: the board lights up, the crown lands and the title wipes in. Tap once to skip the logos, again to skip the loading screen.
+Play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. Bass boost and Vocal clear are optional.
 
----
+## 🆕 What's new in the Beta
 
-## 📲 Get the APK
+| Version | Changes |
+|:--|:--|
+| **[Beta 138](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-138)** | The classic battle screen is back |
+| **[Beta 135](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-135)** | 7-day login pop-up, Rainbow Ticket, rainbow cards at OVR 100, new 1,000-point event reward |
+| **[Beta 132](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-132)** | Cleaner text on the Credits page |
+| **[Beta 129](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-129)** | UAAP players join the Balanghai banner |
+| **[Beta 126](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-126)** | The big Beta update, listed below |
 
-1. Open [Releases](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases) and download the newest `RoadOfImmortals-b….apk`.
-2. Open it on your phone. Allow *install unknown apps* if asked.
-3. After that, use **Home → Updates** in the game.
+<details>
+<summary><b>Everything in the big Beta update</b></summary>
 
-> Alpha builds were signed with throwaway keys, so uninstall any alpha before installing the first Beta. That resets your save once.
+<br>
 
-### Publishing a new version
-1. Once only: in **Settings → Secrets and variables → Actions**, add a secret named `ROI_KEYSTORE` with the Beta signing key.
-2. Merge your changes, open **Actions → Build APK → Run workflow**, tick *Publish this build*, and run it on `main`.
+- 10-ban hero draft with 40 original heroes
+- Live match simulation on a three-lane map, with play-by-play text and a scoreboard
+- Turtle and Lord fights
+- Separate Balanghai and UAAP banners, each with a weekly featured card
+- Weekly events, daily and weekly missions, and manager levels
+- SR recycler
+- Card trade with a 7-digit code
+- Music tab for songs on the phone and YT Music links
+- Anime faces for the fictional UAAP players
+- New black intro from CSU GaMEE and Balanghai Esports, with 8-bit notes, and new logos
+- Credits page
+- In-game updates from GitHub Releases
 
-Never commit the key or post it anywhere. If it is lost, players must uninstall to update.
+</details>
 
-## 🖼️ Player art
+## 📲 Install
 
-Player portraits live in the **`players/`** folder at the root of this repository. The build copies them into the app.
+1. Download the newest `RoadOfImmortals-b….apk` from [Releases](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest).
+2. Open it on your phone and allow installs from unknown apps if Android asks.
+3. For later versions, open **Home** and tap **Updates** in the game. Your save is kept.
 
-Name each file after the player: **lowercase letters and digits only**, with no spaces, dots or accents. The card falls back to a built-in emblem if a PNG is missing.
+> [!IMPORTANT]
+> Coming from an Alpha or from Beta1 (b122)? Uninstall it first. This erases your save, and you only need to do it once.
 
-| Player | File |
-|---|---|
-| Reizuu | `reizuu.png` |
-| Kaldryx. | `kaldryx.png` |
-| VYXÉN. | `vyxen.png` |
-| ZHILIAN IX. | `zhilianix.png` |
+## 🤝 Contribute
 
-## 🗂️ Project layout
+You can be a contributor! Good places to start:
 
-```text
-RoadOfImmortals-native.zip      the Android project (Gradle + Java)
-players/                        player PNGs, copied into the app on build
-assets/heroes/                  draft roster and hero art, add your own heroes here
-.github/workflows/              the Build APK workflow
-```
+| Folder | What to add |
+|:--|:--|
+| [`players/`](players/README.md) | Player portraits. A picture here replaces the card's drawn face or silhouette |
+| [`assets/heroes/`](assets/heroes/README.md) | Your own original heroes and their icons |
+| [`audio/`](audio/README.md) | Sound effects |
+| `RoadOfImmortals-native.zip` | The Android project, in plain Java with no libraries |
 
-Inside the zip: `app/src/main/java/.../MainActivity.java` holds the core screens, with one file per feature beside it (`Draft`, `Sim`, `Match`, `Tunes`, `Weekly`, `Trade`, `TradeNet`, `Updater`). Launcher icons are in `res/mipmap-*`.
+<details>
+<summary><b>For maintainers: build and publish a version</b></summary>
 
-## 🛣️ Roadmap
+<br>
 
-- [ ] Season mode: league table, playoffs and an M-Series final
-- [ ] MVP stats for every player
-- [ ] Block Grind minigame and player training
-- [ ] Match predictor
-- [x] Hero drafting
+1. Merge your changes into `main`.
+2. Open **Actions**, choose **Build APK**, then **Run workflow** on `main` with *Publish this build* ticked.
+
+The build is signed with the `ROI_KEYSTORE` secret in **Settings → Secrets and variables → Actions**. Never commit that key or post it anywhere. If it is lost, players must uninstall to update.
+
+</details>
+
+### 🛣️ Roadmap
+
+- [x] Hero draft
 - [x] Weekly missions and events
+- [x] Sound effects for the intro and SSR pulls
+- [ ] Season mode with a league table and playoffs
+- [ ] MVP stats for every player
+- [ ] Player training
+- [ ] Match predictor
 - [ ] Save export and import
-- [ ] Sound effects and music for the intro and SSR pulls
 
 ---
 
 <div align="center">
 
-**GAMEE × BALANGHAI ESPORTS**
+## 👑 Credits
 
-© 2027 · CSU · GAMEE and Balanghai Esports. All rights reserved.
+<img src="assets/ui/logo_beta.png" width="150" alt="Road of Immortals Mobile Beta logo">
+
+**Developers**<br>
+Lynelle Lacapag<br>
+Ravi Quir
+
+**UI**<br>
+Ayumi Nakagami
+
+Made with Love for the CSU-GaMEE Community.<br>
+This app is free. No in-app purchases are included in this app.<br>
+You can be a contributor!
+
+<br>
+
+**CSU GaMEE × Balanghai Esports**
+
+© 2027 · CSU · GAMEE and Balanghai Esports. All rights reserved.<br>
+See [LICENSE](LICENSE) for the code license.
 
 </div>
