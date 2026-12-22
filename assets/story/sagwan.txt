@@ -1,301 +1,343 @@
-career: Roam | The One Who Carries | She holds everyone up. Nobody has asked how heavy that is.
+career: Roam | The One Who Carries | She has everyone's shirt size, allergies and class schedule. Nobody has hers.
 hero: sagwan
 
-chapter: One Paddle
+chapter: Four Messages
 scene: room
-narrator: Last season Team Layag had five players, a sponsor and a room with air conditioning. Now it has a whiteboard.
-narrator: On it, in marker: "Sorry, Cap. Got a better offer." Four different handwritings.
-sagwan [smile]: Okay! More whiteboard for me, then.
-think: I smile when things break. It's a very useful skill. I'm not sure it's a healthy one.
-coach [worry]: You could join another team, Joy. You're good enough.
-sagwan [calm]: My lola used to say a balanghai was never one boat. It was a whole village moving together.
-coach [calm]: And how many villagers do you have?
-sagwan [laugh, sweat]: One. She's very motivated.
+title: Batok Hall. The start of the semester
+narrator: Four messages, all sent between 9:02 and 9:06 PM. "sorry kap." "sorry kap." "sorry talaga Ate Joy." "same."
+sagwan [smile]: Okay! Four chairs. That's less to stack.
+coach [calm]: Miss Magbanua. You could join another team. That Crimson one asked for you.
+sagwan [calm]: They have a dress code, Coach.
+coach [calm]: My shoes would be a problem.
+sagwan [worry]: You're not in the team.
+coach [smile]: I have a key to this room. I'm in the team.
+narrator: She takes the names off the whiteboard. The marker was permanent. She uses alcohol, then her sleeve, then she just puts a calendar over it.
 scene: shop
-narrator: So she sits in Mang Boy's shop for three weeks and watches strangers play.
-boy [worry]: You buy one hour and stay for nine. Are you scouting or haunting?
-sagwan [smirk]: The guy in the corner plays the far lane so nobody will look at him. The loud one has never said "please."
-sagwan [smile]: The quiet one sees the future. And that one there picks up coins like they're his children.
-boy [calm]: That's not a team. That's four problems.
-> "Everyone is a problem until someone stays." | +2 | stay
-> "Good. I'm great at problems." | +1 | fix
+narrator: Three weeks at Mang Boy's. She pays for one hour, sits for five, and keeps notes on the back of a Dendrology handout.
+boy [smirk]: Who are you spying on? Do I get a percentage?
+sagwan [calm]: PC 11 says sorry to the minions. PC 2 has never said please. PC 8 types a whole sentence, deletes it, then she's right. PC 6 cheats your timer.
+boy [shock]: PC 6 WHAT?
+sagwan [worry]: Forget that one.
+boy [calm]: That's your team? One's scared, one's rude, one won't talk and one's stealing from me.
+> "Yes. Can I get a group rate?" | +2 | stay
+> "I can work with that." | +1 | fix
 #stay
-sagwan [calm]: Everyone's a problem until someone stays, Mang Boy. I'm going to stay.
+boy [laugh]: No.
+sagwan [calm]: Half an hour free if we win?
+boy [calm]: Ten minutes.
 goto: game
 #fix
-sagwan [laugh]: Good. I'm great at other people's problems.
-boy [calm]: And your own?
-sagwan [smile, dots]: Oh, look at the time.
+sagwan [calm]: I can work with that. I've got a binder.
+boy [worry]: What's in the binder?
+sagwan [smile]: Tabs.
 #game
 enter: pader
-pader [shy]: Um. We're all here, Captain. What do we do?
-sagwan [fierce, hop]: We row.
+pader [worry]: Kap? We're all here. Kidlat's outside arguing with a vending machine. What do we do?
+narrator: She had a speech. It was in the binder. She has left the binder in Batok Hall.
+sagwan [worry]: Um. Sit. Has everybody eaten?
 match: Shop Regulars | 84 | 80 | 0,1,1 | won | lost | Your first match with all five seats filled.
 #won
-pader [laugh, hop]: We won! Captain, we won!
-sagwan [laugh]: I know! I was there!
+pader [laugh, hop]: Panalo! Kap! We won! Do we... is there a handshake?
+sagwan [laugh]: There's a form.
 goto: end
 #lost
-pader [worry]: We lost. Are you going to cut us?
-sagwan [smile, lean]: Pader. I sat here for three weeks to find you. No.
+pader [sad]: Are you going to message us one by one?
+sagwan [shock]: What? No. Who told you about that?
+pader [shy]: Mang Boy tells everyone everything.
 #end
-narrator: That night she wipes the whiteboard clean and writes five names.
+narrator: She writes five names on the calendar, over the place where the other four were. This time she uses a pencil.
 
-chapter: Everybody's Ate
+chapter: Nine Times
 scene: room
 title: City league, week 9
-narrator: 6:10 AM. Pader can't sleep because of the clip. 7:30. Barya needs notes. 9:00. Kidlat and Hiraya are fighting.
-hiraya [angry, anger]: He sings on the channel, Ate!
-kidlat [angry]: It's called focus!
-sagwan [smile]: Okay, okay. Kidlat, sing with the mic off. Hiraya, I'll talk to you after. Did everyone eat?
-narrator: Noon. The league needs a form. Two o'clock. The jersey printer needs money. Four. She pays it herself.
-barya [worry]: Ate, your hand is shaking.
-> "Too much coffee! I'm okay." | 0 | mask
-> "Yeah. It's been doing that." | +2 | honest
+narrator: 6:10 AM. Pader: "kap gising ka na ba? someone commented again." 6:11 AM. She's awake.
+hiraya [angry]: He's s-singing on comms, Ate. The same song. Four days.
+kidlat [angry]: It has a different BRIDGE!
+sagwan [smile]: Kidlat, push to talk. Hiraya, I'll message you after. Barya, your essay's in the blue folder. Pader, block him. Has everyone eaten?
+kidlat [calm]: Have you?
+sagwan [smile]: I'm okay. Go, go, you've got class.
+narrator: Noon, the league needs waivers. At two the jersey guy needs a deposit, and it comes out of her own allowance. At four, a quiz about trees.
+scene: bbc
+narrator: BBC Food, five o'clock. She orders for everyone from memory. When the food comes there are four plates.
+barya [calm]: Where's yours?
+> "I ate at school. I'm okay." | 0 | mask
+> "I forgot to order mine." | +2 | honest
 #mask
-sagwan [laugh, sweat]: Too much coffee! I'm okay. Go eat.
-think: I've said "I'm okay" nine times today. I counted, because I couldn't sleep.
+sagwan [laugh]: I ate at school. I'm okay.
+narrator: Barya does the math on her afternoon. He doesn't say what he gets. He moves his egg to a saucer and leaves it near her elbow.
 goto: match
 #honest
-sagwan [tired]: Yeah. It's been doing that for a week.
-barya [worry]: Do you want to sit? I'll do the forms. I'm good with small boxes.
-sagwan [smile]: ...Okay. Just the forms.
+sagwan [worry]: I forgot to order mine. I counted five. I counted Coach.
+barya [calm]: Coach isn't here.
+sagwan [tired]: I know. I just saw.
 #match
 scene: arena
-caster [smile]: And here's the captain, Sagwan, the heart of this team! Does she ever get tired?
-sagwan [smile, sweat]: Never!
+caster [smile]: And the captain, Sagwan! Somebody told me she printed all the brackets herself! Ma'am, do you sleep?
+sagwan [smile]: No!
+caster [laugh]: She's so funny!
 match: Silver Harbor | 88 | 88 | 1,0,-2 | won | lost | You take every hit for the team. It gets harder as the game goes on.
 #won
-caster [laugh]: Layag win again! What a captain!
+kidlat [laugh, hop]: Kap died eleven times! That's a record! She just kept walking in front of us!
 goto: end
 #lost
-kidlat [sad]: My bad, Captain.
-sagwan [smile]: No, mine. I'll fix it.
+kidlat [angry]: That one's on me, Kap.
+sagwan [smile]: No, no, mine. I'll fix it. I'll put it on the list.
 #end
 scene: street | night
-narrator: She reaches her gate and stands there for twenty minutes. The key is in her hand. She can't remember what comes next.
-sagwan [tired, sink]: Just... go inside, Joy. It's a door. You know doors.
+narrator: Her dorm gate, 10:15 PM. She has her key out. A tricycle passes, then the same tricycle, going back.
+sagwan [tired]: Okay.
+narrator: At 10:35 the guard comes over and asks if she lost something. She says, "I'm okay po, Kuya." It's the ninth time today. He opens it for her.
 
-chapter: Man Overboard
+chapter: Lost and Found
 scene: arena
-title: Regional playoffs
-caster [fierce, hop]: Layag against the Iron Carabaos! Sagwan leads them out... Sagwan?
+title: Regional playoffs. CSU Gymnasium
+caster [fierce, hop]: Here come Layag, led by their captain! Led by... is she coming? She's behind the curtain, folks, she'll be right out!
 fx: shake
-narrator: The noise goes far away. Her hands stop. There's plenty of air in the arena, and she can't find any of it.
-sagwan [shock, shake]: I can't. I can't. Somebody tell them I'm okay.
-hiraya [worry]: Pause! C-call a pause! Now!
+narrator: She's looking at the strap of her headset. She has been putting it on for some time. The gym sounds like it's under a blanket.
+sagwan [shock]: I can't feel my... what's the... I have the waivers. Who has the waivers?
+hiraya [worry]: Ate? Ate, l-look at me. PAUSE! Somebody c-call a pause!
 scene: clinic
-reyes [calm]: You had a panic attack. You're safe, and it's passing. I'm Ms. Reyes, the campus counselor.
-sagwan [tired]: Sorry. I have to go back. They need...
-reyes [calm, lean]: When did you last do something that wasn't for someone else?
-sagwan [dots]: ...
-think: I open my mouth to say "I'm okay." It doesn't come out. I think I've used them all.
-> "I don't know how to stop." | +2 | stop
-> "If I stop, everyone leaves again." | +2 | leave
+reyes [calm]: Your pulse is coming down. That was a panic attack. It feels like dying, and you're not. I'm Ms. Reyes, I'm the counselor. Water?
+sagwan [tired]: I need to go back. They don't know where the chargers are.
+reyes [calm]: Where are the chargers?
+sagwan [worry]: Green pouch. Second pocket.
+narrator: Ms. Reyes opens the door, says "green pouch, second pocket" to somebody in the hall, and closes it again.
+reyes [calm]: Done. When did you last eat something you didn't pay for?
+> Try to remember. | +2 | stop
+> "If I sit here they'll find somebody else." | +2 | leave
 #stop
-sagwan [cry, sink]: I don't know how to stop. If I'm not carrying something, I don't know what my arms are for.
+narrator: She actually tries. It gets quiet. There was an egg, on a saucer. She'd thought somebody left it by accident.
+sagwan [cry]: Oh.
 goto: care
 #leave
-sagwan [cry, sink]: If I stop, they'll leave. Everybody left the last time. I thought that if I was useful enough...
+sagwan [cry]: The last four left at nine o'clock at night. In four minutes. I had just bought their jerseys.
+reyes [calm]: What did you do with the jerseys?
+sagwan [cry, laugh]: I use one as a pillow case.
 #care
-reyes [smile]: That's a heavy thing to row alone. We won't fix it today. But we can put some of it down, and I'd like you to keep coming.
-sagwan [cry]: ...Okay. I'd like that too.
-narrator: Outside the door, four people are sitting on the floor. They've been there for two hours.
+reyes [calm]: I'd like to see you on Thursdays. I'd also like you off that team for nine days. I'll write a letter. You like forms.
+sagwan [tired]: ...What size is the letter?
+narrator: Outside, four people are sitting on the hallway floor. They've been there for two hours. Pader is holding the green pouch with both hands.
 scene: campus
-kidlat [worry]: We had a meeting. Without you. Sorry.
-pader [fierce, nod]: I do the morning messages now. Barya does the forms. Hiraya talks to the league.
-hiraya [smile]: On the ph-phone, Ate. With my voice.
-kidlat [smirk]: And I do snacks. I was already doing snacks. Now it's official.
-sagwan [shock]: Then what do I do?
-barya [smile, heart]: Sit in the boat, Ate. We'll row for a while.
-narrator: She rests for nine days. Real rest. The phone stays in a drawer, and on Thursdays she talks with Ms. Reyes.
+title: The covered walk, the next afternoon
+kidlat [worry]: So we had a meeting. Don't be mad. There were minutes. Barya took the minutes.
+barya [calm]: I have the forms now. You were paying the jersey guy too much.
+hiraya [calm]: I c-called the league. On the phone. For six minutes.
+pader [shy]: I'm the one people message at six in the morning. I messaged myself today to try it. It was fine.
+sagwan [worry]: And if somebody forgets the...
+kidlat [fierce]: Then we FORGET it, Kap! We'll be so bad at it! Go home!
+narrator: She goes home. On day two she asks if they remembered the extension cord. They leave her on seen. It's Kidlat's idea and he's very proud of it.
 scene: arena
-title: Regional semifinal. The rescheduled match
-sagwan [calm]: I'm not a hundred percent. If I need a break, I'll say so.
-pader [smile, nod]: And we'll hear it.
+title: Regional semifinal, rescheduled
+sagwan [calm]: If I put my hand up, call a pause. I might not say why.
+pader [calm]: Which hand?
+sagwan [smile]: ...Either hand, Pader.
 #fight
 match: Iron Carabaos | 91 | 90 | 1,1,2 | won | lost | You don't have to take every hit today. Let them cover you.
 #lost
-sagwan [calm]: That's okay. I mean it this time. One more life. Who's got me?
-kidlat [fierce, hop]: We've got you!
+narrator: They all look at her. She's drinking water.
+sagwan [calm]: What? We lost one. Lower bracket, two hours. I'm going to go sit outside.
 goto: fight
 #won
-caster [laugh, hop]: Four people just dove in front of Sagwan! The roamer is being protected by the whole team!
-sagwan [laugh, cry]: That's not how this role works!
-pader [laugh, hop]: It is now!
+caster [shock, laugh]: Four people just jumped in FRONT of the support! That's not how you play this game! Who coaches these people?
+coach [smile]: History.
+sagwan [laugh]: Get out of my WAY! I can't see!
+pader [laugh]: Sorry, Kap!
+narrator: They don't move.
 
-chapter: Everybody Rows
+chapter: Tulong
 scene: stage
-title: Campus Nationals. Grand final, Game 9
-caster [fierce, hop]: Four games to four! No more second chances. The next win takes the national title!
-vesper [calm]: Sagwan. A year ago I offered you a seat. You had no team, and you still said no.
-sagwan [smile]: You had a very nice room. It had air conditioning.
-vesper [calm]: Do you regret it?
-> "Look behind me. What do you think?" | +2 | behind
-> "Every Monday. Never on Tuesdays." | +1 | joke
+title: Campus Nationals, CSU Gymnasium. Grand final, Game 9
+caster [fierce, hop]: Four to four! Last game of the year! My voice is gone, this is somebody else's voice!
+vesper [calm]: Joy. The slot we offered you last year is still open.
+sagwan [smile]: Is there still a dress code?
+vesper [calm]: Yes.
+> Point at your team. | +2 | behind
+> "I'd miss the bad aircon." | +1 | joke
 #behind
-sagwan [smile]: Look behind me, Vesper. What do you think?
-narrator: Behind her, Kidlat is feeding everyone chips. Pader is asleep standing up. Vesper almost smiles.
+narrator: Vesper looks. Kidlat has a boiled egg in his mouth, a whole one. Pader is asleep standing up. Barya's selling the shells to Hiraya.
+vesper [calm]: I see.
+sagwan [laugh]: Yeah.
 goto: talk
 #joke
-sagwan [laugh]: Every Monday. Never on Tuesdays.
-vesper [smirk]: I have no idea what that means.
+vesper [worry]: Our aircon is very good.
+sagwan [smile]: I'm sure it is.
 #talk
 exit: vesper
-barya [worry]: Ate, say something. You always say something before a big one.
-sagwan [calm]: Not this time. You say something. All of you.
-pader [fierce, hop]: One second later!
-kidlat [fierce, hop]: Give it away!
-hiraya [fierce, hop]: Say it out loud!
-barya [fierce, hop]: Every coin counts!
-sagwan [cry, heart]: ...And everybody rows.
+kidlat [calm]: Kap. Speech.
+sagwan [worry]: I didn't prepare one.
+barya [shock]: You always prepare one. It has tabs.
+sagwan [calm]: I left the binder at home. On purpose. I've been shaking since lunch about it.
+hiraya [calm]: Has everyone eaten?
+narrator: It's quiet for a second. Then Pader starts laughing, and then nobody can stop.
 #fight
 match: Crimson Court | 96 | 96 | 1,1,1 | won | lost | Last game. All five of you.
 #lost
-narrator: The server drops at the last second. The referee raises a hand. "Technical fault. Game 9 will be replayed."
-sagwan [laugh, sweat]: Somebody up there wants to see that again. Water, breathe, and go.
+narrator: The LED wall goes black. So does the gym. So does most of Ampayon.
+caster [worry]: Brownout! Ladies and gentlemen, that is a brownout! Officials say Game 9 will be replayed when... does anybody have a candle?
 goto: fight
 #won
 scene: stage
-caster [shock]: Sagwan's in the middle of all five! She can't walk away from this one!
-think: A year ago I'd have gone down alone here, and smiled about it.
-sagwan [fierce, lean]: Layag! I need help!
+caster [shock]: Sagwan's caught! All five of them are on her! She has walked in front of everybody all season and this time there's nobody in front of HER!
+narrator: Her thumb is on the mic button. She has never used this word on comms. She doesn't have it in the binder.
+sagwan [fierce, lean]: TULONG!
 fx: shake
-caster [shock, hop, !]: And they're ALL there! Pader! Kidlat! Hiraya! Barya! The core is falling! It's over! IT'S OVER!
+caster [shock, hop, !]: They were already coming! Pader! Kidlat! Hiraya's shouting, I can hear her from HERE! Barya's barefoot! The base! THE BASE! THAT'S IT! THAT'S IT!
 fx: confetti
-caster [cry, hop]: Team Layag! Five games to four! Your national champions!
+caster [cry, hop]: LAYAG! Five to four! Champions of the whole country, from right here in Ampayon!
 if: bond 6 | close
-sagwan [laugh, cry]: We did it. Every single seat.
-coach [cry, nod]: I taught history for thirty years, Joy. Today I got to watch some.
+narrator: She sits down on the edge of the stage. Coach sits beside her. He's wearing the shoes.
+coach [cry]: I have no historical comparison, Miss Magbanua.
 goto: glory
 #close
 ending: best
-kidlat [cry]: You asked for help.
-sagwan [cry, heart]: I did, didn't I?
-hiraya [cry, heart]: It was the b-best call of the whole tournament.
+kidlat [cry, laugh]: You said "tulong"! You said it so LOUD! I got goosebumps! Look! LOOK at my arm!
+sagwan [cry, laugh]: I see it.
+barya [cry]: You owe the jar ten pesos. That's a new word.
+narrator: She checks her pockets. Hiraya is already paying for it.
 #glory
 scene: river
-title: One week later
-narrator: The river, early. No cameras. Five people and one old boat.
-pader [smile]: Captain, you're not holding a paddle.
-sagwan [smile]: I know.
-narrator: She leans back and looks at the sky. The boat keeps moving.
+title: One week later. Agusan River
+narrator: Five people in a rented boat, none of whom can agree on left. The boatman has stopped giving advice.
+kidlat [angry]: PULL! No, the other pull!
+pader [smile]: Kap, do you want a paddle?
+sagwan [smile]: No.
+narrator: She has a pack of chips and her feet up on the cooler. They go around the same water lily four times.
 
-heart: The Old Boat
+heart: Seedling 40
 with: andoy
-scene: river
-narrator: Behind the boathouse, someone is lying under a very old balanghai and arguing with it.
-sagwan [worry]: Um. Do you need help?
+scene: cofes
+narrator: Behind the COFES Bldg there's a row of seedlings in black plastic bags. Someone is lying on the ground beside them, talking.
+andoy [calm]: You said that last week, too.
+sagwan [worry]: Are you okay? Should I call someone?
 enter: andoy
-andoy [smile]: No, but she does. Andres. Andoy. I'm 23, I study Marine Engineering, and I'm losing a fight with a plank.
-sagwan [laugh]: Joy. 22. I can hold that end. I can also call someone, or get tools, or...
-andoy [calm]: You could also sit down. The view's better from there.
-think: Sit down. And do what?
-> Sit down. | +2 | sit
-> Hold the plank anyway. | +1 | hold
+andoy [calm]: Hm? Oh. No. This is Forty. She's a toog. She's been the same height since March.
+narrator: He doesn't get up right away. He seems to think about it first.
+andoy [smile]: Andres. Andoy. 23. I'm the nursery.
+sagwan [laugh]: Joy. 22. I can help carry something. I can water those. Do you have a schedule? I can make you a schedule.
+andoy [calm]: There's a bench.
+sagwan [worry]: To move?
+andoy [calm]: To sit.
+> Sit. | +2 | sit
+> Move the bench into the shade first. | +1 | hold
 #sit
-narrator: She sits. It lasts four whole minutes. It's a personal record.
-andoy [smile]: Not bad for a first try.
+narrator: She sits. She looks at Forty. Forty does nothing. She lasts four minutes, then fixes the labels on the first row.
 goto: end
 #hold
-andoy [laugh]: You're one of those. Okay. Hold it, but sit while you hold it.
+andoy [laugh]: It was in the shade. The sun moved.
+sagwan [shy]: ...I'll move it back at three.
 #end
-andoy [calm]: She has been fixed eleven times. That's why she still floats. People think it's the opposite.
+andoy [calm]: That one's upside down.
+sagwan [shock]: The label?
+andoy [calm]: You. You've got it on your sleeve. "Narra."
 
-heart: Low Tide
+heart: Ordering for Six
 with: andoy
-scene: river | night
-narrator: She came to check the boat's papers. There are no papers. She keeps coming.
-andoy [calm]: You brought food for six, and there are two of us.
-sagwan [laugh, sweat]: Habit!
-andoy [worry]: Your hand's shaking, Joy.
-> "Is it that easy to see?" | +2 | see
-> "It's cold." | 0 | cold
+scene: bbc
+narrator: BBC Food, a Tuesday. She said she'd bring lunch, then she couldn't carry it, so now they're both here.
+andoy [calm]: Is somebody else coming?
+narrator: There are six rice meals on the table.
+sagwan [laugh, sweat]: Habit. I just say the number.
+narrator: He starts on the second one. He eats the way he talks. A jeep comes, fills up and leaves.
+andoy [calm]: Your hand's shaking.
+> "I know. It started last week." | +2 | see
+> "It's the electric fan." | 0 | cold
 #see
-sagwan [sad]: Is it that easy to see?
-andoy [calm]: Only if you're looking. I was looking. Sorry, that sounded smoother than I meant.
-sagwan [laugh, shy]: No, no. Keep it. It was good.
+sagwan [worry]: I know. It started last week. If I hold a pen it stops, so I've just been holding a pen.
+narrator: He looks at the pen. He takes another one out of his shirt pocket and puts it beside her plate.
+andoy [calm]: Spare.
 goto: rest
 #cold
-narrator: It's thirty-one degrees. He gives her his jacket anyway and doesn't say a word about it.
+narrator: The fan is off. There's a sign on it that says it's off. Andoy reads the sign, and then he reads the menu for a while.
 #rest
-andoy [calm]: You know what you do with a boat at low tide? Nothing. You let her sit in the mud. She isn't broken. The water's just out.
-> "How long does it take to come back?" | +2 | long
-> "I don't have time for low tide." | -1 | busy
+andoy [calm]: Forty's roots were too big for the bag. That's why she stopped. I moved her yesterday. She'll look terrible for a month.
+sagwan [worry]: What do you do for a month?
+> "And you just leave her?" | +2 | long
+> "I don't have a month." | -1 | busy
 #long
-andoy [smile]: Depends on the moon. It always comes back, though. You can't row it back faster.
+andoy [calm]: Mostly I go and look at her. Then I go home.
+sagwan [calm]: That's all?
+andoy [calm]: On Fridays I say something.
 goto: end
 #busy
-andoy [calm, nod]: Okay. The mud's here if you change your mind. So am I. I'm the one next to the mud.
+andoy [calm]: No. I heard about the finals.
+narrator: He says it kindly. It bothers her all the way to her two o'clock.
 #end
-think: He didn't ask me for a single thing tonight. I went home and slept.
+narrator: They take four rice meals back to Batok Hall. She writes names on them. She writes "Joy" on one and looks at it for a second.
 
-heart: Nine Days
+heart: Day Four
 with: andoy
-scene: campus
-narrator: Day four of resting. She's terrible at it. She has organized the entire drawer that her phone lives in.
-enter: andoy
-andoy [calm]: I heard. I didn't want to text, because you'd answer. So I walked.
-sagwan [tired, smile]: You walked? From the river?
-andoy [shy, sweat]: I got lost near the gym. It was a long walk.
-> "Did you come to fix me?" | +2 | fix
-> "You don't have to take care of me." | +1 | care
+scene: cofes
+title: Day four of nine
+narrator: She's not allowed to do anything. She has alphabetized her spices. She lives in a dorm. They weren't all hers.
+andoy [calm]: You came.
+sagwan [tired]: I'm resting. I'm terrible at it. What time do you finish resting?
+andoy [calm]: Around five.
+narrator: She's asleep on the bench by two. When she wakes up there's a jacket on her, and an umbrella tied to a rake to keep the sun off her face.
+sagwan [tired, shy]: You built a thing.
+andoy [shy]: It fell on you once. You didn't notice. I'm sorry about that.
+> "Were you here the whole time?" | +2 | fix
+> "You don't have to watch me." | +1 | care
 #fix
-andoy [calm]: No. You're not a plank. I came because I like sitting next to you. It's selfish, really.
-sagwan [cry, heart]: That's the nicest selfish thing I've ever heard.
+andoy [shy]: I went to the C.R. once.
+sagwan [laugh]: Thank you for telling me.
 goto: walk
 #care
-andoy [smile]: I'm not. Your counselor's doing that, and your friends are. I'm just here to be boring.
+andoy [calm]: I wasn't. I was watching Forty. You were just next to her.
+narrator: Forty is on the other side of the building.
 #walk
-narrator: They go to look at the fish pond. There's one fish. They name it Coach.
-andoy [worry]: Can I ask you something? You can say no, and I'll still be next to the mud. Do you want me at the final?
-> "Yes. In the front. Where I can see you." | +2 | front
-> "Yes, but don't worry about me." | +1 | worry
-> "I'd rather you didn't come." | -1 | no
+andoy [worry]: The final. Is it better if I go, or if I don't?
+> "Go. Sit where I can see you." | +2 | front
+> "Go, but sit at the back." | +1 | worry
+> "Don't go. I'll get nervous." | -1 | no
 #front
-sagwan [smile]: Yes. In the front, where I can see you. I'm practicing asking for things.
-andoy [smile, heart]: You're very good at it.
+sagwan [calm]: Go. Sit where I can see you. Not to wave or anything.
+andoy [calm]: I don't wave.
 goto: end
 #worry
-andoy [laugh]: I'll worry a normal amount.
+andoy [calm]: I'm tall. Is that a problem at the back?
+sagwan [laugh]: No, Andoy. That's the point of the back.
 goto: end
 #no
-sagwan [worry]: I'd rather you didn't. I get smaller when I think people are watching over me.
-andoy [calm, nod]: Then I'll listen from the boat. Thank you for telling me straight.
+andoy [calm]: Okay. I'll be here. You can tell me how it went, or you can just sit.
 #end
-narrator: Day nine. She sits by the river for an hour. She only notices when it's over.
+narrator: At five he stands up, brushes off his shorts and says, "Finished." She realizes she hasn't checked her phone since lunch.
 
-heart: High Tide
+heart: Forty-One
 with: andoy
-scene: river
-title: Two weeks after the Nationals
-narrator: The old boat is in the water. She leaks a little. Andoy is so proud that he can't stand still.
-andoy [laugh, hop]: Twelve times fixed! Look at her! Get in, Captain!
-sagwan [laugh]: No paddle?
-andoy [smile]: I've got one side. We'll go in circles. It's a very romantic shape.
-> "Say that word again. The romantic one." | +2 | tell
-> "Circles with a friend are my favorite." | 0 | friends
+scene: cofes
+title: Two weeks after the final
+narrator: Forty has a new leaf. It's about the size of a fingernail. He has texted her four photos of it, all blurry.
+andoy [laugh]: LOOK at it.
+sagwan [laugh]: That's the loudest I've ever heard you.
+andoy [shy]: Sorry. She's just... it's green on BOTH sides.
+narrator: There's an empty bag beside Forty, already filled with soil. The label says 41. The rest of it is blank.
+> "What goes in 41?" | +2 | tell
+> "You're a good friend to that tree." | 0 | friends
 #tell
-sagwan [shy, lean]: I like you, Andoy. I don't need you to carry anything. I'd just like you in the boat.
+sagwan [calm]: What goes in 41?
+andoy [shy]: I thought you could pick. If you're going to be around. It takes about thirty years.
+narrator: He seems to hear what he said a few seconds after she does.
+sagwan [shy]: Thirty years.
 if: love 8 | together
-andoy [shy, heart]: I like you too, Joy. You're only just learning to rest. I don't want to be one more thing you take care of. Slow tide?
-sagwan [smile, nod]: Slow tide. You bring the mud.
+andoy [shy, sweat]: Or less. It can be a pechay. Pechay's thirty days.
+sagwan [laugh]: I like you, Andoy. Let's start with pechay.
+andoy [smile]: Okay. I like you, too. I should have said that one first.
 goto: end
 #together
-andoy [cry, heart]: I've been fixing this boat for a year so I'd have a reason to ask you onto it.
-sagwan [shock, !]: We met five months ago!
-andoy [laugh, sweat]: Okay. For seven months it was about the boat.
+sagwan [shy, heart]: I like you. I wrote it on my hand so I wouldn't turn it into a schedule. Look.
+narrator: Her left hand says GUSTO KO SIYA. Under it, smaller: "eggs, laundry."
+andoy [shy]: I'm above the eggs.
+sagwan [laugh]: You're way above the eggs.
 fx: petals
-sagwan [laugh, heart]: Give me the other paddle. Not because you need help.
-andoy [smile]: Why, then?
-sagwan [smile]: Because then we'll go straight.
+andoy [smile, heart]: Narra, then. For 41. It's stubborn, but it gets there.
+narrator: Her hands are covered in soil. So are his. It takes them a while to notice that they've both stopped digging.
 goto: end
 #friends
-andoy [smile, nod]: Mine, too. Sit back, Joy. Low tide or high tide, you've got a seat here.
-narrator: They go in circles until the sun is up. Neither of them is in a hurry to arrive.
-title: Friendship ending. High Tide
+andoy [smile]: I'm a good friend to a lot of trees. You're the only one who brings lunch.
+narrator: She plants a pechay in 41. It dies in nine days. They hold a small service. Kidlat sings.
+title: Friendship ending. Forty-One
 goto: done
 #end
 ending: romance
-title: Romance ending. High Tide
+title: Romance ending. Forty-One
 #done

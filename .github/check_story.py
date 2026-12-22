@@ -3,7 +3,7 @@ import glob, os, re, sys
 
 FACE = set("calm smile laugh sad angry shock worry smirk cry tired shy fierce".split())
 TAGS = FACE | set("hop shake nod lean sink pop ! sweat anger heart note dots zzz".split())
-SCENES = set("shop room home street campus river arena stage clinic".split())
+SCENES = set("shop room home street campus river arena stage clinic batok library field gate bbc carabao cofes".split())
 FILES = ["pader", "kidlat", "hiraya", "barya", "sagwan", "team"]
 LIMIT = 170
 errors = []

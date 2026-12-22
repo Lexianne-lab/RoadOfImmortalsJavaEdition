@@ -8,7 +8,7 @@ Every `.txt` file here is one career. You can fix a line or write a new scene wi
 career: Mid | Say It Out Loud | One line that sells the story.
 hero: hiraya
 
-chapter: The Quiet One        <- four main chapters
+chapter: Four Things          <- four main chapters
 scene: home | night           <- place, then an optional night or rain
 narrator: A line with no speaker.
 think: What the hero thinks.
@@ -20,13 +20,13 @@ goto: end
 #no
 #end
 
-heart: Late Night Radio       <- optional romance scenes, one after each main chapter
+heart: Dead Air               <- optional romance scenes, one after each main chapter
 with: elio
 ```
 
 | Line | What it does |
 |:--|:--|
-| `scene:` | `shop` `room` `home` `street` `campus` `river` `arena` `stage` `clinic` |
+| `scene:` | On campus: `batok` `library` `field` `gate` `bbc` `carabao` `cofes` `campus` (covered walk) `room` (Batok Hall) `arena` (CSU Gymnasium) `stage` (the gym at the Nationals) `clinic`. Outside: `shop` `home` `street` `river` |
 | `title:` | Shows a text card, such as "Two months later" |
 | `enter:` `exit:` | Moves an avatar in or out. A speaker comes in without it. Three fit on screen |
 | `fx:` | `shake` `confetti` `petals` |
@@ -54,7 +54,10 @@ In the brackets after a name, in any order:
 
 ## House rules
 
-- Original characters and teams only. No real players, members or schools, and no heroes from other games.
+- Original characters and teams only. No real players, members, staff or students, and no heroes from other games.
+- The story takes place at Caraga State University. Use real places, but keep the events made up and friendly to the school. Do not draw the university seal or the Golden Paddlers sculpture.
+- Write how people here talk: short lines, small details, jokes that belong to one person. Skip speeches and lessons.
+- Chapter and scene counts unlock covers (`Loot.java`), so add new chapters at the end and keep the order.
 - Everyone in a romance is an adult, 20 or older, with the age in `cast.txt`. Keep it sweet and respectful, and always give the player a friendly way to say no. No romance between a player and a coach or other staff.
 - Romance scenes never give diamonds, tickets or cards, so players who skip them miss no gameplay reward.
 - Keep a line under 170 characters so that it fits the text box.

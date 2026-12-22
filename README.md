@@ -132,28 +132,36 @@ Eight teams play a full season, and a new one starts when it ends.
 <div align="center">
 <table>
 <tr>
-<td align="center"><img src="docs/story.gif" width="230" alt="Two rivals talk in the rain"><br><b>A visual novel</b></td>
+<td align="center"><img src="docs/story.gif" width="230" alt="Two rivals talk at the Green Gate in the rain"><br><b>A visual novel</b></td>
 <td align="center"><img src="docs/story-careers.jpg" width="230" alt="The list of careers"><br><b>One career per role</b></td>
 <td align="center"><img src="docs/story-heart.jpg" width="230" alt="A romance scene at four in the morning"><br><b>Optional romance</b></td>
+</tr>
+<tr>
+<td align="center" colspan="2"><img src="docs/story-covers.jpg" width="470" alt="Ten of the covers from the story"><br><b>44 covers to earn</b></td>
+<td align="center"><img src="docs/story-rainbow.jpg" width="230" alt="Kidlat as a Rainbow Immortal at OVR 100"><br><b>Rainbow Immortals</b></td>
 </tr>
 </table>
 </div>
 
-Open the **Story** tab in the bar at the bottom. One broken campus team, five players and the road to the national title. Each career has four chapters and its own struggle.
+Open the **Story** tab in the bar at the bottom. Five students at **Caraga State University** try to win the Campus Nationals with one bad aircon and a lot of rice. Each career has four chapters and its own struggle.
+
+The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, the Carabao Center, the COFES Bldg, the CSU Field and the Green Gate. The places are drawn by hand in code and are not exact copies.
 
 | Role | Player | Career |
 |:--|:--|:--|
-| EXP | Pader | One bad dive made him a meme |
-| Jungle | Kidlat | The best in the city, and he plays alone |
-| Mid | Hiraya | She sees the whole map and has to find her voice |
-| Gold | Barya | Work, school, family and one season to prove himself |
-| Roam | Sagwan | The captain who carries everyone except herself |
+| EXP | Pader | He got famous for one bad dive |
+| Jungle | Kidlat | Rank one in the city, and nobody queues with him twice |
+| Mid | Hiraya | She knows where all ten players are, and her last team muted her |
+| Gold | Barya | A scholarship, a 4 AM shift and eleven free minutes a day |
+| Roam | Sagwan | She has everyone's shirt size, and nobody has hers |
 
 - **Your answers build the bond.** Each point gives +0.4 OVR in story matches, and a strong bond opens the best ending.
 - **Story matches** use Team Layag on the real match engine. Play live or take a quick result. After a loss, the team gets +3 OVR on the next try.
 - **♥ Romance scenes** are optional and pay no diamonds, tickets or cards.
 - A finished career pays 💎 1,900 in all, a Golden Ticket and that player's **SSR card at OVR 95**. All five open the epilogue.
-- The story is written in plain text files, so [you can add to it](assets/story/README.md). All people and teams in it are fictional.
+- **Memories:** chapters, endings and ♥ scenes unlock 44 covers for your profile.
+- **Rainbow Immortals:** a finished career opens five harder rematches. Each win gives that player's card +1 OVR, and the fifth turns it into a rainbow card at OVR 100. The last trial needs the best ending.
+- The story is written in plain text files, so [you can add to it](assets/story/README.md). All people, teams and events in it are fictional.
 
 ### 🪪 Your profile
 
@@ -170,8 +178,8 @@ Open the **Story** tab in the bar at the bottom. One broken campus team, five pl
 
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
-- Collect **97 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
-- Chase **81 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
+- Collect **141 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
+- Chase **82 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns the profile into a picture you can send to friends.
 
@@ -203,7 +211,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A black pause between the two logos in the intro |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The story moves to Caraga State University with a new script, 44 covers and Rainbow Immortals |
+| **[Beta 164](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-164)** | Story mode with five careers, optional romance and its own tab |
 | **[Beta 157](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-157)** | Duplicates raise OVR, five card stats and stars, AFK diamonds, a new diamond icon, 77 achievements and 50 new collectibles |
 | **[Beta 152](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-152)** | Profile page with match history, trophies and 41 collectibles, and a picture to share |
 | **[Beta 149](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-149)** | Immortals League: seasons with a table, play-ins, playoffs, a bracket and a Best of 9 final |

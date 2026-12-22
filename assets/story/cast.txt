@@ -12,7 +12,7 @@ sol     | Sol         | Sol Villareal, 21   | girl | 1 | 1  | 4 | 2 | 0 | F0B04A
 andoy   | Andoy       | Andres Cruz, 23     | boy  | 5 | 0  | 1 | 3 | 0 | 3D6E9E | E9D9B8
 coach   | Coach Nestor| -                   | boy  | 5 | 9  | 1 | 3 | 1 | 2B2533 | B68CF0
 boy     | Mang Boy    | -                   | boy  | 1 | 1  | 1 | 4 | 0 | E5733A | FFF0C8
-nanay   | Nanay       | -                   | girl | 2 | 0  | 1 | 2 | 5 | 3F8F6B | F4E3B0
+nanay   | Mama        | -                   | girl | 2 | 0  | 1 | 2 | 5 | 3F8F6B | F4E3B0
 lolo    | Lolo Ising  | -                   | boy  | 2 | 9  | 1 | 3 | 1 | 8A6A44 | F4E3B0
 reyes   | Ms. Reyes   | -                   | girl | 5 | 2  | 2 | 1 | 1 | 3D66A9 | FFFFFF
 vesper  | Vesper      | Vera Lacson, 22     | girl | 0 | 4  | 5 | 0 | 5 | 8C1C2C | 1B1B1B
