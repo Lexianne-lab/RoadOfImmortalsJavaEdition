@@ -3,6 +3,11 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Duplicates now upgrade your first card every time: +1 OVR and stats up to OVR 105, and a star up to 5. Fully upgraded cards pay diamonds instead.
+- Every card has five stats: Laning, Mechanics, Map sense, Teamfight and Survival. They count in matches. Tap a card in Club to see them.
+- Already have separate copies? Tap Merge duplicates in Club.
+- Earn AFK diamonds while the game is closed, up to 12 hours. Claim them on Home.
+- Diamonds have a new icon.
 - New Profile page: set your name, club and text, and show your best card, stats, win rates and trophies. Open it at the top of Home.
 - Collect 41 icons, borders, covers and photos. Most come from the Immortals League. Rewards you already earned unlock right away.
 - New History tab with your last 30 games and every player's stats.
