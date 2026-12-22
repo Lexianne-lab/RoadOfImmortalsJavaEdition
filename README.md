@@ -10,7 +10,7 @@ A gacha esports-manager game for Android. Scout legends, build your Main Five, a
 
 ![Platform](https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Language](https://img.shields.io/badge/Java-native-C764F5?style=for-the-badge&logo=openjdk&logoColor=white)
-![Status](https://img.shields.io/badge/status-ALPHA-8A00C4?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-BETA-8A00C4?style=for-the-badge)
 ![Build](https://img.shields.io/badge/build-GitHub%20Actions-FFD700?style=for-the-badge&logo=githubactions&logoColor=black)
 
 </div>
@@ -54,7 +54,7 @@ Fill all five roles: **EXP · Jungle · Mid · Gold · Roam**.
 Start as **Balanghai Esports** or **Balanghai Empress**, then recruit rivals from across the league.
 
 ### ⚔️ Arena
-Every game is played over three phases (early, mid and late) and you need to win two. Pick **Best of 1, 3 or 5** against seven opponents:
+Every game starts with a **10-ban draft** against the other team, then a live simulation of about three minutes: early, mid and late game, one minute each. Ten role circles (E, J, M, G, R) move on the map while the text box calls each macro and micro play. Pick **Best of 1, 3 or 5** against seven opponents:
 
 | Opponent | OVR |
 |---|---|
@@ -77,35 +77,36 @@ Every game is played over three phases (early, mid and late) and you need to win
 
 🏆 **Collegiate Cup:** pay 💎 500 to enter, win three rounds, and take home 💎 3,000.
 
-### 📋 Missions
+### 📋 Missions and events
+- **Daily, weekly and legacy missions** pay diamonds and XP. Each manager level pays 💎 300, and every 5th level a Golden Ticket (SR or better).
+- **Weekly events** rotate every Monday: Violet Storm, Scrim Rush, Road to the Cup, Recycler Rave, Knockout Week, Campus Clash.
+- **Two Scout banners**, Balanghai and UAAP. Each has a weekly featured card that takes half of all SR and SSR pulls.
+- **Login streak:** 💎 500 on day 1, up to 💎 1,100 and a Golden Ticket on day 7.
 
-| Mission | Reward |
-|---|---|
-| Daily: scout once | 💎 500 |
-| Daily: play 1 series | 💎 500 |
-| Daily: win 2 series | 💎 400 |
-| Daily: beat DLSU or Blacklist | 💎 500 |
-| 🗡️ **Giant Slayer:** beat Blacklist in a Bo5 | 💎 3,000 |
-| 👑 **Balanghai Pride:** SR+ Esports five in the right roles | 💎 5,000 |
-| 👑 **Empress Reign:** SR+ Empress five in the right roles | 💎 5,000 |
+### 🤝 Card trade
+Two phones on the same Wi-Fi or hotspot swap one reserve card each with a one-time 7-digit code. Codes expire after 5 minutes.
 
-Log in each day for 💎 500, and new players start with 💎 6,000.
+### 🎧 Music
+Play mp3 and m4a files from the phone at original quality, or paste a YT Music link.
 
-### 🎬 Cinematic intro
-A 19-second opening sequence: studio card, the tagline, a particle build-up and a white flash, then the loading screen before the game eases in. Tap to skip.
+### 🎬 Intro
+CSU GaMEE fades into Balanghai Esports over 10 seconds, with two 8-bit notes. The loading screen follows on black for 7 seconds: the board lights up, the crown lands and the title wipes in. Tap once to skip the logos, again to skip the loading screen.
 
 ---
 
 ## 📲 Get the APK
 
-The app is built automatically in the cloud, so you don't need Android Studio.
+1. Open [Releases](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases) and download the newest `RoadOfImmortals-b….apk`.
+2. Open it on your phone. Allow *install unknown apps* if asked.
+3. After that, use **Home → Updates** in the game.
 
-1. Open the **Actions** tab of this repository.
-2. Click the latest **Build APK** run. It should be green ✅.
-3. Download **`apk`** under *Artifacts* and unzip it.
-4. Open `app-debug.apk` on your phone. Allow *install unknown apps* if asked.
+> Alpha builds were signed with throwaway keys, so uninstall any alpha before installing the first Beta. That resets your save once.
 
-> Each cloud build is signed with a new debug key. If Android refuses to update over an older build, uninstall the old one first. Your save data resets when you do.
+### Publishing a new version
+1. Once only: in **Settings → Secrets and variables → Actions**, add a secret named `ROI_KEYSTORE` with the Beta signing key.
+2. Merge your changes, open **Actions → Build APK → Run workflow**, tick *Publish this build*, and run it on `main`.
+
+Never commit the key or post it anywhere. If it is lost, players must uninstall to update.
 
 ## 🖼️ Player art
 
@@ -125,10 +126,11 @@ Name each file after the player: **lowercase letters and digits only**, with no 
 ```text
 RoadOfImmortals-native.zip      the Android project (Gradle + Java)
 players/                        player PNGs, copied into the app on build
+assets/heroes/                  draft roster and hero art, add your own heroes here
 .github/workflows/              the Build APK workflow
 ```
 
-Inside the zip: `app/src/main/java/.../MainActivity.java` holds the whole game, with the intro video in `res/raw` and the launcher icons in `res/mipmap-*`.
+Inside the zip: `app/src/main/java/.../MainActivity.java` holds the core screens, with one file per feature beside it (`Draft`, `Sim`, `Match`, `Tunes`, `Weekly`, `Trade`, `TradeNet`, `Updater`). Launcher icons are in `res/mipmap-*`.
 
 ## 🛣️ Roadmap
 
@@ -136,8 +138,8 @@ Inside the zip: `app/src/main/java/.../MainActivity.java` holds the whole game, 
 - [ ] MVP stats for every player
 - [ ] Block Grind minigame and player training
 - [ ] Match predictor
-- [ ] Custom player drafting
-- [ ] Weekly missions and more achievements
+- [x] Hero drafting
+- [x] Weekly missions and events
 - [ ] Save export and import
 - [ ] Sound effects and music for the intro and SSR pulls
 
