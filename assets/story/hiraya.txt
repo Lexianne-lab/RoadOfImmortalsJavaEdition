@@ -1,0 +1,301 @@
+career: Mid | Say It Out Loud | She sees the whole map. Now she has to make someone hear it.
+hero: hiraya
+
+chapter: The Quiet One
+scene: home | night
+lolo [smile]: Then the boat had no sail. So the girl told the wind a story, and the wind came to listen.
+hiraya [smile]: Lolo, you always change the ending.
+lolo [laugh, hop]: Because you always ask for a better one. Your turn. How does it end?
+think: At home I can talk for hours. At home nobody tells me to keep the channel clear.
+narrator: Her last team had one rule for her: play mid, and don't talk. She was right most of the time. Quietly.
+scene: shop
+sagwan [smile]: You're Hiraya. In your last match you moved to the river nine seconds before their gank. Every time.
+hiraya [shy, sweat]: I... it was... a guess.
+sagwan [calm]: Nine seconds isn't a guess. Did you tell your team?
+> "I typed it. Nobody read it." | +2 | typed
+> Shake your head. | +1 | shake
+#typed
+hiraya [sad]: I typed it. They muted me in the second game.
+sagwan [angry, anger]: They muted the person with the map?
+goto: join
+#shake
+narrator: She shakes her head. It's easier than the long answer.
+sagwan [calm, lean]: Okay. You can tell me later. Or never. The seat is yours either way.
+#join
+enter: kidlat
+kidlat [smirk]: So she's good? She hasn't said a word.
+hiraya [worry]: Your... your left camp. They'll take it in ten seconds.
+kidlat [laugh]: No way. Nobody would even... hey. HEY! My camp!
+sagwan [laugh, hop]: Welcome to Team Layag, Hiraya.
+match: Shop Regulars | 84 | 80 | 0,1,0 | won | lost | You see everything. Say as much as you can.
+#won
+sagwan [smile]: You said four things that game. All four were right.
+hiraya [shy]: You counted?
+goto: end
+#lost
+sagwan [smile]: We lost. But you said four things, and all four were right. I was too slow to use them.
+hiraya [shock]: It wasn't my fault?
+#end
+sagwan [fierce, nod]: Next game, let's try for five.
+
+chapter: Dead Air
+scene: room
+title: City league, week 6
+coach [calm]: We need one voice in the fights. Right now we have four, and one of them is singing.
+kidlat [smirk, note]: It helps me farm.
+coach [smile]: I want Hiraya to make the calls.
+hiraya [shock, pop, !]: Me?
+think: My chest goes tight. The words are all there. They just stand in line and refuse to leave.
+> "I'll try. Be patient with me." | +2 | try
+> "Someone else should do it." | 0 | refuse
+#try
+hiraya [worry]: I'll try. I get stuck on words sometimes. Please don't finish them for me.
+barya [smile, nod]: Take all the time you want. I'll just be here, being poor.
+goto: arena
+#refuse
+hiraya [sad, sink]: Someone else should do it. Someone loud.
+coach [calm]: Loud is easy to find. Right is hard to find. Think about it.
+#arena
+scene: arena
+caster [fierce, hop]: Layag and Silver Harbor, tied late in the game! Everyone is grouping up!
+think: Bottom side is empty. It's a trap. Say it. Say it now.
+hiraya [worry, shake]: It's... it's a...
+fx: shake
+caster [shock]: Ambush! Layag walked right into it!
+narrator: Three seconds of dead air. She counts them for the rest of the week.
+hiraya [cry, sink]: I saw it. I saw it and I couldn't say it.
+sagwan [worry, lean]: Then we find a shorter word. What did you want to say?
+hiraya [sad]: "Trap."
+kidlat [calm]: What if you just say a color? Red means trap. I can hear "red" even while I'm singing.
+hiraya [smile]: Red. I can say red.
+scene: arena
+title: The next match
+match: Silver Harbor | 88 | 88 | -1,2,1 | won | lost | Short calls. Red means run. Green means go.
+#won
+caster [laugh, hop]: Layag dodge every single trap! It's like they can see the future!
+kidlat [laugh]: We can. She's right here.
+goto: end
+#lost
+barya [smile]: We lost, but did you hear yourself? "Red, red, green, GREEN!"
+hiraya [shy, laugh]: I yelled at you.
+#end
+hiraya [smile]: Two colors. That's two words more than last season.
+
+chapter: The Interview
+scene: arena
+title: Regional playoffs
+caster [smile]: And our player of the game is Hiraya! Come up here! How did you read them so well?
+narrator: One microphone. Bright lights. Eight hundred faces.
+hiraya [shock, shake]: I... I... w-we...
+caster [worry, sweat]: Take your time! Uh. Okay! Back to the desk!
+scene: campus
+narrator: By lunch there is an edit. By dinner, a comment from an old teammate: "Told you she can't talk."
+hiraya [sad]: Maybe the rule was for my own good. Play mid. Don't talk.
+vesper [calm]: That's a terrible rule.
+hiraya [shock, pop, !]: Vesper? From Crimson Court?
+vesper [calm]: They told me to smile more. I told them to win more. Then I made my own team.
+vesper [smirk]: I don't want to beat a quiet Hiraya in the final. It'd be boring.
+exit: vesper
+scene: home | night
+lolo [smile]: You're home early. How does the story end?
+hiraya [cry, sink]: The girl opened her mouth and nothing came out, Lolo.
+lolo [calm, lean]: Hm. You know I stuttered until I was forty?
+hiraya [shock, !]: You? You never stop talking!
+lolo [laugh]: I never stopped stuttering, either. I just stopped waiting for it to leave before I told my stories.
+> "Teach me to tell one. In front of people." | +2 | tell
+> "What if they laugh?" | +1 | laugh
+#tell
+hiraya [fierce]: Teach me. The real way. In front of people.
+lolo [smile, hop]: Good. Tomorrow, the barangay hall. Twelve children and one rude dog. The hardest crowd in the city.
+goto: ready
+#laugh
+hiraya [worry]: What if they laugh?
+lolo [smile, heart]: Then you'll have made people laugh. That's a very good job, apo.
+#ready
+scene: arena
+title: Regional semifinal
+hiraya [fierce]: Team. I'll s-say full sentences today. Some of them will be slow. Wait for them.
+pader [smile, nod]: We'll wait.
+#fight
+match: Iron Carabaos | 91 | 90 | 0,3,1 | won | lost | Your voice carries the mid game. Let them hear it.
+#lost
+hiraya [fierce]: That was my call, and it was wrong. Here's the n-next one. We have one more life.
+sagwan [smile]: Listen to her. She didn't even stop to breathe.
+goto: fight
+#won
+caster [smile]: Hiraya! Player of the game again! No pressure this time, we can just...
+hiraya [smile, lean]: G-give me the mic.
+hiraya [fierce, hop]: We're Team Layag. We read them because we t-talk to each other. That's all. Thank you.
+fx: confetti
+narrator: There's an edit of that one, too. Lolo Ising has it on repeat.
+
+chapter: The Call
+scene: stage
+title: Campus Nationals. Grand final, Game 6
+caster [fierce, hop]: Three games to two for Crimson Court! If Layag lose here, they're one game from going home!
+narrator: In row four, an old man in his best shirt is telling six strangers how the story ends.
+vesper [smirk]: You're loud today. Good. Now I know where to aim.
+hiraya [smile]: Aim. I'll t-tell you when you miss.
+exit: vesper
+sagwan [worry]: They've figured out red and green. They listen for it.
+> "Then we lie with colors and talk for real." | +2 | lie
+> "Then I'll call everything. Every second." | +1 | all
+#lie
+hiraya [smirk]: Then red means go today. And if it matters, I'll just say it. In whole words.
+kidlat [laugh, hop]: She's evil. I love it.
+goto: fight
+#all
+hiraya [fierce]: Then no more colors. I'll call all of it. Every second, all game.
+barya [shock]: That's a lot of words.
+hiraya [smile]: I've been s-saving them.
+#fight
+match: Crimson Court | 95 | 95 | 0,4,0 | won | lost | The mid game is yours. One clear call can end it.
+#lost
+hiraya [calm]: I heard where it went wrong. I can say it. Listen.
+sagwan [fierce, nod]: We're listening.
+goto: fight
+#won
+scene: stage
+caster [shock]: Everyone is low! Both teams are backing off! This will go long!
+think: No. Their front line is bluffing. Six seconds. Say it.
+hiraya [fierce, lean]: They have n-nothing left. Go in. All of us. NOW!
+fx: shake
+caster [shock, hop, !]: Layag turn around! They all turn at once! How did they know? The base is open! It's three to three!
+fx: confetti
+if: bond 6 | close
+vesper [smile, nod]: That was loud.
+hiraya [laugh]: Thank you.
+goto: glory
+#close
+ending: best
+kidlat [cry]: You said "all of us" and I ran before I even thought about it.
+hiraya [cry, heart]: You didn't wait for me to finish.
+kidlat [laugh, heart]: You HAD finished! It was a whole sentence!
+#glory
+title: Three games later
+narrator: Game 9. The trophy. The confetti. And a microphone, held out a little nervously.
+caster [smile]: Champions! Hiraya, would you like to...
+hiraya [laugh, hop]: Yes. Sit down. This is a l-long one.
+enter: lolo
+lolo [cry, heart]: That's my apo. She changed the ending!
+
+heart: Late Night Radio
+with: elio
+scene: home | night
+narrator: Campus radio, eleven at night. A warm voice and about nine listeners.
+elio [smile]: This is Elio, 22, still in Broadcasting, still awake. Tonight's question: what did you almost say today?
+think: Almost everything.
+narrator: She types a message. Deletes it. Then she looks at the phone number.
+> Call the show. | +2 | call
+> Send a text. | +1 | text
+#call
+hiraya [worry]: H-hi. I... I almost said...
+narrator: The line is quiet. He doesn't cough. He doesn't help. He just waits, live on the air, for eleven seconds.
+hiraya [smile]: I almost told my new team they're w-wonderful.
+elio [smile, heart]: That was worth every second of dead air. Thank you, caller.
+goto: end
+#text
+elio [calm]: A message here. "I almost told my new team they're wonderful." Whoever you are, I hope you get to say it.
+hiraya [shy]: He read it like it was important.
+#end
+think: He left room for it. I didn't know people could do that on purpose.
+
+heart: The Booth
+with: elio
+scene: room | night
+title: The radio booth
+elio [shock, sweat]: You're the caller! Sorry, sit, that chair's broken, that one too. Okay, we share the box.
+hiraya [laugh]: You're a lot m-messier than your voice.
+elio [laugh]: Everybody says that. Usually nicer.
+hiraya [calm]: Why did you wait? When I called. Most people f-finish it for me.
+> Ask him what he heard in the silence. | +2 | ask
+> Change the subject to the broken chairs. | 0 | chairs
+#ask
+elio [calm, lean]: I heard somebody building something. You don't walk into a house while people are still putting up the wall.
+think: Oh no. Oh no, that's a very good sentence.
+goto: froze
+#chairs
+elio [smile]: The chairs? They're donated. By an enemy, I think.
+#froze
+hiraya [sad]: I froze last week. In a game. I had the word and it wouldn't c-come.
+elio [calm]: I freeze every night before the red light goes on. Want to know my trick?
+> "Tell me." | +2 | trick
+> "You're only saying that to be nice." | -1 | doubt
+#trick
+elio [smile]: I pick one person and talk to just them. Lately I've been picking the caller with the eleven seconds.
+hiraya [shy, heart]: Oh.
+goto: end
+#doubt
+elio [calm]: I'm not. Look at my hand. It's shaking now, and we're not even on the air.
+hiraya [worry]: ...It is. I'm s-sorry. I'm not used to people meaning it.
+#end
+narrator: The red light goes on. For once, there are two people behind the microphone.
+
+heart: Signal
+with: elio
+scene: campus | rain
+title: Playoff week. The day after the interview
+narrator: After the interview. After the edit. She's under the big tree with her hood up.
+elio [calm]: I'm not going to ask if you're okay. I brought soup. It's only soup.
+hiraya [cry]: Did you s-see it?
+elio [calm]: I saw it. I turned it off, because it wasn't theirs to show.
+> "Can you just sit here with me?" | +2 | sit
+> "Tell me something embarrassing about you." | +2 | swap
+#sit
+narrator: He sits. The rain does all the talking. It's very good at it.
+goto: offer
+#swap
+elio [laugh, sweat]: I once said good night to my professor and added "love you." On air.
+hiraya [laugh, cry]: You did NOT.
+#offer
+elio [worry]: My producer wants to have you on the show, to answer them. I told her it's your voice, so it's your call.
+> "Not yet. But thank you for asking me first." | +2 | later
+> "Yes. Next Friday. I'll do it." | +2 | yes
+> "You should answer them for me." | -1 | forme
+#later
+hiraya [calm]: Not yet. But th-thank you for asking me first.
+elio [smile, nod]: Always. First, and as many times as you want.
+goto: end
+#yes
+hiraya [fierce]: Next Friday. No editing. If I get stuck, nobody t-touches the music.
+elio [smile, heart]: Nobody touches anything.
+goto: end
+#forme
+elio [calm]: I could. But I think you'd miss it afterward. I'll stand next to you, though. For as long as it takes.
+#end
+narrator: The soup is terrible. She finishes all of it.
+
+heart: On the Air
+with: elio
+scene: room | night
+title: The radio booth, one week after the final
+elio [smile]: Tonight we have a national champion, live. And we have, wow, four thousand listeners. Hi, everyone. Hi, Mom.
+hiraya [laugh]: Same question as the first n-night. What did you almost say today?
+elio [shy, sweat]: That's my line. I ask that.
+> "I'm asking you. Off the air." | +2 | tell
+> "Then let's answer it as friends." | 0 | friends
+#tell
+narrator: She reaches over and turns off the microphone herself.
+hiraya [shy]: I like you, Elio. I p-practiced it all week and I still got stuck on your name. I like getting stuck on it.
+if: love 8 | together
+elio [shy, lean]: I like you, too. I'm scared of doing this badly. Could we start with soup? Better soup?
+hiraya [smile, heart]: Soup is a very good f-first word.
+goto: end
+#together
+elio [cry, heart]: I've been almost saying that for five months. Every night, at eleven.
+hiraya [laugh]: You talk for a l-living!
+elio [laugh, hop]: I know! It was humiliating!
+fx: petals
+hiraya [calm]: Um. Elio. That light is still red.
+elio [shock, pop, !]: That's the OTHER microphone.
+narrator: Four thousand people heard it. Lolo Ising called the station to ask if they'd play it again.
+goto: end
+#friends
+elio [smile, heart]: Then as your friend: I almost said I'm proud of you. There. I said it.
+narrator: The show gets a second host. On most nights the best part is still the quiet.
+title: Friendship ending. Eleven Seconds
+goto: done
+#end
+ending: romance
+title: Romance ending. Eleven Seconds
+#done

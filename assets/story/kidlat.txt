@@ -1,0 +1,293 @@
+career: Jungle | Lightning Strikes Once | The most gifted player in the city has never needed anyone. That's the problem.
+hero: kidlat
+
+chapter: Solo Queue King
+scene: shop
+narrator: The top of the city ranking has one name on it. It has been the same name for seven months.
+kidlat [smirk]: Rank one. Again. Mang Boy, take a picture. Get my good side.
+boy [calm]: You have been here since breakfast. You don't have a good side anymore.
+enter: sagwan
+sagwan: Kidlat. We have a wall and a paddle. We need lightning.
+kidlat [smirk]: Team Layag? The one everybody quit? No offense, but I win one against nine all day.
+sagwan [smile]: Then it should be easy to win five against five.
+think: Teams mean waiting for people. Lightning doesn't wait.
+enter: pader
+pader [smile, hop]: Hi! I'm Pader! I'll hold your camp entrance if you want. I like standing in places.
+> "Fine. Just don't slow me down." | 0 | cold
+> "You'd guard my jungle? Nobody ever did." | +2 | warm
+#cold
+kidlat [smirk]: Fine. One game. Try not to slow me down.
+pader [smile, nod]: I'm very slow! But I'm very there.
+goto: game
+#warm
+kidlat [shock]: You'd stand there? For me? Nobody ever did that before.
+pader [laugh]: What do walls do on weekends? We stand there.
+#game
+sagwan [fierce]: One game against the regulars. If you hate it, you can go back to your lonely crown.
+match: Shop Regulars | 84 | 80 | 2,0,-1 | won | lost | You're faster than everyone. For now, that's enough.
+#won
+kidlat [smirk]: Eighteen takedowns. You're welcome.
+sagwan [calm]: And how many times did you say a word to us?
+think: Zero. I didn't notice until she asked.
+goto: end
+#lost
+kidlat [angry, anger]: I did everything right! I had eighteen takedowns!
+sagwan [calm]: And we lost. Isn't that interesting?
+#end
+kidlat [worry]: Okay. One more game. I want to see something.
+sagwan [smile, nod]: Monday. Bring your own water.
+
+chapter: Eighteen and Lost
+scene: room
+title: City league, week 7
+coach [calm]: I'm Coach Nestor. I taught history for thirty years. I know nothing about buffs. I know a lot about empires.
+kidlat [smirk]: Cool. So what happens to empires, Coach?
+coach [smile]: They fall when the king stops listening to the scouts.
+narrator: On the board: Kidlat, best score on the team, five games in a row. Team Layag, three losses in a row.
+barya [worry]: Can I ask something? When you take my wave, I can't buy anything. I'm just decoration.
+kidlat [angry]: I take it because I can carry with it!
+barya [sad, sink]: I could too. If you let me try.
+> "Then prove it. Take the next one." | +2 | share
+> "I'm rank one. You're not." | 0 | proud
+#share
+kidlat [calm]: Then prove it. The next wave is yours. Don't waste it.
+barya [shock, hop, !]: Really? I won't. I will hug that wave.
+goto: night
+#proud
+kidlat [angry]: I'm rank one, Barya. You're not. That's how it works.
+narrator: Nobody says anything. Someone's chair creaks. Practice ends early.
+#night
+scene: street | night
+think: My father was the best in every room too. Best salesman. Best singer. Nobody in our house could finish a sentence.
+kidlat [sad]: I promised I'd be great. I never promised I'd be like him.
+scene: arena
+caster [fierce]: Layag are on a losing streak, and today they face the Silver Harbor boys!
+match: Silver Harbor | 88 | 88 | 3,-1,-2 | won | lost | You start strong, but a team that doesn't talk gets weaker every minute.
+#won
+caster [smile]: Layag win! Kidlat did it all by himself again!
+kidlat [worry]: Why does he say it like a good thing?
+goto: end
+#lost
+caster [worry]: Twenty takedowns for Kidlat, and it's still a loss. How does that even happen?
+kidlat [sad, sink]: I know how it happens.
+#end
+coach [calm]: You heard it. Good. Hearing it is the hard part of the lesson.
+
+chapter: The Steal
+scene: arena
+title: Regional playoffs. One fight from elimination
+caster [fierce, hop]: The Lord is almost down! Whoever takes it takes the series!
+hiraya [worry]: Kidlat, wait for my call. Two of them are hiding. Please, wait!
+think: I can get it. I'm faster than her sentence.
+kidlat [fierce, lean]: I've got it!
+fx: shake
+caster [shock, pop]: Stolen! Kidlat went in alone, and the Lord goes to the other side!
+kidlat [shock, shake]: No. No, no, no.
+scene: room | night
+narrator: They survive the series by a thread. Nobody celebrates. Hiraya puts her headset down very gently.
+hiraya [sad]: I found my voice for this team. And you talked over it.
+exit: hiraya
+kidlat [sad, sink]: ...
+scene: river | night
+kidlat [sad]: Why are we at the river, Ate Sagwan? It's ten at night.
+sagwan [calm]: Get in the boat. Now paddle. As hard as you can.
+narrator: He is strong and very fast. The boat spins in a perfect, useless circle.
+kidlat [worry, sweat]: Okay. I get it. You could have just said it.
+sagwan [laugh]: I did. Eleven times. You were being lightning.
+> "I'm scared that without the numbers I'm nobody." | +2 | truth
+> "Teach me the rhythm." | +1 | rhythm
+#truth
+kidlat [cry]: If I'm not the best one in the room, I don't know who I am.
+sagwan [smile, heart]: You're the one who brings snacks and pretends he didn't. We like that one.
+goto: sorry
+#rhythm
+kidlat [fierce]: Then teach me. Slow. I'll follow you.
+sagwan [smile, nod]: Listen first. Then pull.
+#sorry
+scene: room
+hiraya [calm]: You're early.
+kidlat [worry]: I came to say sorry before anyone else could hear it. Then I thought, no. Everyone should hear it.
+kidlat [sad, sink]: I'm sorry, Hiraya. Your call was right. From now on, if you say wait, I'm a statue.
+hiraya [smile]: A statue? You?
+kidlat [smile, sweat]: A statue that vibrates a little.
+scene: arena
+title: Regional semifinal. Second chance
+#fight
+match: Northgate Titans | 91 | 90 | 0,2,2 | won | lost | Play at the team's speed. Wait for the call.
+#lost
+hiraya [fierce]: Again. This time we have one more life in the lower bracket. Same call, same rhythm.
+kidlat [fierce, nod]: Same statue.
+goto: fight
+#won
+caster [shock, hop]: He waited! Kidlat waited for the call, and Layag win it!
+hiraya [laugh, heart]: You vibrated a lot.
+kidlat [laugh, hop]: I was shaking so hard!
+
+chapter: Give It Away
+scene: stage
+title: Campus Nationals. Grand final, Game 4
+caster [fierce, hop]: Crimson Court lead two games to one! And all eyes are on two junglers tonight!
+vesper [smirk]: Kidlat. You should've joined us. With us you'd be a star. With them you're a delivery boy.
+think: A month ago I would've asked how much bigger the star is.
+> "I like delivering." | +2 | funny
+> "Watch the scoreboard, Vesper. The team one." | +1 | cool
+#funny
+kidlat [laugh]: I like delivering. Free shipping, too.
+vesper [angry, dots]: ...That's not an insult anymore, is it?
+goto: plan
+#cool
+kidlat [calm]: Watch the scoreboard. Not my line. The team one.
+vesper [smirk]: Cute. I will.
+#plan
+exit: vesper
+hiraya [calm]: They'll put three people on you. All game. They think you can't stand losing gold.
+kidlat [smirk]: Three on me? Then somebody on our side is very, very free.
+barya [shock, !]: Why is everyone looking at me?
+#fight
+match: Crimson Court | 95 | 95 | -2,2,3 | won | lost | Give up your own gold early and your team grows in the mid and late game.
+#lost
+kidlat [worry]: I rushed the second fight. That's on me. I'm saying it out loud so I don't do it again.
+sagwan [smile, nod]: Heard. Once more, together.
+goto: fight
+#won
+scene: stage
+caster [shock, hop]: The Lord is at one hit! Kidlat is right there! It's the steal of his life!
+hiraya [fierce]: Wait.
+narrator: And lightning stands still.
+caster [shock, pop, !]: He's a decoy! The whole Court jumped on him, and Barya is alone in their base!
+kidlat [laugh]: Go, Barya! It's yours! It's all yours!
+fx: confetti
+narrator: Final score line. Kidlat: two takedowns, one death, nineteen assists. The best game of his life.
+if: bond 6 | close
+vesper [calm]: Two takedowns. I put three people on two takedowns.
+kidlat [smile]: Free shipping.
+goto: glory
+#close
+ending: best
+narrator: A message from home. "Saw the game. You didn't take the last hit." Then, a minute later: "That was the best part."
+kidlat [cry, heart]: He watched. He actually watched.
+barya [smile, heart]: Come here, lightning. Group hug. Don't vibrate.
+#glory
+title: Five games later
+narrator: Game 9 ends with five hands on one trophy. Kidlat's is not the highest one. He made sure of it.
+kidlat [laugh, hop]: Take the picture, Mang Boy! And get everyone's good side!
+narrator: He's still rank one in the city. These days he forgets to check.
+
+heart: Off Beat
+with: jaya
+scene: campus
+narrator: The band room is next to the only quiet spot on campus. It's not quiet anymore.
+kidlat [angry]: Hey! Some of us are trying to watch replays out here!
+enter: jaya
+jaya [calm]: Some of us have a gig on Friday. Jaya. 21, Music major, drums. You're the guy who sings on voice chat.
+kidlat [shock, pop, !]: How do you know that?
+jaya [smirk]: You sing with the window open. You rush every chorus.
+think: Nobody has told me I rush. Not to my face. Not while smiling.
+> "Show me where I rush." | +2 | show
+> "I don't rush. Everyone else is slow." | 0 | proud
+#show
+kidlat [smirk, sweat]: Fine. Show me where.
+jaya [smile]: Everywhere. Sit. Tap the table. No, with me. With. Me.
+narrator: It takes forty minutes to get four bars right. He forgets about the replays.
+goto: end
+#proud
+jaya [laugh]: That's exactly what a person who rushes would say.
+narrator: She closes the window. Then she opens it again, just a little.
+#end
+jaya [smile]: Come back when you can hear the space between the notes.
+think: What space? There's a space?
+
+heart: The Space Between
+with: jaya
+scene: stage | night
+narrator: Friday. A small stage, a bad speaker, and Kidlat in the front row with a hotdog.
+jaya [fierce, hop, note]: One, two, three, four!
+think: She's the loudest person in the band, and she's watching everyone else. All of them. The whole time.
+narrator: After the show, she sits on her drum case, soaked and happy.
+kidlat [worry]: You stopped in the middle of the third song. For two whole seconds. Was that a mistake?
+jaya [laugh]: That was the best part! Everyone leaned in. Did you lean in?
+> "I almost fell off my chair." | +2 | lean
+> "I thought you messed up." | +1 | honest
+#lean
+kidlat [laugh, shy]: I almost fell off my chair. I lost the hotdog.
+goto: talk
+#honest
+kidlat [sweat]: I thought you messed up. I was about to clap so nobody would notice.
+jaya [shock, heart]: You were going to cover for me? That's really sweet, lightning.
+#talk
+jaya [calm]: So what's wrong? You've been smiling with only half your face since you got here.
+> "I have the best score on a team that keeps losing." | +2 | truth
+> "Nothing. Great show." | -1 | dodge
+#truth
+kidlat [sad]: I have the best score on a team that keeps losing. I don't think I leave room for anybody.
+jaya [calm, lean]: Then give them two seconds of silence and see what they do with it.
+goto: end
+#dodge
+jaya [calm]: Okay. When you want to stop rushing past it, I'm next to the window.
+#end
+narrator: He walks home. For once he doesn't take the shortcut.
+
+heart: Metronome
+with: jaya
+scene: room | night
+jaya [smile]: I brought you a present. It's a metronome. It's old, and it's been dropped a lot, like me.
+kidlat [smile]: You want me to slow down.
+jaya [calm]: No. I like you fast. I want you to know that you're choosing it.
+think: Nobody ever said it that way. Like fast was something I had, and not all I was.
+> "What if I'm boring when I'm slow?" | +2 | fear
+> "Stay. Play me something slow." | +2 | slow
+#fear
+kidlat [worry]: What if I'm boring when I'm slow?
+jaya [laugh]: You cried at a dog food commercial on Tuesday, and told me the whole plot. You are not boring.
+goto: miss
+#slow
+narrator: She taps a slow beat on his desk with two pens. He listens to all of it. He doesn't sing once.
+jaya [smile, heart]: Look at you. Four whole minutes.
+#miss
+jaya [worry]: My audition in Manila is the same day as your final. I can't be there.
+> "Go. Send me a voice message after." | +2 | go
+> "Can't you move it?" | -1 | move
+#go
+kidlat [fierce]: Go! Don't you dare rush it. Send me a message after, even if it's bad.
+jaya [cry, heart]: You just told ME not to rush.
+goto: end
+#move
+kidlat [sad]: Can't you move it?
+narrator: Tick, tick, tick, goes the metronome.
+kidlat [worry]: Sorry. No. That was the old me. Go. Be loud.
+#end
+narrator: When the day comes, she passes. He hears it in the first breath of the voice message, before she says a word.
+
+heart: Two Whole Seconds
+with: jaya
+scene: river
+title: The Sunday after the final
+jaya [smirk]: National champion with two takedowns. I watched it on the bus. I screamed. The driver stopped.
+kidlat [laugh]: Did you see the part where I stood still?
+jaya [calm]: I saw the part where everybody leaned in.
+> Leave two whole seconds. Then tell her. | +2 | tell
+> "You're my best friend outside the game." | 0 | friends
+#tell
+narrator: One. Two.
+kidlat [shy]: I like you, Jaya. I wanted to say that at the window. I'm glad I didn't rush it.
+if: love 8 | together
+jaya [smile, lean]: That was a really good pause. I need one, too. Manila starts in a month. Will you wait for the next bar?
+kidlat [smile, nod]: I know how to count now. Take your time.
+goto: end
+#together
+jaya [shy, heart]: I liked you at "Hey, some of us are trying to watch replays."
+kidlat [shock, !]: That was the first thing I ever said to you!
+jaya [laugh, hop]: See? You weren't the only one rushing.
+fx: petals
+narrator: Manila is four hours away. He keeps the metronome on his desk. She keeps his terrible singing on her phone.
+narrator: They call every night at nine. Sometimes nobody talks for a while. It's their favorite part.
+goto: end
+#friends
+jaya [smile, note]: And you're mine outside the band. You still owe me a hotdog.
+narrator: At her first big show, there's one guy in the front row who claps exactly on the beat.
+title: Friendship ending. The Space Between
+goto: done
+#end
+ending: romance
+title: Romance ending. The Space Between
+#done

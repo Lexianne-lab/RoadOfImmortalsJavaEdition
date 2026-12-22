@@ -3,6 +3,12 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- New Story mode, Row Your Destiny: a visual novel with a career for each role. Find it on Home and Play.
+- Follow Pader, Kidlat, Hiraya, Barya and Sagwan from a small computer shop to the national final. Avatars move, talk and change their faces.
+- Your answers build the team's bond, which helps in story matches. Each career has a normal and a best ending.
+- Optional ♥ romance scenes in every career, each with its own ending. Skip them and you miss no diamonds, tickets or cards.
+- Finish a career to get ◆ 1,900 in all, a Golden Ticket and that player's SSR card. Finish all five to open the epilogue.
+- 4 new achievements and 6 new icons, borders, covers and photos to collect.
 - Smoother intro: the CSU GaMEE logo fades to black before the Balanghai Esports logo appears.
 - 77 achievements in 232 tiers, for scouting, your club, matches, every mode, the league and daily play. 10 of them are secret.
 - 50 new icons, borders, covers and photos to collect, 91 in total. Achievement points unlock some of them.

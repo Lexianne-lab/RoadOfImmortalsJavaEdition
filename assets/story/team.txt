@@ -1,0 +1,39 @@
+career: Team | The Boat | Finish all five careers to open the last page.
+hero: sagwan
+
+chapter: Row Your Destiny
+scene: shop
+title: One month after the Nationals
+boy [laugh, hop]: Eleven computers! All eleven work! And look, a second fan. For customers!
+kidlat [smirk]: Mang Boy, is that our jersey in a frame?
+boy [shy, sweat]: It covers a hole in the wall.
+pader [laugh]: So it's a wall on a wall.
+exit: pader
+hiraya [smile]: Ate, someone's at the d-door. She's been standing there for ten minutes.
+sagwan [calm]: I know. I'm giving her time.
+narrator: A first-year college student. She holds a broken mouse like a passport.
+exit: hiraya
+barya [smile, lean]: Hi. Do you play? What lane?
+narrator: "Any lane," she says to the floor. "I'm not very good yet."
+think: I know that voice. I've heard it from all four of them. I've heard it from me.
+> "Neither were we. Come sit." | +2 | sit
+> "Do you like boats?" | +2 | boat
+#sit
+sagwan [smile, heart]: Neither were we. Come sit. Did you eat?
+goto: river
+#boat
+sagwan [smile, heart]: Do you like boats?
+kidlat [laugh]: Say yes. There are snacks.
+#river
+scene: river
+narrator: They say one balanghai could carry a whole family across the sea. Nobody remembers who was the strongest rower.
+narrator: They remember that everyone arrived.
+kidlat [smile]: So, Captain. What now? We won everything.
+sagwan [smirk]: We won one thing. The Immortals League starts in a week.
+hiraya [fierce]: Green.
+barya [fierce, hop]: Green!
+kidlat [laugh, hop]: GREEN!
+sagwan [laugh, hop, heart]: Then everybody, grab a paddle.
+fx: confetti
+narrator: To every GaMEEr who ever played the far lane, stayed quiet, worked a double shift, or carried too much: there's a seat for you.
+title: Thank you for playing Row Your Destiny

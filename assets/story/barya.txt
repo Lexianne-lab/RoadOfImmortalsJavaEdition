@@ -1,0 +1,283 @@
+career: Gold | Every Coin Counts | His family needs him to stop playing. He needs one season to show them why he can't.
+hero: barya
+
+chapter: Coins in a Jar
+scene: home
+nanay [calm]: Forty, sixty, eighty. Miko, did you eat? Don't tell me "later."
+barya [smile]: Later, Nay.
+nanay [angry, !]: Miko.
+narrator: Miko works mornings at the family carinderia, goes to class at noon, and owns one mouse with one good button.
+think: They call me Barya in the game. Loose change. I pick up every coin on the map. I learned it here.
+scene: shop
+sagwan [smile]: You never miss a last hit. I counted. Two hundred and eleven coins, zero missed.
+barya [shy]: You can't waste coins, Ate. Somebody dropped those.
+sagwan [laugh]: I want you as our Gold laner. Three practices a week.
+think: Three practices. That's three shifts. That's the electric bill.
+> "I have to tell you about home first." | +2 | tell
+> "Sure. No problem at all." | 0 | hide
+#tell
+barya [worry]: I work mornings. And my mother doesn't know I play. If I join, it has to fit around that.
+sagwan [calm, nod]: Then we practice at eight in the evening. The boat waits for its rowers.
+goto: game
+#hide
+barya [smile, sweat]: Sure! No problem at all. I have so much free time.
+think: I have eleven minutes of free time. I counted those too.
+#game
+boy [smirk]: New guy! My regulars say you're too poor to buy the good items.
+barya [smirk]: Ask me again in ten minutes.
+match: Shop Regulars | 84 | 80 | -1,0,2 | won | lost | Start slow. Pick up every coin. Get scary late.
+#won
+boy [shock, hop]: Six items! He bought the whole store!
+barya [laugh]: Coins add up, Mang Boy.
+goto: end
+#lost
+barya [worry]: One more item. I needed one more item.
+sagwan [smile]: Next time we'll buy you the two minutes.
+#end
+narrator: He runs home at eleven. There's rice under a plate and a note: "Eat. Don't say later."
+
+chapter: Double Shift
+scene: home
+title: City league, week 8
+nanay [worry]: Your professor called. You're sleeping in class.
+barya [worry, sweat]: It's a boring class, Nay.
+nanay [calm]: It's your scholarship, Miko.
+narrator: Wake at four. Cook. Class. Cook. Practice. Study. Sleep, maybe. Repeat for eight weeks.
+scene: room | night
+kidlat [angry]: Barya! You missed the whole wave! Are you even awake?
+barya [tired, zzz]: Mm? Sorry. The rice. I mean the lane.
+coach [worry]: Son, when did you last sleep a full night?
+> Tell Coach everything. | +2 | tell
+> "I'm fine. One more game." | 0 | fine
+#tell
+barya [sad, sink]: June, maybe. I can't drop work. I can't drop school. So I was going to drop sleep.
+coach [calm, nod]: Then we'll drop something of ours. Two practices, not three. And I'll help with the essays.
+goto: match
+#fine
+barya [tired, sweat]: I'm fine, Coach. One more game.
+narrator: He falls asleep in the loading screen. Nobody wakes him. Pader puts a jacket over him.
+coach [calm]: From now on, two practices a week. That's not a question.
+#match
+scene: arena
+title: That Saturday
+caster [smile]: Layag's young Gold laner Barya looks tired today, folks.
+match: Northgate Titans | 88 | 87 | -3,0,3 | won | lost | You're running on three hours of sleep. Stay alive until your items arrive.
+#won
+barya [smile, tired]: We won? Good. Can I sit on the floor for a second?
+goto: end
+#lost
+barya [sad]: I was slow. Everything was slow.
+sagwan [calm]: You were tired. Those are different things.
+#end
+scene: home | night
+nanay [angry]: What is this?
+narrator: On the table: a photo in the city paper. Team Layag. Her son, second from the right.
+barya [shock, shake]: Nay. I can explain.
+
+chapter: The Price
+scene: home | night
+nanay [sad]: Your father sold his motorcycle for your first year of college. And you're playing.
+barya [sad]: It isn't only playing, Nay. There's prize money. There are scholarships for...
+nanay [angry, shake]: And if you lose? Can we eat a scholarship for almost winning?
+think: She isn't cruel. She has just counted every coin, and I'm not in the budget.
+nanay [sad, sink]: No more, Miko. Please. I can't be scared of this too.
+exit: nanay
+scene: shop
+barya [sad, sink]: I'm quitting. I'm sorry. I washed the jersey.
+sagwan [sad]: ...Thank you for washing it.
+kidlat [worry]: That's it? We just let him go?
+sagwan [calm]: He's not a coin, Kidlat. We don't get to keep him because he's useful.
+narrator: The regionals start in three days. Barya goes home and peels onions, which is a good place to cry.
+scene: home
+hiraya [smile, sweat]: Table for f-four, please. Tita, is the adobo still available?
+nanay [shock]: You're the ones from the newspaper.
+pader [shy]: We're not here to take him back, po. We're just very hungry. And we can wash plates.
+narrator: They wash plates for three hours. Kidlat breaks two. He pays for three.
+kidlat [worry, sweat]: Tita, can I say one thing? I was the best player in this city, and nobody wanted to play with me. He stayed.
+nanay [calm]: ...Miko. When you play, are you happy, or are you just running away from here?
+> "Both. But mostly happy." | +2 | both
+> "I'm happy. And I'll finish school." | +2 | school
+#both
+barya [cry]: Both, Nay. But mostly happy. It's the one place where small things add up.
+goto: deal
+#school
+barya [fierce]: I'm happy. And I'll finish school. I'm not choosing the game over you. I'm asking for both.
+#deal
+nanay [calm]: Your grades stay up. You sleep. And I'm coming to watch, so I know who I'm angry at.
+barya [cry, hop, heart]: Yes, Nay!
+scene: arena
+title: Regional semifinal
+#fight
+match: Silver Harbor | 91 | 90 | -1,1,4 | won | lost | Somebody is watching you for the first time.
+#lost
+nanay [angry, !]: That big one with the hammer is cheating!
+barya [laugh]: He isn't, Nay. We get one more chance. Watch the coins, not the hammer.
+goto: fight
+#won
+caster [laugh, hop]: Barya with the last hit! Layag are going to the Nationals!
+fx: confetti
+nanay [shy]: I don't understand anything that happened. Why am I standing on a chair?
+
+chapter: Full Build
+scene: stage
+title: Campus Nationals. Grand final, Game 8
+caster [fierce, hop]: Four games to three! Crimson Court need one more win, and the title is theirs!
+narrator: Row two. A woman with a lunch box has made friends with the entire row.
+vesper [calm]: Your team is broke, Barya. We've starved your lane for three games.
+barya [smile]: I know. Can I tell you something? I grew up on this.
+exit: vesper
+kidlat [fierce]: They'll camp you again. Want me to take the wave so you can hide?
+> "No. Give me two minutes. I'll make it enough." | +2 | trust
+> "Take it. I'll live on the leftovers." | +1 | left
+#trust
+barya [fierce]: Two minutes, Kidlat. Give me two quiet minutes and I'll buy the whole store.
+kidlat [fierce, nod]: You'll get three.
+goto: fight
+#left
+barya [smirk]: Take it. I'll live on leftovers. You've had my mother's leftovers. You know.
+kidlat [laugh]: Okay, that's a real threat.
+#fight
+match: Crimson Court | 95 | 95 | -3,0,6 | won | lost | You'll be poor early. If you reach the late game, nobody can stop you.
+#lost
+barya [calm]: We were one item short. One. I can find one item.
+sagwan [smile]: Then let's go find it.
+goto: fight
+#won
+scene: stage
+caster [shock, hop]: Crimson Court are in the base! It's five against one! It's only Barya!
+narrator: Two hundred and eleven coins. Zero missed.
+barya [fierce, lean]: Full build.
+fx: shake
+caster [shock, pop, !]: One! Two! He's still up! Three! FOUR! Barya holds the base alone! It's four to four!
+fx: confetti
+nanay [laugh, hop]: THAT ONE'S MINE! I MADE THAT ONE!
+if: bond 6 | close
+vesper [shock]: We starved you. How?
+barya [smile]: You left some coins on the floor.
+goto: glory
+#close
+ending: best
+nanay [cry, heart]: Your father is on the phone. He can't talk. He's crying into the rice.
+barya [cry, heart]: Tell him I'll be home for the morning shift.
+nanay [laugh]: You will not! Tomorrow, you sleep.
+#glory
+title: One game later
+narrator: They win the final. The check is huge and made of cardboard. The real one comes three weeks later.
+barya [smile]: Nay, it's not a lot after we split it. But it's two semesters.
+nanay [smile, heart]: And a motorcycle? A small one?
+barya [laugh, hop]: Used, Nay. We don't waste coins.
+
+heart: Four in the Morning
+with: sol
+scene: street | night
+narrator: Four in the morning. Only two lights are on in the whole street. The carinderia, and the bakery across from it.
+enter: sol
+sol [smile]: You again. Same time, same sleepy face. I'm Sol, 21, Accounting. And bread.
+barya [smile]: Miko. Education. And rice.
+sol [laugh]: Trade you. Two hot pan de sal for one egg.
+think: Two for one. She's losing on that deal, and she studies Accounting. She must know.
+> "That's a bad trade for you. Take two eggs." | +2 | fair
+> "Deal!" | +1 | deal
+#fair
+barya [worry]: That's bad math for you. Take two eggs. And some soup.
+sol [shock, heart]: Nobody has ever negotiated against himself for me before.
+goto: end
+#deal
+sol [smirk]: Pleasure doing business. Same time tomorrow?
+barya [smile, nod]: I'm always here. I'm always, always here.
+#end
+narrator: They eat standing up in the middle of the empty street. The sun takes its time.
+
+heart: Ledger
+with: sol
+scene: street | night
+sol [worry]: You put salt in your coffee.
+barya [tired]: ...It's not bad.
+sol [calm]: When do you sleep, Miko? I made you a table. Look. You have twenty-six hours of work in a twenty-four hour day.
+> "You made me a table?" | +2 | table
+> "I'll sleep after the season." | 0 | later
+> "It's not your problem, Sol." | -1 | push
+#table
+barya [shy, heart]: You made me a table? With colors?
+sol [shy, anger]: Don't change the subject! ...Yes. The green ones are naps.
+goto: help
+#later
+sol [calm]: That's what my father said about his heart. "After the season." Please pick a different sentence.
+goto: help
+#push
+barya [angry]: It's not your problem, Sol.
+sol [sad]: No. I just thought it might be nice if somebody else was counting, too.
+barya [sad, sink]: I'm sorry. I'm so tired I'm being mean to the only good part of my morning.
+#help
+sol [fierce]: I open the shutters at four anyway. I'll open yours, too. You get thirty more minutes. No arguing.
+> "Then I'll wash your trays on Sundays." | +2 | trade
+> "I can't accept that." | 0 | refuse
+#trade
+sol [laugh, hop]: See, this is why I like doing business with you.
+goto: end
+#refuse
+sol [smile]: You're not accepting anything. I'm investing.
+#end
+narrator: Thirty minutes. He's had trophies that weighed less.
+
+heart: Onions
+with: sol
+scene: home
+narrator: The week he quit. He's on his ninth kilo of onions.
+sol [calm]: That's a lot of onions for a Tuesday.
+barya [cry]: It's the onions.
+sol [calm, lean]: Of course it is. Give me a knife. I've got some onions, too.
+> Tell her what the team meant to you. | +2 | tell
+> Ask about her onions instead. | +2 | ask
+#tell
+barya [sad]: Nobody on the team needed me to be useful. They were just happy when I showed up.
+sol [smile]: I know the feeling. It happens to me every day at four.
+goto: note
+#ask
+sol [sad]: I got into a school in Cebu once. I stayed, for the bakery. I'm not sorry. I just say hello to it sometimes.
+barya [calm]: That's a big thing to carry quietly.
+sol [smile, cry]: It's the onions.
+#note
+sol [worry]: Don't disappear on me when you're famous, okay? I know how that sounds. I'm not asking you to stay.
+> "Four o'clock is my favorite hour. I'm keeping it." | +2 | keep
+> "I'm not going to be famous." | +1 | modest
+#keep
+barya [smile, heart]: Four o'clock is my favorite hour of the day. I'm not giving it away.
+goto: end
+#modest
+sol [laugh]: You held a base against three people last week. My bread customers have opinions about it.
+#end
+narrator: Nanay watches from the kitchen door. She turns the radio down a little and says nothing at all.
+
+heart: Even Trade
+with: sol
+scene: street | night
+title: Four in the morning, after the finals
+narrator: Two lights in the whole street. Nanay told him to sleep in. He's standing outside anyway.
+sol [shock, pop, !]: You're a national champion! Go to bed!
+barya [smile]: I woke up at four. My body doesn't know we won.
+> "I have a trade for you." | +2 | tell
+> "I wanted to thank my friend first." | 0 | friends
+#tell
+barya [shy, sweat]: One cardboard check, slightly bent. And me, if you want. I like you, Sol. I counted it twice.
+if: love 8 | together
+sol [shy, lean]: That's a big trade. I'd like to look at the numbers. By which I mean, take me to lunch. In daylight.
+barya [laugh, heart]: Daylight! I've heard good things.
+goto: end
+#together
+sol [cry, laugh]: You can't offer yourself for free, Miko. What did I teach you about bad trades?
+barya [worry]: Then what's fair?
+sol [shy, heart]: Me. One for one. That's an even trade.
+fx: petals
+narrator: The pan de sal burns. It's the first batch she has ever burned. They eat it anyway.
+nanay [laugh, !]: I can SEE you two from the window! Invite her to breakfast, Miko! Properly!
+goto: end
+#friends
+sol [smile, heart]: You're welcome. Now eat this and go to sleep, champion.
+narrator: Some things don't need a bigger name. Two pan de sal, one egg, every day at four.
+title: Friendship ending. Two Lights On
+goto: done
+#end
+ending: romance
+title: Romance ending. Two Lights On
+#done
