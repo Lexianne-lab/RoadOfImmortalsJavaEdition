@@ -56,7 +56,8 @@ Two banners, **Balanghai** and **UAAP**. Each has a weekly featured card that ta
 
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - An SSR is guaranteed within 50 pulls.
-- A duplicate gives +1 OVR and a star, up to ★5.
+- A duplicate upgrades the first card you got: **+1 OVR and stats** up to OVR 105, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
+- Got separate copies from a trade or an older version? Tap **Merge duplicates** in Club.
 - The fictional UAAP players have 600 different anime faces, all drawn by the game's own code.
 
 ### 👥 Build your Main Five
@@ -70,6 +71,8 @@ Fill all five roles: **EXP, Jungle, Mid, Gold and Roam**. Start as **Balanghai E
 | Player in the wrong role | −5 OVR |
 | 3 or 4 players from one team | +2 team OVR |
 | All five from one team | +4 team OVR |
+
+**Card stats:** Laning, Mechanics, Map sense, Teamfight and Survival. Laning helps in the early game, Map sense in the mid game and Teamfight in the late game. Every star adds a point to the main stat of the card's role.
 
 **Card trade:** two phones on the same Wi-Fi or hotspot swap a card with a one-time 7-digit code. Both players type the code again to approve.
 
@@ -150,12 +153,14 @@ Eight teams play a full season, and a new one starts when it ends.
 <td align="center"><img src="docs/login.jpg" width="230" alt="The 7-day login pop-up"><br><b>7-day login</b></td>
 <td align="center"><img src="docs/ticket.jpg" width="230" alt="Choosing a card with a Rainbow Ticket"><br><b>Rainbow Ticket</b></td>
 <td align="center"><img src="docs/events.jpg" width="230" alt="Weekly event rewards"><br><b>Weekly events</b></td>
+<td align="center"><img src="docs/afk.jpg" width="230" alt="AFK diamonds with a Claim button on Home"><br><b>AFK diamonds</b></td>
 </tr>
 </table>
 </div>
 
 - **Daily login:** the reward claims itself when a new day starts. Day 4 adds a Golden Ticket and day 7 a Rainbow Ticket, then the 7 days start again.
 - **🌈 Rainbow Ticket:** pick any player from any team and get them as an SSR at OVR 100. You also earn one at 1,000 weekly event points, by winning 10 Cups and by beating the boss.
+- **💎 AFK diamonds:** earn 15 an hour while the game is closed, and up to 30 as your manager level grows. Claim them on Home. Storage fills up after 12 hours.
 - **Golden Ticket:** one pull that is always SR or better.
 - **Weekly events** change every Monday: Violet Storm, Scrim Rush, Road to the Cup, Recycler Rave, Knockout Week and Campus Clash.
 - **Missions:** daily, weekly and legacy missions pay diamonds and XP for your manager level.
@@ -168,7 +173,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Profile page with match history, trophies and 41 collectibles, and a picture to share |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Duplicates raise OVR, five card stats and stars, AFK diamonds, and a new diamond icon |
+| **[Beta 152](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-152)** | Profile page with match history, trophies and 41 collectibles, and a picture to share |
 | **[Beta 149](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-149)** | Immortals League: seasons with a table, play-ins, playoffs, a bracket and a Best of 9 final |
 | **[Beta 146](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-146)** | Update pop-up with the changelog when you open the game online |
 | **[Beta 143](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-143)** | Team Liquid PH boss at OVR 109, in Play and the Collegiate Cup |
