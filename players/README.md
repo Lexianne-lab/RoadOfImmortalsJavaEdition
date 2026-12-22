@@ -4,7 +4,7 @@ Drop each player's portrait here. CI copies this folder into the app at build ti
 
 - File name = player name in lowercase, letters and digits only (no spaces, dots or accents).
 - PNG, JPG or WEBP. Portrait (taller than wide) works best, about 600×850, face in the upper half.
-- Players without a file show a silhouette placeholder on their card.
+- Fictional UAAP players without a file get an anime face drawn by the game (`Portrait.java`). Everyone else shows a silhouette until a picture is added here.
 
 | Player | File |
 |---|---|
