@@ -3,6 +3,11 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Friend match: play your Main Five against a friend on the same Wi-Fi. One of you creates a 7-digit code in Play, and you both draft and watch the same match. Both phones need the same game version.
+- Team chemistry: five players who play, win and train together build a bond worth up to +3 OVR. Tap Team chemistry in Club to see why. With the same-team bonus, a line-up can have +4 at most.
+- A short tour for new players, from the first pull to the first match. You can skip it, or replay it from Help on Home.
+- New Help page: the tour, how a match works, and Send feedback, which copies a report and opens the CSU GaMEE page on Facebook.
+- 2 new achievements: Friendly Fire and Like Family.
 - A calmer look: Home, Play, Story, Music and Quests each fit on one screen with no scrolling, with smaller buttons and more blank space. A gold dot on Quests means a reward is waiting.
 - MVP screen after every game and series: the MVP's card, and takedowns, deaths, assists, gold and a rating for all ten players. Tap the button early to skip it.
 - Quick results in the Immortals League show it too. You can turn that off on the League page.

@@ -73,6 +73,9 @@ Fill all five roles: **EXP, Jungle, Mid, Gold and Roam**. Start as **Balanghai E
 | Player in the wrong role | −5 OVR |
 | 3 or 4 players from one team | +2 team OVR |
 | All five from one team | +4 team OVR |
+| Bond: five who play, win and train together | up to +3 team OVR |
+
+Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where yours comes from.
 
 **Card stats:** Laning, Mechanics, Map sense, Teamfight and Survival. Laning helps in the early game, Map sense in the mid game and Teamfight in the late game. Every star adds a point to the main stat of the card's role.
 
@@ -96,6 +99,10 @@ Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to B
 - Your first win unlocks the *Tidebreaker* mission: 💎 5,000 and a Rainbow Ticket.
 
 **⭐ MVP.** Every game and series ends with the MVP's card and the stats of all ten players: takedowns, deaths, assists, kill participation, gold and a rating. Tap a card in Club to see that player's career.
+
+<img src="docs/friend.jpg" align="right" width="230" alt="A friend match in the early game">
+
+**🤝 Friend match.** Play a friend on the same Wi-Fi or hotspot, Best of 1, 3 or 5. One of you creates a 7-digit code in **Play**, both draft on your own phone, and both see the same match. Both phones need the same game version. It is for fun only, with no diamonds at stake.
 
 **🔮 Match predictor.** Put 💎 100, 250 or 500 on your own team before a scrim, up to 5 times a day. The game shows your chance and your prize first. Diamonds have no real value and can't be bought or cashed out.
 
@@ -185,7 +192,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
 - Collect **146 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
-- Chase **86 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
+- Chase **88 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns the profile into a picture you can send to friends.
 
@@ -217,7 +224,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | MVP screen with stats for all ten players, player training, match predictor, save files, and a calmer layout that fits one screen |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Friend matches on the same Wi-Fi, team chemistry, a tour for new players, and a Help page with feedback |
+| **[Beta 171](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-171)** | MVP screen with stats for all ten players, player training, match predictor, save files, and a calmer layout that fits one screen |
 | **[Beta 168](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-168)** | The story moves to Caraga State University with a new script, 44 covers and Rainbow Immortals |
 | **[Beta 164](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-164)** | Story mode with five careers, optional romance and its own tab |
 | **[Beta 157](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-157)** | Duplicates raise OVR, five card stats and stars, AFK diamonds, a new diamond icon, 77 achievements and 50 new collectibles |
@@ -295,10 +303,10 @@ The build is signed with the `ROI_KEYSTORE` secret in **Settings → Secrets and
 - [x] Player training
 - [x] Match predictor
 - [x] Save export and import
-- [ ] Tutorial for new players
-- [ ] Friend matches on the same Wi-Fi
-- [ ] Team chemistry
-- [ ] Feedback button
+- [x] Tutorial for new players
+- [x] Friend matches on the same Wi-Fi
+- [x] Team chemistry
+- [x] Feedback button
 
 ---
 
@@ -318,6 +326,11 @@ Ayumi Nakagami
 Made with Love for the CSU-GaMEE Community.<br>
 This app is free. No in-app purchases are included in this app.<br>
 You can be a contributor!
+
+<br>
+
+**Questions or concerns about the game?**<br>
+[facebook.com/csugamee](https://www.facebook.com/csugamee), or **Help → Send feedback** in the game
 
 <br>
 
