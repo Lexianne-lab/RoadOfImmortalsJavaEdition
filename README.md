@@ -127,6 +127,34 @@ Eight teams play a full season, and a new one starts when it ends.
 - Play each game live or take a quick result. The season is saved after every game.
 - Champions earn 💎 8,000 and a Golden Ticket. The first title also completes a mission with a Rainbow Ticket.
 
+### 📖 Story mode: Row Your Destiny
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="docs/story.gif" width="230" alt="Two rivals talk in the rain"><br><b>A visual novel</b></td>
+<td align="center"><img src="docs/story-careers.jpg" width="230" alt="The list of careers"><br><b>One career per role</b></td>
+<td align="center"><img src="docs/story-heart.jpg" width="230" alt="A romance scene at four in the morning"><br><b>Optional romance</b></td>
+</tr>
+</table>
+</div>
+
+Open the **Story** tab in the bar at the bottom. One broken campus team, five players and the road to the national title. Each career has four chapters and its own struggle.
+
+| Role | Player | Career |
+|:--|:--|:--|
+| EXP | Pader | One bad dive made him a meme |
+| Jungle | Kidlat | The best in the city, and he plays alone |
+| Mid | Hiraya | She sees the whole map and has to find her voice |
+| Gold | Barya | Work, school, family and one season to prove himself |
+| Roam | Sagwan | The captain who carries everyone except herself |
+
+- **Your answers build the bond.** Each point gives +0.4 OVR in story matches, and a strong bond opens the best ending.
+- **Story matches** use Team Layag on the real match engine. Play live or take a quick result. After a loss, the team gets +3 OVR on the next try.
+- **♥ Romance scenes** are optional and pay no diamonds, tickets or cards.
+- A finished career pays 💎 1,900 in all, a Golden Ticket and that player's **SSR card at OVR 95**. All five open the epilogue.
+- The story is written in plain text files, so [you can add to it](assets/story/README.md). All people and teams in it are fictional.
+
 ### 🪪 Your profile
 
 <div align="center">
@@ -142,8 +170,8 @@ Eight teams play a full season, and a new one starts when it ends.
 
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
-- Collect **91 icons, borders, covers and photos** from the Immortals League, the Cup, the boss, events, achievements and milestones.
-- Chase **77 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
+- Collect **97 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
+- Chase **81 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns the profile into a picture you can send to friends.
 
@@ -224,6 +252,7 @@ You can be a contributor! Good places to start:
 |:--|:--|
 | [`players/`](players/README.md) | Player portraits. A picture here replaces the card's drawn face or silhouette |
 | [`assets/heroes/`](assets/heroes/README.md) | Your own original heroes and their icons |
+| [`assets/story/`](assets/story/README.md) | Story lines, scenes and characters, in plain text |
 | [`audio/`](audio/README.md) | Sound effects |
 | `RoadOfImmortals-native.zip` | The Android project, in plain Java with no libraries |
 

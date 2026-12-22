@@ -1,0 +1,309 @@
+career: EXP | The Wall | One bad dive made him a meme. One good dive can make him a legend.
+hero: pader
+
+chapter: The Far Lane
+scene: shop
+narrator: Barangay San Roque. Eleven computers, nine that work, and one electric fan that only points at the owner.
+boy [smirk]: Five more minutes, Diego! Your tab here is longer than your homework.
+pader [smile]: Last game, Mang Boy. Promise. For real this time.
+think: I always play the far lane. Nobody visits the far lane. It's quiet there, and nobody can see me mess up.
+enter: sagwan
+sagwan: You're Pader, right? You just held one against three for four minutes.
+pader [shy, sweat]: Ah, that? They were just bad at diving, po.
+sagwan [laugh]: They were not bad. I was one of the three.
+pader [shock, pop, !]: Hala. Sorry!
+sagwan [fierce]: I'm rebuilding Team Layag. I have a boat, a paddle and zero people. I need a wall.
+think: A real team. Real stages. Real people watching me.
+> "I'm in. Point me at a lane." | +2 | brave
+> "What if I let you down?" | +1 | honest
+#brave
+pader [fierce, hop]: I'm in. Point me at a lane and I'll hold it.
+sagwan [smile, nod]: That is exactly what a wall should say.
+goto: trial
+#honest
+pader [worry]: What if I let you down? In front of everyone?
+sagwan [smile, lean]: Then we go down together and paddle back up. That's what a boat is for.
+#trial
+boy [smirk, hop]: Touching. But my regulars booked that corner. Win it, and you can practice here for free on Mondays.
+sagwan [fierce]: Pader, ready? First match as a team.
+match: Shop Regulars | 84 | 80 | 1,0,0 | won | lost | Hold your lane and let the others work.
+#won
+boy [laugh, hop]: Mondays are yours! Not Tuesdays. Tuesdays I have rent to pay.
+pader [laugh, hop]: We won. Sagwan, we actually won!
+goto: end
+#lost
+boy [smile]: You lost. But you made my regulars sweat, and they never sweat. Mondays are yours.
+pader [shy]: I'll take it.
+#end
+sagwan [smile]: One seat filled. Four more to go.
+think: For the first time, somebody came to visit the far lane.
+
+chapter: The Clip
+scene: arena
+title: Two months later. City league, week 5
+caster [laugh, hop]: Layag against the Northgate Titans! And Pader is all alone up there against two of them!
+think: One low enemy, right under the tower. If I get him, it's my first highlight ever.
+sagwan [worry]: Pader, leave it. We're not there yet.
+> Dive. This is the moment. | 0 | dive
+> Wait for the team. | +1 | wait
+#dive
+pader [fierce, lean]: I have him. I have him!
+goto: fail
+#wait
+pader [worry]: Okay. Backing off... wait, he's turning on me. I have to fight!
+#fail
+fx: shake
+caster [shock, pop]: He dives! He misses! And the tower deletes him! Oh no. Oh, that one will be on the internet forever.
+pader [shock, shake]: ...
+scene: room | night
+narrator: It took eleven minutes. Then the clip had music. Then it had a crying cat on it.
+pader [sad, sink]: Four hundred thousand views. Someone made my face a sticker.
+narrator: "WALL? MORE LIKE DOORMAT." Nine thousand likes.
+think: The far lane was quiet. This is not quiet.
+kidlat [smirk]: Bro, at least you're famous.
+hiraya [angry, !]: Kidlat!
+kidlat [worry, sweat]: Sorry. Bad joke. Really bad joke. Are you okay?
+> "No. I'm not okay." | +2 | open
+> "It's fine. It's funny." | 0 | mask
+#open
+pader [sad]: No. I read every comment. I can't stop reading them.
+hiraya [worry, lean]: Then give me your phone. You can have it back after practice. I'll answer your mom.
+pader [smile]: She sends a lot of good-morning flowers. Be ready.
+goto: game
+#mask
+pader [smile, sweat]: It's fine! It's funny. The cat is a nice touch.
+think: I said it was funny. Then I stayed up until four reading strangers.
+#game
+scene: arena
+title: The rematch
+sagwan: Same team, same lane. The crowd brought the stickers. Do you want to sit this one out?
+pader [fierce]: No. If I hide now, I'll hide forever.
+match: Northgate Titans | 87 | 86 | -3,1,2 | won | lost | The crowd is loud and your hands are cold. The early game will be hard.
+#won
+caster [shock, hop]: The doormat is a door again, and it's locked! Layag win!
+pader [smile]: Breathe. That's one.
+goto: end
+#lost
+caster [worry]: Northgate take it, but look at that top lane. He stood there the whole game.
+pader [sad]: I lost. But I stayed.
+#end
+sagwan [smile, nod]: You stayed. Remember that part.
+
+chapter: The Empty Seat
+scene: room | night
+title: Regional playoffs. The night before
+narrator: The practice room. One chair is empty, and everybody is pretending not to look at it.
+enter: barya
+barya [worry]: He's not answering. His last message was "you're better off with someone else."
+scene: street | rain
+enter: pader
+pader [sad]: If I don't play, there's no new clip. Simple.
+enter: rook
+rook [calm]: You're Pader. I'm Rook. Crimson Court, same lane as you.
+pader [worry, sweat]: You came to laugh too?
+rook [calm]: I came for siomai. But since you're here, I've watched your clip about fifty times.
+pader [angry, anger]: Of course you did.
+rook [smirk]: The dive was right. The timing was one second early. Nobody else in this region even sees that angle.
+pader [shock, pop, !]: It was... right?
+rook: You were alone. That's why it looked stupid. Next time, bring your friends one second closer.
+exit: rook
+think: Fifty times. My rival studied my worst day and found something good in it.
+> Call the team and say sorry. | +2 | call
+> Go to the shop and practice the dive. | +1 | drill
+#call
+pader [cry, sink]: Guys. I'm sorry I ran. I was scared of a cat with my face on it.
+enter: sagwan
+sagwan [laugh, heart]: We're outside Mang Boy's. We never left. Bring siomai.
+goto: morning
+#drill
+scene: shop | night
+pader [fierce]: Again. One second later. Again.
+enter: boy
+boy [smile]: It's two in the morning. Your whole team is asleep on my floor, waiting for you. Tell them you're here.
+pader [cry, heart]: They're all here?
+#morning
+scene: arena
+title: Regional semifinal
+caster [fierce, hop]: Layag against the Iron Carabaos! The strongest front line in the region!
+pader [fierce, nod]: I'm not better alone. I'm better one second later, with four people behind me.
+#fight
+match: Iron Carabaos | 91 | 90 | -1,2,2 | won | lost | Hold the front line until your team arrives.
+#lost
+sagwan [worry]: That one's gone. But this bracket gives us a second life. Again?
+pader [fierce, hop]: Again. I'm not leaving this seat.
+goto: fight
+#won
+caster [laugh, hop]: The Wall holds! Team Layag are going to the Campus Nationals!
+fx: confetti
+kidlat [laugh, hop]: Bro! New sticker! This one has a crown!
+pader [laugh]: Okay. That one I'll save.
+
+chapter: One Second Later
+scene: stage
+title: Campus Nationals. Grand final, first to five wins
+caster [fierce, hop]: Crimson Court lead Layag one game to zero. This is Game 2!
+narrator: Six thousand people. Some of them still have the old sticker.
+rook [smirk]: You came. Good. I'd hate to win against an empty chair.
+pader [smile]: I brought my friends this time.
+rook [fierce, nod]: Then show me the angle.
+exit: rook
+sagwan [calm]: Pader. Game 1 they walked over us. What do you see?
+> "They think I won't dive. Use that." | +2 | plan
+> "I'll hold. You four find the win." | +1 | hold
+#plan
+pader [smirk]: They still laugh when I stand near a tower. Let them laugh. Then count one second.
+hiraya [fierce, nod]: I'll count it out loud.
+goto: fight
+#hold
+pader [fierce]: Leave the far lane to me. All of it. Nobody has to visit.
+sagwan [smile]: We'll visit anyway.
+#fight
+match: Crimson Court | 95 | 95 | -1,1,4 | won | lost | Survive early. Your dive is worth more in the late game.
+#lost
+narrator: The base falls. But the hands on the desk aren't shaking this time.
+pader [fierce]: The angle was there. I saw it. Play it back in your head and go again.
+goto: fight
+#won
+scene: stage
+fx: shake
+caster [shock, pop]: Pader is under the tower. Oh no, it's the same dive! It's the same...
+hiraya [fierce]: One.
+caster [shock, hop, !]: He waited! They're all behind him! Four, five, the whole Court is gone! Pader opens the gate!
+fx: confetti
+narrator: The arena gets loud. It takes him a moment to understand that nobody is laughing.
+if: bond 6 | close
+rook [smile, nod]: One second later. Told you.
+pader [smile]: Thanks for watching it fifty times.
+goto: glory
+#close
+ending: best
+pader [cry, heart]: I was never alone up there, was I?
+sagwan [smile, heart]: Not since the shop, Pader. Not for one second.
+rook [smile]: Fifty-one times now. This one I'm keeping.
+#glory
+title: Seven games later
+narrator: The final goes all the way to Game 9. When the last base falls, five people lift one trophy.
+caster [laugh, hop]: Team Layag are your national champions!
+pader [laugh, hop]: Mang Boy! Are you watching? Put this one on the wall!
+narrator: The clip passes one million views that night. Same dive. New title: "THE WALL."
+
+heart: Sticker Artist
+with: lira
+scene: campus
+narrator: A table near the library. Hand-drawn stickers, five pesos each. One of them looks very familiar.
+enter: lira
+lira [smile]: Hi! Lira, 21, Fine Arts, tired. That one's a cat holding up a wall. It sells the best.
+pader [shy]: Why a wall?
+lira [laugh]: There's a guy at the computer shop who guards the far lane like it owes him rent. I got inspired.
+think: That's me. I'm the cat. I'm the cat?
+> "I think I know that guy. He'd love this." | +2 | sly
+> Buy all of them and run away. | +1 | run
+#sly
+pader [shy, sweat]: I know that guy. He'd love it. He would probably be too shy to say so.
+lira [smirk, lean]: Then tell him the artist wants to see him hold the lane again. For research.
+goto: end
+#run
+narrator: He buys forty stickers with all the coins in his bag and walks into a door.
+lira [laugh, hop]: Wait! You forgot your change! And your dignity!
+#end
+think: Forty cats on my wall now. Every one of them is standing his ground.
+
+heart: The Crying Cat
+with: lira
+scene: campus | rain
+lira [sad]: Pader. I have to tell you something, and you're allowed to hate me after.
+lira [sad, sink]: The crying cat on your clip is mine. I drew it last year. Someone took it and put it on you. But it's mine.
+think: The cat that kept me awake until four. She drew it.
+> "You didn't put it there. Someone else did." | +2 | kind
+> "I need a little time with that." | +1 | time
+> "So this is your fault." | -1 | blame
+#kind
+pader [calm]: You drew a cat. A stranger made it mean. Those are two different people.
+lira [cry, heart]: I practiced this speech for three days and you fixed it in one line.
+goto: umbrella
+#time
+pader [sad]: I need a little time with that. But thank you for telling me yourself.
+lira [calm, nod]: Take all of it. I'll be at the table.
+goto: umbrella
+#blame
+pader [angry]: So this is your fault.
+narrator: He regrets it before the sentence ends. She nods as if she had already said it to herself.
+pader [worry]: No. That wasn't fair. I'm sorry. I'm just tired of that cat.
+#umbrella
+lira [worry]: I reported every copy I could find. Three hundred and six. I'm on page nine.
+pader [shock]: You did that every night?
+lira [shy]: The rain's getting stronger. I have one umbrella and it's ugly. Do you want half?
+> Hold the umbrella for both of you. | +2 | hold
+> "You take it. I'm a wall. I'm waterproof." | +1 | joke
+#hold
+narrator: He holds it a little too far to her side. His left shoulder gets soaked. He doesn't mention it. She notices.
+goto: end
+#joke
+lira [laugh]: Walls get moldy, Pader. Get in here.
+#end
+think: The far lane is a lot of things. Tonight it's a very small umbrella.
+
+heart: Page One
+with: lira
+scene: room | night
+narrator: After the regionals, a sketchbook is waiting on his chair. On the cover: "For the wall."
+pader [calm]: It's me. Every page. Standing, falling down, eating siomai...
+enter: lira
+lira [shy, sweat]: You weren't supposed to open it while I'm still in the building.
+pader [smile]: You drew the dive.
+lira [calm]: From the other side. Everyone drew you failing. I drew what you were running toward.
+> "Nobody ever looked at it like that." | +2 | seen
+> "Can I keep this page?" | +1 | keep
+#seen
+pader [cry]: Nobody ever looked at it from there. Not even me.
+lira [smile, heart]: That's my whole job. Looking properly.
+goto: ask
+#keep
+lira [laugh]: You can keep the whole book, silly. It says so on the cover.
+#ask
+lira [shy]: I'll be at the final. I'm bringing a sign. Do you mind if people know whose sign it is?
+> "I'd like that. A lot." | +2 | yes
+> "Let's keep it quiet for now." | +1 | quiet
+#yes
+pader [shy, hop, heart]: I'd like that. I'd like that a lot.
+goto: end
+#quiet
+pader [shy]: Could we keep it ours for now? I'm still learning how to be looked at.
+lira [smile, nod]: Then I'll make a very small sign.
+#end
+narrator: He can't sleep that night either. It's a completely different kind of can't sleep.
+
+heart: One Second Closer
+with: lira
+scene: campus | night
+title: After the parade
+narrator: The campus is still throwing confetti. They're sitting behind the library, where it's quiet.
+lira [smile]: So. The most famous wall in the country is hiding behind a wall.
+pader [laugh, shy]: It's a family reunion.
+> "Lira, I like you. Can I say that out loud?" | +2 | tell
+> "I'm really glad you're my friend." | 0 | friends
+#tell
+pader [shy, sweat]: I like you, Lira. I've liked you for about forty stickers.
+if: love 7 | together
+lira [calm, lean]: I like you too. I think I'm still catching up to it, though. Can we go slow?
+pader [smile]: I play the far lane. Slow is my whole thing.
+lira [laugh, heart]: Then save me the seat next to you. I'm coming.
+goto: end
+#together
+lira [shy, heart]: Forty-one. I kept one. It's on my sketchbook. It's been there since the day you walked into that door.
+pader [shock, pop]: You saw the door?
+lira [laugh]: Everyone saw the door. Can I hold your hand?
+pader [smile, heart]: One second. Okay. Now.
+fx: petals
+narrator: This time he counted to one, and somebody was right there beside him.
+narrator: New sticker, not for sale: a wall and a girl with paint on her glasses, under one ugly umbrella.
+goto: end
+#friends
+lira [smile]: Me too. The best thing I ever drew was a stranger, and he turned out to be you.
+narrator: Every game after that, there's a very small sign in the crowd. It always has a cat on it.
+title: Friendship ending. The Far Lane, For Two
+goto: done
+#end
+ending: romance
+title: Romance ending. The Far Lane, For Two
+#done
