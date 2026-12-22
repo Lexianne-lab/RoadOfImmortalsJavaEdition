@@ -1,39 +1,49 @@
-career: Team | The Boat | Finish all five careers to open the last page.
+career: Team | PC 12 | Finish all five careers to open the last page.
 hero: sagwan
 
-chapter: Row Your Destiny
+chapter: PC 12
 scene: shop
-title: One month after the Nationals
-boy [laugh, hop]: Eleven computers! All eleven work! And look, a second fan. For customers!
-kidlat [smirk]: Mang Boy, is that our jersey in a frame?
-boy [shy, sweat]: It covers a hole in the wall.
-pader [laugh]: So it's a wall on a wall.
-exit: pader
-hiraya [smile]: Ate, someone's at the d-door. She's been standing there for ten minutes.
-sagwan [calm]: I know. I'm giving her time.
-narrator: A first-year college student. She holds a broken mouse like a passport.
+title: One month later
+boy [laugh, hop]: PC 12! Brand new! Well, secondhand! Look at it! It has ALL the keys!
+kidlat [shock]: Nong, is that our jersey in a frame?
+boy [calm]: There was a hole in the wall.
+kidlat [worry]: Did you put up our jersey because of us, or because of the hole?
+boy [calm]: It's a big hole.
+exit: kidlat
+barya [calm]: You're charging twenty-five for PC 12.
+boy [smirk]: It has all the keys.
+exit: barya
+hiraya [calm]: Ate. There's a g-girl outside. She's been reading the price list for ten minutes. It has two prices.
+sagwan [calm]: I saw. Don't look at her. Kidlat. KIDLAT. Don't look at her.
 exit: hiraya
-barya [smile, lean]: Hi. Do you play? What lane?
-narrator: "Any lane," she says to the floor. "I'm not very good yet."
-think: I know that voice. I've heard it from all four of them. I've heard it from me.
-> "Neither were we. Come sit." | +2 | sit
-> "Do you like boats?" | +2 | boat
+narrator: First year, by the lanyard. She has her own mouse. It's held together with a hair tie. She comes in, and goes straight to PC 11.
+pader [worry]: Um. Hi. That one's beside the toilet.
+narrator: "I know," she says. "Nobody stands behind you there."
+narrator: Pader opens his mouth, then turns around and looks at Joy.
+> Take PC 10. | +2 | sit
+> "Have you eaten?" | +2 | boat
 #sit
-sagwan [smile, heart]: Neither were we. Come sit. Did you eat?
+narrator: The G key's still broken. So is the chair. Joy sits down on it very carefully.
+sagwan [calm]: Hi. Is somebody using this one?
 goto: river
 #boat
-sagwan [smile, heart]: Do you like boats?
-kidlat [laugh]: Say yes. There are snacks.
+sagwan [calm]: Have you eaten?
+narrator: "I had chips."
+sagwan [smile]: So no.
 #river
-scene: river
-narrator: They say one balanghai could carry a whole family across the sea. Nobody remembers who was the strongest rower.
-narrator: They remember that everyone arrived.
-kidlat [smile]: So, Captain. What now? We won everything.
-sagwan [smirk]: We won one thing. The Immortals League starts in a week.
-hiraya [fierce]: Green.
-barya [fierce, hop]: Green!
-kidlat [laugh, hop]: GREEN!
-sagwan [laugh, hop, heart]: Then everybody, grab a paddle.
+scene: gate
+title: The Green Gate, 6 PM
+narrator: The jeeps are full. The siomai guy is here. Six people are waiting for him to finish a customer who has ordered eleven.
+pader [shock]: Rook?
+rook [calm]: I took the bus.
+kidlat [calm]: So the Immortals League. It starts next week. Different teams. Real ones. We'll get destroyed, right?
+hiraya [calm]: P-probably.
+barya [calm]: Is there an entrance fee?
+sagwan [smirk]: I already sent the form.
+kidlat [shock, laugh]: When?
+sagwan [calm]: Before the Nationals. It was cheaper.
+barya [cry]: Kap.
+narrator: The tarpaulin is still on the gate. Somebody has drawn a mustache on Barya and a small hard hat on Pader. Nobody's going to take it down.
 fx: confetti
-narrator: To every GaMEEr who ever played the far lane, stayed quiet, worked a double shift, or carried too much: there's a seat for you.
+narrator: Every year somebody new sits down at PC 11. Say hi. It smells a little. You get used to it.
 title: Thank you for playing Row Your Destiny
