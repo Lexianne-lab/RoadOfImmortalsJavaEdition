@@ -3,6 +3,10 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- 77 achievements in 232 tiers, for scouting, your club, matches, every mode, the league and daily play. 10 of them are secret.
+- 50 new icons, borders, covers and photos to collect, 91 in total. Achievement points unlock some of them.
+- Progress you already made counts where your save shows it.
+- The AFK diamonds box on Home is slimmer.
 - Duplicates now upgrade your first card every time: +1 OVR and stats up to OVR 105, and a star up to 5. Fully upgraded cards pay diamonds instead.
 - Every card has five stats: Laning, Mechanics, Map sense, Teamfight and Survival. They count in matches. Tap a card in Club to see them.
 - Already have separate copies? Tap Merge duplicates in Club.
