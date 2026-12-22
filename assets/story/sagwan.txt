@@ -4,7 +4,7 @@ hero: sagwan
 chapter: Four Messages
 scene: room
 title: Batok Hall. The start of the semester
-narrator: Four messages, all sent between 9:02 and 9:06 PM. "sorry kap." "sorry kap." "sorry kaayo Ate Joy." "same."
+narrator: Four messages, all sent between 9:02 and 9:06 PM. "sorry kap." "sorry kap." "sorry talaga Ate Joy." "same."
 sagwan [smile]: Okay! Four chairs. That's less to stack.
 coach [calm]: Miss Magbanua. You could join another team. That Crimson one asked for you.
 sagwan [calm]: They have a dress code, Coach.
@@ -13,7 +13,7 @@ sagwan [worry]: You're not in the team.
 coach [smile]: I have a key to this room. I'm in the team.
 narrator: She takes the names off the whiteboard. The marker was permanent. She uses alcohol, then her sleeve, then she just puts a calendar over it.
 scene: shop
-narrator: Three weeks at Nong Boy's. She pays for one hour, sits for five, and keeps notes on the back of a Dendrology handout.
+narrator: Three weeks at Mang Boy's. She pays for one hour, sits for five, and keeps notes on the back of a Dendrology handout.
 boy [smirk]: Who are you spying on? Do I get a percentage?
 sagwan [calm]: PC 11 says sorry to the minions. PC 2 has never said please. PC 8 types a whole sentence, deletes it, then she's right. PC 6 cheats your timer.
 boy [shock]: PC 6 WHAT?
@@ -37,20 +37,20 @@ narrator: She had a speech. It was in the binder. She has left the binder in Bat
 sagwan [worry]: Um. Sit. Has everybody eaten?
 match: Shop Regulars | 84 | 80 | 0,1,1 | won | lost | Your first match with all five seats filled.
 #won
-pader [laugh, hop]: Daog ta! Kap! We won! Do we... is there a handshake?
+pader [laugh, hop]: Panalo! Kap! We won! Do we... is there a handshake?
 sagwan [laugh]: There's a form.
 goto: end
 #lost
 pader [sad]: Are you going to message us one by one?
 sagwan [shock]: What? No. Who told you about that?
-pader [shy]: Nong Boy tells everyone everything.
+pader [shy]: Mang Boy tells everyone everything.
 #end
 narrator: She writes five names on the calendar, over the place where the other four were. This time she uses a pencil.
 
 chapter: Nine Times
 scene: room
 title: City league, week 9
-narrator: 6:10 AM. Pader: "kap nagmata na ka? someone commented again." 6:11 AM. She's awake.
+narrator: 6:10 AM. Pader: "kap gising ka na ba? someone commented again." 6:11 AM. She's awake.
 hiraya [angry]: He's s-singing on comms, Ate. The same song. Four days.
 kidlat [angry]: It has a different BRIDGE!
 sagwan [smile]: Kidlat, push to talk. Hiraya, I'll message you after. Barya, your essay's in the blue folder. Pader, block him. Has everyone eaten?
@@ -86,7 +86,7 @@ sagwan [smile]: No, no, mine. I'll fix it. I'll put it on the list.
 scene: street | night
 narrator: Her dorm gate, 10:15 PM. She has her key out. A tricycle passes, then the same tricycle, going back.
 sagwan [tired]: Okay.
-narrator: At 10:35 the guard comes over and asks if she lost something. She says, "I'm okay, Manong." It's the ninth time today. He opens it for her.
+narrator: At 10:35 the guard comes over and asks if she lost something. She says, "I'm okay po, Kuya." It's the ninth time today. He opens it for her.
 
 chapter: Lost and Found
 scene: arena
@@ -144,7 +144,7 @@ sagwan [laugh]: Get out of my WAY! I can't see!
 pader [laugh]: Sorry, Kap!
 narrator: They don't move.
 
-chapter: Tabang
+chapter: Tulong
 scene: stage
 title: Campus Nationals, CSU Gymnasium. Grand final, Game 9
 caster [fierce, hop]: Four to four! Last game of the year! My voice is gone, this is somebody else's voice!
@@ -179,7 +179,7 @@ goto: fight
 scene: stage
 caster [shock]: Sagwan's caught! All five of them are on her! She has walked in front of everybody all season and this time there's nobody in front of HER!
 narrator: Her thumb is on the mic button. She has never used this word on comms. She doesn't have it in the binder.
-sagwan [fierce, lean]: TABANG!
+sagwan [fierce, lean]: TULONG!
 fx: shake
 caster [shock, hop, !]: They were already coming! Pader! Kidlat! Hiraya's shouting, I can hear her from HERE! Barya's barefoot! The base! THE BASE! THAT'S IT! THAT'S IT!
 fx: confetti
@@ -190,7 +190,7 @@ coach [cry]: I have no historical comparison, Miss Magbanua.
 goto: glory
 #close
 ending: best
-kidlat [cry, laugh]: You said "tabang"! You said it so LOUD! I got goosebumps! Look! LOOK at my arm!
+kidlat [cry, laugh]: You said "tulong"! You said it so LOUD! I got goosebumps! Look! LOOK at my arm!
 sagwan [cry, laugh]: I see it.
 barya [cry]: You owe the jar ten pesos. That's a new word.
 narrator: She checks her pockets. Hiraya is already paying for it.
@@ -325,7 +325,7 @@ andoy [smile]: Okay. I like you, too. I should have said that one first.
 goto: end
 #together
 sagwan [shy, heart]: I like you. I wrote it on my hand so I wouldn't turn it into a schedule. Look.
-narrator: Her left hand says GANAHAN KO NIYA. Under it, smaller: "eggs, laundry."
+narrator: Her left hand says GUSTO KO SIYA. Under it, smaller: "eggs, laundry."
 andoy [shy]: I'm above the eggs.
 sagwan [laugh]: You're way above the eggs.
 fx: petals

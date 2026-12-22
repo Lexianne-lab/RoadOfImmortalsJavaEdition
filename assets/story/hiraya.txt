@@ -41,7 +41,7 @@ goto: end
 sagwan [calm]: You talked four times. I was too slow on three of them. Sorry.
 hiraya [shock]: You're s-sorry?
 #end
-narrator: The group chat is called "layag (FINAL na jud)." She sends one message at 11:58 PM. It's a map with nineteen arrows on it.
+narrator: The group chat is called "layag (FINAL na talaga)." She sends one message at 11:58 PM. It's a map with nineteen arrows on it.
 kidlat [worry]: Is this for ME? Why are sixteen of the arrows for me?
 
 chapter: Red

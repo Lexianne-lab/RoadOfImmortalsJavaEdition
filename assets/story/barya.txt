@@ -11,7 +11,7 @@ barya [sad]: He's already in the jeep.
 nanay [smirk]: ...Then put it in the jar.
 narrator: Miko, second year Math, Batok Hall. He has a scholarship with a grade requirement and a mouse with one good button.
 scene: shop
-narrator: He buys his time at Nong Boy's in fifteen-minute pieces. PC 6, because PC 6 runs one minute long and nobody has noticed.
+narrator: He buys his time at Mang Boy's in fifteen-minute pieces. PC 6, because PC 6 runs one minute long and nobody has noticed.
 sagwan [calm]: Two hundred and eleven last hits. You missed none.
 barya [worry]: Is there a fee?
 sagwan [worry]: For what?
@@ -115,7 +115,7 @@ title: Friday. Munggo day
 narrator: Regionals start in three days. He's on his ninth kilo of onions when the lunch crowd goes quiet.
 hiraya [calm]: Table for f-four, please.
 nanay [calm]: You're the ones from the gate.
-pader [worry, sweat]: We just want lunch, Tita. Sorry kaayo. We have money. We have... Kidlat, do we have money?
+pader [worry, sweat]: We just want lunch, Tita. Pasensya na po. We have money. We have... Kidlat, do we have money?
 kidlat [worry]: I have thirty pesos. It's a long story.
 nanay [calm]: Then you'll wash.
 narrator: They wash. Two and a half hours. Kidlat breaks a plate. While apologizing for it he breaks another one.

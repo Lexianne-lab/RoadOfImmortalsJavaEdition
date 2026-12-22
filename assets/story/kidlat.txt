@@ -3,7 +3,7 @@ hero: kidlat
 
 chapter: Rank One
 scene: shop
-kidlat [smirk, hop]: Rank one! Seven months! Nong, take a picture. No, from the left. My left. My other left.
+kidlat [smirk, hop]: Rank one! Seven months! Mang Boy, take a picture. No, from the left. My left. My other left.
 boy [calm]: That will be five pesos.
 kidlat [shock]: For a PICTURE?
 boy [calm]: You're blocking the electric fan.
@@ -20,7 +20,7 @@ kidlat [worry]: Like... for the whole first camp?
 > "Nobody's ever offered that." | +2 | warm
 > "Just don't touch my buff." | 0 | cold
 #warm
-kidlat [calm]: Bay, nobody's ever offered that. People usually offer to report me.
+kidlat [calm]: Pre, nobody's ever offered that. People usually offer to report me.
 pader [smile]: I can also do that.
 goto: game
 #cold
@@ -198,10 +198,10 @@ goto: glory
 #close
 ending: best
 narrator: His phone buzzes on the desk. PAPA. "saw it. why didnt u take the lord"
-narrator: Then: "ur mama is shouting." Then, after three minutes of typing: "good game dong"
+narrator: Then: "ur mama is shouting." Then, after three minutes of typing: "good game nak"
 hiraya [calm]: Are you c-crying?
 kidlat [cry]: No. It's the smoke machine. Did they turn on the smoke machine?
-pader [calm]: There's no smoke machine, bay.
+pader [calm]: There's no smoke machine, pre.
 #glory
 title: Five games later
 narrator: In the trophy photo his eyes are closed and his mouth is open. He was telling everyone to look at the camera.

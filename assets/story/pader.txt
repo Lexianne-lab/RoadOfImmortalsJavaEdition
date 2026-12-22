@@ -3,18 +3,18 @@ hero: pader
 
 chapter: PC 11
 scene: shop
-narrator: Nong Boy's Computer Shop, across the highway from the Green Gate. Twenty pesos an hour. PC 11 is in the corner, beside the toilet.
+narrator: Mang Boy's Computer Shop, across the highway from the Green Gate. Twenty pesos an hour. PC 11 is in the corner, beside the toilet.
 boy [smirk]: PC 11. You're four hours in. Do you live here now? Should I put you on the water bill?
-pader [shy]: Last game, Nong. Promise.
+pader [shy]: Last game na po, promise.
 boy [calm]: You said that when it was still daytime.
 think: PC 11 smells a little. But nobody stands behind you at PC 11.
 enter: sagwan
 sagwan [smile]: Hi. Is somebody using PC 10?
-pader [worry]: The G key is broken there. And the chair. And, kanang... it's beside me.
+pader [worry]: The G key is broken there. And the chair. And, ano... it's beside me.
 sagwan [laugh]: Perfect. You're the EXP laner who sat under his tower for four minutes while three people hit him.
-pader [shock, sweat]: Sorry kaayo. Were you on my team?
+pader [shock, sweat]: Sorry, sorry talaga. Were you on my team?
 sagwan [smirk]: I was one of the three.
-pader [shock, pop, !]: Hala.
+pader [shock, pop, !]: Luh.
 sagwan [calm]: I'm Joy. Sagwan in game. I'm putting a team together, Team Layag. Practice is in Batok Hall, Mondays and Thursdays. Have you eaten?
 pader [worry]: I had chips.
 sagwan [calm]: So no.
@@ -34,7 +34,7 @@ boy [smile]: Then there's no pressure.
 match: Shop Regulars | 84 | 80 | 1,0,0 | won | lost | Hold your lane and let the others work.
 #won
 boy [angry]: PC 3 to PC 7, you're all banned. Joke. Pay first, then you're banned.
-pader [laugh, hop]: Daog ta! Did you see? I didn't do anything and it worked!
+pader [laugh, hop]: Panalo tayo! Did you see? I didn't do anything and it worked!
 goto: end
 #lost
 boy [smile]: You lost to a guy who was eating noodles the whole time. Mondays are yours. Somebody has to fix this.
@@ -66,7 +66,7 @@ caster [laugh]: Can we see that again? We're going to see that again.
 scene: room | night
 title: Batok Hall, 9 PM
 narrator: By nine the clip has a song. By ten someone has pasted a crying cat over his face.
-kidlat [laugh]: Bay, you're trending in Cabadbaran. My cousin sent it to me. She doesn't even play.
+kidlat [laugh]: Pre, you're trending in Cabadbaran. My cousin sent it to me. She doesn't even play.
 hiraya [angry]: Kidlat.
 kidlat [worry, sweat]: What? It's four hundred thousand. That's more than Butuan. That's like, everyone in Butuan and their dogs.
 barya [calm]: Do they pay you for it?
@@ -75,7 +75,7 @@ narrator: He has refreshed the page six times since he said that.
 > Hand your phone to Hiraya. | +2 | open
 > Put it face down on the table. | 0 | mask
 #open
-pader [sad]: Can somebody hold this? I keep, kanang... I'm just going to keep looking.
+pader [sad]: Can somebody hold this? I keep, ano... I'm just going to keep looking.
 hiraya [calm]: P-password?
 pader [shy]: One one one one one one.
 hiraya [shock]: I'm changing that, too.
@@ -128,7 +128,7 @@ rook [calm]: So go at 14:07.
 narrator: A jeep stops. Rook looks inside, counts the people, and hangs on at the back like he's done it all his life.
 exit: rook
 > Open the group chat. | +2 | call
-> Cross the road to Nong Boy's. | +1 | drill
+> Cross the road to Mang Boy's. | +1 | drill
 #call
 narrator: Pader is typing... Pader is typing... Pader sent a photo of a bag of rice.
 enter: sagwan
@@ -323,10 +323,10 @@ lira [laugh]: The National Champion of the Philippines, sitting in a puddle.
 pader [worry]: Is it a puddle? I thought the grass was just cold.
 narrator: She sits down beside him. In it. She has the sign under her arm, and one corner has gone soft.
 pader [shy]: I have the first sticker. From the forty. It's on my mouse. I didn't tell you because it's a little gross now.
-> "Ganahan ko nimo. That's all. That's the whole thing." | +2 | tell
+> "Gusto kita. That's all. That's the whole thing." | +2 | tell
 > "You're the best thing that came out of that clip." | 0 | friends
 #tell
-pader [shy, sweat]: Ganahan ko nimo. I like you. I had a longer version, but I lost it at the part with the puddle.
+pader [shy, sweat]: Gusto kita. I like you. I had a longer version, but I lost it at the part with the puddle.
 if: love 7 | together
 lira [shy]: I like you too. I'm also failing one subject and I haven't slept since Tuesday. Can I like you slowly?
 pader [smile]: I waited four minutes under a tower once.

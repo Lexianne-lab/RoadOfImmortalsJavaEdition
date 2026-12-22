@@ -5,7 +5,7 @@ chapter: PC 12
 scene: shop
 title: One month later
 boy [laugh, hop]: PC 12! Brand new! Well, secondhand! Look at it! It has ALL the keys!
-kidlat [shock]: Nong, is that our jersey in a frame?
+kidlat [shock]: Mang Boy, is that our jersey in a frame?
 boy [calm]: There was a hole in the wall.
 kidlat [worry]: Did you put up our jersey because of us, or because of the hole?
 boy [calm]: It's a big hole.

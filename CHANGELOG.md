@@ -4,6 +4,7 @@ The game shows these lines in its update pop-up. Add one short line per change a
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
 - The story now takes place at Caraga State University: Batok Hall, the Library, the CSU Gymnasium, BBC Food, the Carabao Center, the COFES Bldg, the CSU Field and the Green Gate.
+- The Library, Batok Hall, the CSU Gymnasium and the COFES Bldg are drawn to look more like the real ones.
 - All five careers, the ♥ scenes and the epilogue are rewritten, with new jokes, new trouble and a carabao named Ma'am.
 - 44 new covers for your profile, one for each big moment in the story. Chapters and endings you already finished count.
 - See all of them under Memories in the Story tab. Locked ones tell you how to earn them.
