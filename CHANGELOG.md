@@ -3,7 +3,7 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
-- New Story mode, Row Your Destiny: a visual novel with a career for each role. Find it on Home and Play.
+- New Story mode, Row Your Destiny: a visual novel with a career for each role. It has its own Story tab in the bar below.
 - Follow Pader, Kidlat, Hiraya, Barya and Sagwan from a small computer shop to the national final. Avatars move, talk and change their faces.
 - Your answers build the team's bond, which helps in story matches. Each career has a normal and a best ending.
 - Optional ♥ romance scenes in every career, each with its own ending. Skip them and you miss no diamonds, tickets or cards.

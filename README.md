@@ -139,7 +139,7 @@ Eight teams play a full season, and a new one starts when it ends.
 </table>
 </div>
 
-One broken campus team, five players and the road to the national title. Each career has four chapters and its own struggle.
+Open the **Story** tab in the bar at the bottom. One broken campus team, five players and the road to the national title. Each career has four chapters and its own struggle.
 
 | Role | Player | Career |
 |:--|:--|:--|
