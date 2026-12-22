@@ -46,4 +46,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -z "$KEYSTORE" ]; then echo "::error::Add the ROI_KEYSTORE secret before publishing, or players can't install the next update."; exit 1; fi
-          gh release create "beta-$ROI_BUILD" out/*.apk --target "$GITHUB_SHA" --title "Road of Immortals Beta $ROI_BUILD" --generate-notes
+          python3 .github/release_notes.py > notes.md
+          cat notes.md
+          gh release create "beta-$ROI_BUILD" out/*.apk --target "$GITHUB_SHA" --title "Road of Immortals Beta $ROI_BUILD" --notes-file notes.md

@@ -125,7 +125,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Team Liquid PH boss at OVR 109, in Play and the Collegiate Cup |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Update pop-up with the changelog when you open the game online |
+| **[Beta 143](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-143)** | Team Liquid PH boss at OVR 109, in Play and the Collegiate Cup |
 | **[Beta 138](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-138)** | The classic battle screen is back |
 | **[Beta 135](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-135)** | 7-day login pop-up, Rainbow Ticket, rainbow cards at OVR 100, new 1,000-point event reward |
 | **[Beta 132](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-132)** | Cleaner text on the Credits page |
