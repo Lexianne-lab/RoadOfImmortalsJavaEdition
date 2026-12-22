@@ -3,6 +3,14 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- A calmer look: Home, Play, Story, Music and Quests each fit on one screen with no scrolling, with smaller buttons and more blank space. A gold dot on Quests means a reward is waiting.
+- MVP screen after every game and series: the MVP's card, and takedowns, deaths, assists, gold and a rating for all ten players. Tap the button early to skip it.
+- Quick results in the Immortals League show it too. You can turn that off on the League page.
+- Tap a card in Club to see that player's games, win rate and MVP awards.
+- Player training: tap a card and pay diamonds for +1 OVR and stats. A card has 5 levels, trains once a day, and your club can train 3 times a day.
+- Match predictor: put 100, 250 or 500 diamonds on your own team before a scrim, up to 5 times a day. You see your chance and your prize first.
+- Save file: export your whole club to a file and import it on another phone. You see what is in the file first, and you can undo an import.
+- 4 new achievements and 5 new icons and photos to collect.
 - The story now takes place at Caraga State University: Batok Hall, the Library, the CSU Gymnasium, BBC Food, the Carabao Center, the COFES Bldg, the CSU Field and the Green Gate.
 - The Library, Batok Hall, the CSU Gymnasium and the COFES Bldg are drawn to look more like the real ones.
 - All five careers, the ♥ scenes and the epilogue are rewritten, with new jokes, new trouble and a carabao named Ma'am.
