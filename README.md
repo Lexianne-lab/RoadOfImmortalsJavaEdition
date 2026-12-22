@@ -81,7 +81,14 @@ Fill all five roles: **EXP, Jungle, Mid, Gold and Roam**. Start as **Balanghai E
 
 Every game opens with a **10-ban draft** from **40 original heroes**, with 30 seconds a turn. The match then plays out in about three minutes across early, mid and late game. Role circles move over the three lanes, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**.
 
-Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
+Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Then face the boss. Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
+
+<img src="docs/boss.jpg" align="right" width="230" alt="The Team Liquid PH boss entrance">
+
+**🌊 Boss: Team Liquid PH (OVR 109).** Sanford, KarlTzy, Sanji, Teddy and Jaypee are the hardest five in the game, with their own entrance and play calls. You can't scout them. You can only beat them.
+
+- They wait in one of every three Collegiate Cup finals, where the prize doubles to 💎 6,000.
+- Your first win unlocks the *Tidebreaker* mission: 💎 5,000 and a Rainbow Ticket.
 
 | Strategy | Stronger | Weaker |
 |:--|:-:|:-:|
@@ -89,6 +96,8 @@ Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to B
 | Early aggression | Early +5 | Late −4 |
 | Objective control | Mid +5 | Early −4 |
 | Late game | Late +5 | Mid −4 |
+
+<br clear="right">
 
 ### 🎁 Rewards every day
 
@@ -103,7 +112,7 @@ Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to B
 </div>
 
 - **Daily login:** the reward claims itself when a new day starts. Day 4 adds a Golden Ticket and day 7 a Rainbow Ticket, then the 7 days start again.
-- **🌈 Rainbow Ticket:** pick any player from any team and get them as an SSR at OVR 100. You also earn one at 1,000 weekly event points and by winning 10 Cups.
+- **🌈 Rainbow Ticket:** pick any player from any team and get them as an SSR at OVR 100. You also earn one at 1,000 weekly event points, by winning 10 Cups and by beating the boss.
 - **Golden Ticket:** one pull that is always SR or better.
 - **Weekly events** change every Monday: Violet Storm, Scrim Rush, Road to the Cup, Recycler Rave, Knockout Week and Campus Clash.
 - **Missions:** daily, weekly and legacy missions pay diamonds and XP for your manager level.
@@ -116,6 +125,7 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Team Liquid PH boss at OVR 109, in Play and the Collegiate Cup |
 | **[Beta 138](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-138)** | The classic battle screen is back |
 | **[Beta 135](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-135)** | 7-day login pop-up, Rainbow Ticket, rainbow cards at OVR 100, new 1,000-point event reward |
 | **[Beta 132](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-132)** | Cleaner text on the Credits page |
