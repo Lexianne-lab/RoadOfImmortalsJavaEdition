@@ -99,6 +99,31 @@ Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to B
 
 <br clear="right">
 
+### 🏆 Immortals League
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="docs/league.jpg" width="230" alt="The grand final and the playoff bracket"><br><b>Follow the bracket</b></td>
+<td align="center"><img src="docs/champions.jpg" width="230" alt="The champion screen with the trophy"><br><b>Lift the trophy</b></td>
+</tr>
+</table>
+</div>
+
+Eight teams play a full season, and a new one starts when it ends.
+
+| Stage | Format |
+|:--|:--|
+| League | 7 single games. The top 6 go through, and the top 2 skip the play-ins |
+| Play-ins | Best of 3. Lose and you are out |
+| Playoffs | Best of 5 with an upper and a lower bracket |
+| Grand final | Best of 9 with the immortality rule |
+
+- **🛡️ Immortality rule:** the upper bracket team has a shield and wins the final at 4 games. If the other team gets to 4 first, the shield breaks and the first to 5 wins.
+- **No repeats:** in the play-ins and playoffs, a team can't pick a hero it already used in that series. All heroes come back after games 4 and 8.
+- Play each game live or take a quick result. The season is saved after every game.
+- Champions earn 💎 8,000 and a Golden Ticket. The first title also completes a mission with a Rainbow Ticket.
+
 ### 🎁 Rewards every day
 
 <div align="center">
@@ -125,7 +150,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Update pop-up with the changelog when you open the game online |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Immortals League: seasons with a table, play-ins, playoffs, a bracket and a Best of 9 final |
+| **[Beta 146](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-146)** | Update pop-up with the changelog when you open the game online |
 | **[Beta 143](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-143)** | Team Liquid PH boss at OVR 109, in Play and the Collegiate Cup |
 | **[Beta 138](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-138)** | The classic battle screen is back |
 | **[Beta 135](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-135)** | 7-day login pop-up, Rainbow Ticket, rainbow cards at OVR 100, new 1,000-point event reward |
@@ -190,7 +216,7 @@ The build is signed with the `ROI_KEYSTORE` secret in **Settings → Secrets and
 - [x] Hero draft
 - [x] Weekly missions and events
 - [x] Sound effects for the intro and SSR pulls
-- [ ] Season mode with a league table and playoffs
+- [x] Season mode with a league table and playoffs
 - [ ] MVP stats for every player
 - [ ] Player training
 - [ ] Match predictor
