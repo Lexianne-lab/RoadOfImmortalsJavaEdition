@@ -124,6 +124,24 @@ Eight teams play a full season, and a new one starts when it ends.
 - Play each game live or take a quick result. The season is saved after every game.
 - Champions earn 💎 8,000 and a Golden Ticket. The first title also completes a mission with a Rainbow Ticket.
 
+### 🪪 Your profile
+
+<div align="center">
+<table>
+<tr>
+<td align="center"><img src="docs/profile.jpg" width="230" alt="A manager profile with a gold cover and border"><br><b>Show your club</b></td>
+<td align="center"><img src="docs/collection.jpg" width="230" alt="Covers in the collection"><br><b>Collect covers and more</b></td>
+<td align="center"><img src="docs/history.jpg" width="230" alt="A game in the match history with its stats"><br><b>Review your games</b></td>
+</tr>
+</table>
+</div>
+
+- Set your manager name, club name and a short text about you.
+- Show your best card, stats, win rate in each mode, trophies and league seasons.
+- Collect **41 icons, borders, covers and photos**. Most come from the Immortals League, others from the Cup, the boss, events and milestones.
+- The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
+- **Share** turns the profile into a picture you can send to friends.
+
 ### 🎁 Rewards every day
 
 <div align="center">
@@ -150,7 +168,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Immortals League: seasons with a table, play-ins, playoffs, a bracket and a Best of 9 final |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Profile page with match history, trophies and 41 collectibles, and a picture to share |
+| **[Beta 149](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-149)** | Immortals League: seasons with a table, play-ins, playoffs, a bracket and a Best of 9 final |
 | **[Beta 146](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-146)** | Update pop-up with the changelog when you open the game online |
 | **[Beta 143](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-143)** | Team Liquid PH boss at OVR 109, in Play and the Collegiate Cup |
 | **[Beta 138](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-138)** | The classic battle screen is back |

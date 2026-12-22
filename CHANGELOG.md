@@ -3,6 +3,11 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- New Profile page: set your name, club and text, and show your best card, stats, win rates and trophies. Open it at the top of Home.
+- Collect 41 icons, borders, covers and photos. Most come from the Immortals League. Rewards you already earned unlock right away.
+- New History tab with your last 30 games and every player's stats.
+- See your league seasons and seasonal achievements.
+- Share your profile as a picture.
 - New mode: Immortals League. Play a full season with a league table, play-ins and playoffs. Find it on the Play page.
 - Follow the bracket all the way to a Best of 9 grand final.
 - Immortality rule: the upper bracket team wins the final at 4 games, unless the other team gets to 4 first and breaks the shield. Then the first to 5 wins.
