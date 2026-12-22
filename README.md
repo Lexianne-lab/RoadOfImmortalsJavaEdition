@@ -90,7 +90,7 @@ Two phones on the same Wi-Fi or hotspot swap one reserve card each with a one-ti
 Play mp3 and m4a files from the phone at original quality, or paste a YT Music link.
 
 ### 🎬 Intro
-A 7-second opening on black: the board lights up, the crown lands and the title wipes in. Tap to skip.
+CSU GaMEE fades into Balanghai Esports over 10 seconds, with two 8-bit notes. The loading screen follows on black for 7 seconds: the board lights up, the crown lands and the title wipes in. Tap once to skip the logos, again to skip the loading screen.
 
 ---
 

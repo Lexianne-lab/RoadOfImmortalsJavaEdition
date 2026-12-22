@@ -11,4 +11,5 @@ All generated from scratch for this project with a Python synth script (no sampl
 | sfx_hit.ogg | Sword clash on every play in a match |
 | sfx_boom.ogg | Heavy impact: each SR/SSR clue (rising pitch), card reveal, bad plays, game and series results, recycler |
 | sfx_whoosh.ogg | Pack and match start |
+| sfx_notes.ogg | Two 8-bit notes on the Balanghai Esports logo in the intro |
 | sfx_chant.ogg | Looping stadium stomp drum during matches |
