@@ -134,6 +134,7 @@ Eight teams play a full season, and a new one starts when it ends.
 <tr>
 <td align="center"><img src="docs/profile.jpg" width="230" alt="A manager profile with a gold cover and border"><br><b>Show your club</b></td>
 <td align="center"><img src="docs/collection.jpg" width="230" alt="Covers in the collection"><br><b>Collect covers and more</b></td>
+<td align="center"><img src="docs/achievements.jpg" width="230" alt="The Achievements tab with points and tiers"><br><b>Chase achievements</b></td>
 <td align="center"><img src="docs/history.jpg" width="230" alt="A game in the match history with its stats"><br><b>Review your games</b></td>
 </tr>
 </table>
@@ -141,7 +142,8 @@ Eight teams play a full season, and a new one starts when it ends.
 
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
-- Collect **41 icons, borders, covers and photos**. Most come from the Immortals League, others from the Cup, the boss, events and milestones.
+- Collect **91 icons, borders, covers and photos** from the Immortals League, the Cup, the boss, events, achievements and milestones.
+- Chase **77 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns the profile into a picture you can send to friends.
 
@@ -173,7 +175,7 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Duplicates raise OVR, five card stats and stars, AFK diamonds, and a new diamond icon |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Duplicates raise OVR, five card stats and stars, AFK diamonds, a new diamond icon, 77 achievements and 50 new collectibles |
 | **[Beta 152](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-152)** | Profile page with match history, trophies and 41 collectibles, and a picture to share |
 | **[Beta 149](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-149)** | Immortals League: seasons with a table, play-ins, playoffs, a bracket and a Best of 9 final |
 | **[Beta 146](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-146)** | Update pop-up with the changelog when you open the game online |
