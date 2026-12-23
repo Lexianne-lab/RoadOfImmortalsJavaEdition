@@ -257,7 +257,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | UR+ cards move: a waving flag, purple petals, gold glitter and light around the frame |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The Home tab is an altar: a temple in the clouds with burning torches |
+| **[Beta 220](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-220)** | UR+ cards move: a waving flag, purple petals, gold glitter and light around the frame |
 | **[Beta 217](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-217)** | UR+ cards for Balanghai Esports and Empress players, with their own pull |
 | **[Beta 214](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-214)** | Manager Skills: step into a match once in each series |
 | **[Beta 211](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-211)** | Level up UR cards to OVR 120 with diamonds, and a stronger Team Liquid PH |

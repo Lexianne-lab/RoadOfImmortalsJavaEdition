@@ -3,6 +3,7 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- The Home tab is now an altar of immortals: your card stands in a temple in the clouds, with a burning torch in front of each pillar.
 - UR+ cards came alive: purple petals fall, gold glitter rises, light runs around the golden frame, and the royal cloth behind the player waves slowly like a flag.
 - UR+ cards are here: a royal new rarity above UR, only for the players of Balanghai Esports and Balanghai Empress. Each one is OVR 120 with the highest stats in the game and never needs a level up.
 - A UR+ card has a 0.1% chance in every scout, on both banners. Your 500th scout from this update is sure to give one, and so is every 1,500th after that. A lucky one doesn't reset the counter.
