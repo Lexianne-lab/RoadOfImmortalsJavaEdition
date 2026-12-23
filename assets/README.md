@@ -6,7 +6,7 @@ Everything in `assets/` is copied into the app at build time (`assets/ui`, `asse
 - `card_gamee.png`, `card_balanghai.png`: the two logo screens that open the game, in that order.
 - `intro_*.png`: pieces of the Beta loading screen, animated on black by the intro.
 - `logo_beta.png`: Beta logo, shown on the Credits page.
-- `ur_plus_*.webp`: the UR+ card behind and in front of the player, its badge, and the Balanghai crest in gold.
+- `ur_plus_*.webp`: the UR+ card in layers (the frame, the cloth that waves inside it, and what goes in front of the player), its badge, and the Balanghai crest in gold.
 - `video/ur_plus.mp4`: the castle film that opens the UR+ pull, without sound (its sound is `audio/ur_plus.ogg`). Made for this project.
 - `fonts/cinzel.ttf`: Cinzel, the letters of the UR+ pull. SIL Open Font License, see `cinzel-OFL.txt`.
 - `heroes/`: the draft roster, see its README.
