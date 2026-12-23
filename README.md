@@ -54,7 +54,16 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 | 🟪 SR | 14% | 90 to 94 |
 | 🟨 **SSR** | **1%** | **95 to 99** |
 | 🌈 **Rainbow SSR** | Rainbow Ticket or duplicates | **100+** |
+| 🔥 **UR** | **0.2%** | **103** |
 
+**🔥 UR cards are yours to design.** Each one burns with moving flames and lightning, and has its own pull animation. Add your photo, your player name, your team and your signature. The OVR, the role and the card design stay as they are.
+
+<img src="docs/ur.jpg" width="100%" alt="Three UR cards, two with a photo and a sample signature">
+
+<sub>The signatures in this picture are samples.</sub>
+
+- Drag the photo to crop it, pinch to zoom and turn it, and change its brightness, contrast and color. The signature is a PNG, in its own color, gold or white.
+- There is one UR card for each role. Another one of the same role upgrades it. UR cards can't be sold or traded.
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - An SSR is guaranteed within 50 pulls.
 - A duplicate upgrades the first card you got: **+1 OVR and stats** up to OVR 105, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
@@ -191,8 +200,8 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
-- Collect **147 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
-- Chase **88 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
+- Collect **148 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
+- Chase **90 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns the profile into a picture you can send to friends.
 
@@ -230,7 +239,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Christmas login with six OVR 99 players, reward pop-up with sound, MVP transition, red dots, and a new featured player every day |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Ultra Rare cards that burn, with your own photo, name, team and signature, and their own pull animation |
+| **[Beta 182](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-182)** | Christmas login with six OVR 99 players, reward pop-up with sound, MVP transition, red dots, and a new featured player every day |
 | **[Beta 177](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-177)** | Photos of the Balanghai Esports players on their cards |
 | **[Beta 174](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-174)** | Friend matches on the same Wi-Fi, team chemistry, a tour for new players, and a Help page with feedback |
 | **[Beta 171](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-171)** | MVP screen with stats for all ten players, player training, match predictor, save files, and a calmer layout that fits one screen |

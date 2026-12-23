@@ -15,4 +15,6 @@ All generated from scratch for this project with a Python synth script (no sampl
 | sfx_reward.ogg | Chime of the reward pop-up |
 | sfx_pop.ogg | Each item that lands in the reward pop-up |
 | sfx_bells.ogg | Sleigh bells when a Christmas player is claimed |
+| sfx_ur_rise.ogg | UR pull: heartbeat and rising fire before the burst |
+| sfx_ur_burst.ogg | UR pull: the burst, with a choir chord |
 | sfx_chant.ogg | Looping stadium stomp drum during matches |
