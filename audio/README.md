@@ -18,3 +18,5 @@ All generated from scratch for this project with a Python synth script (no sampl
 | sfx_ur_rise.ogg | UR pull: heartbeat and rising fire before the burst |
 | sfx_ur_burst.ogg | UR pull: the burst, with a choir chord |
 | sfx_chant.ogg | Looping stadium stomp drum during matches |
+
+`ur_plus.ogg` is the sound of the whole UR+ pull (23.5 seconds): the first 9.5 seconds play under the film. It is made the same way. License: CC0.
