@@ -67,7 +67,7 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - An SSR is guaranteed within 50 pulls.
 - A duplicate upgrades the first card you got: **+1 OVR and stats** up to OVR 105, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
-- **🏋️ Training:** tap a card in Club and pay diamonds for +1 OVR and stats. A card has 5 levels and stops at OVR 104. Each player trains once a day, and your club 3 times a day.
+- **🏋️ Training:** tap a card in Club, choose Train and pay diamonds for +1 OVR and stats. A card has 5 levels and stops at OVR 104. Each player trains once a day, and your club 3 times a day.
 - Got separate copies from a trade or an older version? Tap **Merge duplicates** in Club.
 - The fictional UAAP players have 600 different anime faces, all drawn by the game's own code.
 
@@ -239,7 +239,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Drag guides, nudge arrows and fine steps in the UR photo editor |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Tap any card to see it big with its stats, and UR cards match the size of the others |
+| **[Beta 190](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-190)** | Nudge arrows and fine steps in the UR photo editor |
 | **[Beta 187](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-187)** | Card trades finish with one tap, and you can message the other player |
 | **[Beta 184](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-184)** | Ultra Rare cards that burn, with your own photo, name, team and signature, and their own pull animation |
 | **[Beta 182](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-182)** | Christmas login with six OVR 99 players, reward pop-up with sound, MVP transition, red dots, and a new featured player every day |
