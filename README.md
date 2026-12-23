@@ -88,7 +88,7 @@ Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where y
 
 **Card stats:** Laning, Mechanics, Map sense, Teamfight and Survival. Laning helps in the early game, Map sense in the mid game and Teamfight in the late game. Every star adds a point to the main stat of the card's role.
 
-**Card trade:** two phones on the same Wi-Fi or hotspot swap a card with a one-time 7-digit code. Both players type the code again to approve.
+**Card trade:** two phones on the same Wi-Fi or hotspot swap a card with a one-time 7-digit code. Both players then tap Approve, and you can send each other messages while you decide.
 
 **Recycler:** turn spare Base, Rare and SR cards into diamonds. You choose which SR cards go.
 
@@ -239,7 +239,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Ultra Rare cards that burn, with your own photo, name, team and signature, and their own pull animation |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Card trades finish with one tap, and you can message the other player |
+| **[Beta 184](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-184)** | Ultra Rare cards that burn, with your own photo, name, team and signature, and their own pull animation |
 | **[Beta 182](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-182)** | Christmas login with six OVR 99 players, reward pop-up with sound, MVP transition, red dots, and a new featured player every day |
 | **[Beta 177](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-177)** | Photos of the Balanghai Esports players on their cards |
 | **[Beta 174](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-174)** | Friend matches on the same Wi-Fi, team chemistry, a tour for new players, and a Help page with feedback |
