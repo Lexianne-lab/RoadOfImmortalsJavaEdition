@@ -3,6 +3,7 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Daily login: your first finished 7 days now end with an Ultra Rare card. From the second week on, day 7 gives the Rainbow Ticket as usual.
 - Tap any card to show it off: a big popup with the card and its stats on the left, and buttons to play a role, bench, train or sell on the right.
 - Selling a card now asks you first.
 - UR cards are now exactly as big as every other card. Your photo keeps its place.

@@ -221,7 +221,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 <img src="docs/christmas.jpg" align="right" width="230" alt="The Christmas login with the six Balanghai Esports players at OVR 99">
 
 - **🎄 Christmas login:** log in on six days, in a row or not, and claim all six Balanghai Esports Men's players as SSR cards at **OVR 99**. It ends on **February 28, 2027**.
-- **Daily login:** the reward claims itself when a new day starts. Day 4 adds a Golden Ticket and day 7 a Rainbow Ticket, then the 7 days start again.
+- **Daily login:** the reward claims itself when a new day starts. Day 4 adds a Golden Ticket. Day 7 of your first week adds a **UR card**, and day 7 of every later week a Rainbow Ticket.
 - **🌈 Rainbow Ticket:** pick any player from any team and get them as an SSR at OVR 100. You also earn one at 1,000 weekly event points, by winning 10 Cups and by beating the boss.
 - **💎 AFK diamonds:** earn 15 an hour while the game is closed, and up to 30 as your manager level grows. Claim them on Home. Storage fills up after 12 hours.
 - **Golden Ticket:** one pull that is always SR or better.
@@ -239,7 +239,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Tap any card to see it big with its stats, and UR cards match the size of the others |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A UR card for your first 7 login days |
+| **[Beta 193](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-193)** | Tap any card to see it big with its stats, and UR cards match the size of the others |
 | **[Beta 190](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-190)** | Nudge arrows and fine steps in the UR photo editor |
 | **[Beta 187](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-187)** | Card trades finish with one tap, and you can message the other player |
 | **[Beta 184](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-184)** | Ultra Rare cards that burn, with your own photo, name, team and signature, and their own pull animation |
