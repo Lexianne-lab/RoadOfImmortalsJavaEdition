@@ -3,6 +3,9 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Lord March: the team that takes the Lord now sends it down one lane, with its players behind it. Slay it on the way, or it breaks the towers, walks into the base and ends the game.
+- Watch the Lord's health ring on the map. A slain Lord is gone, and the defenders get gold.
+- Win chances for predictions are updated for the new matches.
 - Own at least one UR card? You can now use your own photo as your profile cover. Tap the cover on your profile, then drag, nudge, zoom and turn the photo until it fits.
 - Daily login: your first finished 7 days now end with an Ultra Rare card. From the second week on, day 7 gives the Rainbow Ticket as usual.
 - Tap any card to show it off: a big popup with the card and its stats on the left, and buttons to play a role, bench, train or sell on the right.
