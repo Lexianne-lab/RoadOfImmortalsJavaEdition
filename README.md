@@ -97,7 +97,7 @@ Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where y
 
 ### ⚔️ Draft and battle
 
-Every game opens with a **10-ban draft** from **40 original heroes**, with 30 seconds a turn. The match then plays out in about three minutes across early, mid and late game. Role circles move over the three lanes, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**.
+Every game opens with a **10-ban draft** from **40 original heroes**, with 30 seconds a turn. The match then plays out in about three minutes across early, mid and late game. Role circles move over the three lanes, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**. Whoever takes the Lord sends it on a **Lord March** down one lane: the other team slays it, or it walks into their base and ends the game.
 
 Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Then face the boss. Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
 
@@ -240,7 +240,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | UR card owners can use their own photo as their profile cover |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Lord March: a slain Lord marches down one lane and can end the game |
+| **[Beta 199](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-199)** | UR card owners can use their own photo as their profile cover |
 | **[Beta 196](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-196)** | A UR card for your first 7 login days |
 | **[Beta 193](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-193)** | Tap any card to see it big with its stats, and UR cards match the size of the others |
 | **[Beta 190](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-190)** | Nudge arrows and fine steps in the UR photo editor |
@@ -270,7 +271,7 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 - 10-ban hero draft with 40 original heroes
 - Live match simulation on a three-lane map, with play-by-play text and a scoreboard
-- Turtle and Lord fights
+- Turtle and Lord fights, and a Lord March that can end the game
 - Separate Balanghai and UAAP banners, each with a weekly featured card
 - Weekly events, daily and weekly missions, and manager levels
 - SR recycler
