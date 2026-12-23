@@ -3,6 +3,14 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- New Ultra Rare cards: a red UR card at OVR 103 that burns with moving flames and lightning wherever it is shown. Both Scout banners have it, at 0.2% a pull.
+- A UR card is yours to design: add your own photo, player name and team. Its OVR, role and card design never change.
+- Photo editor for UR cards: drag to crop, pinch to zoom and turn, flip, and change brightness, contrast and color.
+- Add your signature to a UR card from a PNG, place it where you like, and make it gold or white. A plain paper background is removed for you.
+- Pulling a UR card plays its own animation, with new fire and choir sounds.
+- There is one UR card for each role, and another one of the same role upgrades it. UR cards can't be sold or traded. To change one later, tap it in Club and choose Customize.
+- Save files now carry your UR photos and signatures too.
+- 2 new achievements, Living Flame and That's Me, and a new icon.
 - Christmas login: log in on six days and claim all six Balanghai Esports Men's players as SSR cards at OVR 99. The days don't have to be in a row. The event ends on February 28, 2027.
 - You received: a new pop-up with light, confetti and sound shows every reward you get, from missions, matches, the story, login and AFK diamonds to new collectibles.
 - A new MVP transition plays before every MVP screen: the letters land one by one, then the screen opens on the winner. Tap to skip it.
