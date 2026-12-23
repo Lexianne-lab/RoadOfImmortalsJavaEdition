@@ -3,6 +3,7 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Own at least one UR card? You can now use your own photo as your round profile picture too. Tap the picture on your profile, then drag, nudge, zoom and turn it until it fits. Your border stays around it.
 - Lord March: the team that takes the Lord now sends it down one lane, with its players behind it. Slay it on the way, or it breaks the towers, walks into the base and ends the game.
 - Watch the Lord's health ring on the map. A slain Lord is gone, and the defenders get gold.
 - Win chances for predictions are updated for the new matches.
