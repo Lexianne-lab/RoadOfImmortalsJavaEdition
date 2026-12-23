@@ -3,6 +3,11 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- A smoother look for the whole game: rounded buttons, bigger tap areas and larger small text. Gold is always the main button, and violet shows what you picked.
+- The bar at the bottom now has five tabs with icons: Home, Scout, Play, Club and Story. Quests and Music moved to two icons at the top, next to your diamonds.
+- Scout is easier to read: two bars show how close your guaranteed SSR and UR+ are, and Rates opens the full details.
+- Play keeps the opponent, series, strategy and prediction together, right above Play scrim.
+- Pages slide in softly. A big Club opens and scrolls faster, and it stays in place after you change a card.
 - The Home tab is now an altar of immortals: your card stands in a temple in the clouds, with a burning torch in front of each pillar.
 - UR+ cards came alive: purple petals fall, gold glitter rises, light runs around the golden frame, and the royal cloth behind the player waves slowly like a flag.
 - UR+ cards are here: a royal new rarity above UR, only for the players of Balanghai Esports and Balanghai Empress. Each one is OVR 120 with the highest stats in the game and never needs a level up.

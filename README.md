@@ -257,7 +257,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The Home tab is an altar: a temple in the clouds with burning torches |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A smoother interface: five tabs with icons, clearer buttons, and Quests and Music at the top |
+| **[Beta 223](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-223)** | The Home tab is an altar: a temple in the clouds with burning torches |
 | **[Beta 220](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-220)** | UR+ cards move: a waving flag, purple petals, gold glitter and light around the frame |
 | **[Beta 217](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-217)** | UR+ cards for Balanghai Esports and Empress players, with their own pull |
 | **[Beta 214](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-214)** | Manager Skills: step into a match once in each series |
