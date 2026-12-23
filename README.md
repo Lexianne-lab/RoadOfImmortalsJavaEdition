@@ -62,7 +62,7 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 
 <sub>The signatures in this picture are samples.</sub>
 
-- Drag the photo to crop it, pinch to zoom and turn it, and change its brightness, contrast and color. The signature is a PNG, in its own color, gold or white.
+- Drag the photo to place it, nudge it with the arrows, pinch to zoom and turn it, and change its brightness, contrast and color. The signature is a PNG, in its own color, gold or white.
 - There is one UR card for each role. Another one of the same role upgrades it. UR cards can't be sold or traded.
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - An SSR is guaranteed within 50 pulls.
@@ -239,7 +239,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Card trades finish with one tap, and you can message the other player |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Drag guides, nudge arrows and fine steps in the UR photo editor |
+| **[Beta 187](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-187)** | Card trades finish with one tap, and you can message the other player |
 | **[Beta 184](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-184)** | Ultra Rare cards that burn, with your own photo, name, team and signature, and their own pull animation |
 | **[Beta 182](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-182)** | Christmas login with six OVR 99 players, reward pop-up with sound, MVP transition, red dots, and a new featured player every day |
 | **[Beta 177](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-177)** | Photos of the Balanghai Esports players on their cards |

@@ -3,6 +3,9 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- UR photo editor: drag the photo anywhere on the card, with guide lines while you move it.
+- New nudge arrows move your photo or signature a tiny step at a time. Hold one to keep moving, or tap Center.
+- Every slider in the UR editor has − and + for fine steps.
 - Easier card trades: type the 7-digit code once to connect, then both players tap Approve. No need to type the code again.
 - Send messages to the other player while you trade. You need this version on both phones to see them.
 - New Ultra Rare cards: a red UR card at OVR 103 that burns with moving flames and lightning wherever it is shown. Both Scout banners have it, at 0.2% a pull.
