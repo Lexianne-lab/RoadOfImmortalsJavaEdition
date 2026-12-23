@@ -12,4 +12,7 @@ All generated from scratch for this project with a Python synth script (no sampl
 | sfx_boom.ogg | Heavy impact: each SR/SSR clue (rising pitch), card reveal, bad plays, game and series results, recycler |
 | sfx_whoosh.ogg | Pack and match start |
 | sfx_notes.ogg | Two 8-bit notes on the Balanghai Esports logo in the intro |
+| sfx_reward.ogg | Chime of the reward pop-up |
+| sfx_pop.ogg | Each item that lands in the reward pop-up |
+| sfx_bells.ogg | Sleigh bells when a Christmas player is claimed |
 | sfx_chant.ogg | Looping stadium stomp drum during matches |
