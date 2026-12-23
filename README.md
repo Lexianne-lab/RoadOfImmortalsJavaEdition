@@ -240,7 +240,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Lord March: a slain Lord marches down one lane and can end the game |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | UR card owners can use their own photo as their profile picture |
+| **[Beta 202](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-202)** | Lord March: a slain Lord marches down one lane and can end the game |
 | **[Beta 199](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-199)** | UR card owners can use their own photo as their profile cover |
 | **[Beta 196](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-196)** | A UR card for your first 7 login days |
 | **[Beta 193](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-193)** | Tap any card to see it big with its stats, and UR cards match the size of the others |
