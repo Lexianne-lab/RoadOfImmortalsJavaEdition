@@ -64,6 +64,7 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 
 - Drag the photo to place it, nudge it with the arrows, pinch to zoom and turn it, and change its brightness, contrast and color. The signature is a PNG, in its own color, gold or white.
 - There is one UR card for each role. Another one of the same role upgrades it. UR cards can't be sold or traded.
+- With at least one UR card, you can also use your own photo as your profile cover.
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - An SSR is guaranteed within 50 pulls.
 - A duplicate upgrades the first card you got: **+1 OVR and stats** up to OVR 105, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
@@ -239,7 +240,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A UR card for your first 7 login days |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | UR card owners can use their own photo as their profile cover |
+| **[Beta 196](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-196)** | A UR card for your first 7 login days |
 | **[Beta 193](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-193)** | Tap any card to see it big with its stats, and UR cards match the size of the others |
 | **[Beta 190](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-190)** | Nudge arrows and fine steps in the UR photo editor |
 | **[Beta 187](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-187)** | Card trades finish with one tap, and you can message the other player |
