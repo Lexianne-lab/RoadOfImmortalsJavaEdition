@@ -54,16 +54,17 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 | 🟪 SR | 14% | 90 to 94 |
 | 🟨 **SSR** | **1%** | **95 to 99** |
 | 🌈 **Rainbow SSR** | Rainbow Ticket or duplicates | **100+** |
-| 🔥 **UR** | **0.2%** | **103** |
+| 🔥 **UR** | **0.2%** | **105 to 120** |
 
-**🔥 UR cards are yours to design.** Each one burns with moving flames and lightning, and has its own pull animation. Add your photo, your player name, your team and your signature. The OVR, the role and the card design stay as they are.
+**🔥 UR cards are yours to design.** Each one burns with moving flames and lightning, and has its own pull animation. Add your photo, your player name, your team and your signature. The role and the card design stay as they are.
 
 <img src="docs/ur.jpg" width="100%" alt="Three UR cards, two with a photo and a sample signature">
 
 <sub>The signatures in this picture are samples.</sub>
 
 - Drag the photo to place it, nudge it with the arrows, pinch to zoom and turn it, and change its brightness, contrast and color. The signature is a PNG, in its own color, gold or white.
-- There is one UR card for each role. Another one of the same role upgrades it. UR cards can't be sold or traded.
+- Level up a UR card with diamonds from OVR 105 to **OVR 120**. The 15 levels go from 💎 500 to 💎 4,700, 💎 35,000 in all.
+- There is one UR card for each role. Another one of the same role gives it a level for free. UR cards can't be sold or traded.
 - With at least one UR card, you can also use your own photo as your profile cover.
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - An SSR is guaranteed within 50 pulls.
@@ -99,7 +100,7 @@ Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where y
 
 Every game opens with a **10-ban draft** from **40 original heroes**, with 30 seconds a turn. The match then plays out in about three minutes across early, mid and late game. Role circles move over the three lanes, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**. Whoever takes the Lord sends it on a **Lord March** down one lane: the other team slays it, or it walks into their base and ends the game.
 
-**Ranked Mode** takes you from Warrior to Mythical Immortal, one star at a time. Opponents grow up to OVR 130, far above any card. To beat them, watch the match: about seven times a game you see what the other team is up to and pick your answer before the time runs out. Skip the live game and you play without these calls.
+**Ranked Mode** takes you from Warrior to Mythical Immortal, one star at a time. Opponents grow up to OVR 130, above any card. To beat them, watch the match: about seven times a game you see what the other team is up to and pick your answer before the time runs out. Skip the live game and you play without these calls.
 
 ![Ranked Mode: the emblem and stars, a live call and a new rank](docs/ranked.jpg)
 
@@ -107,7 +108,7 @@ Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to B
 
 <img src="docs/boss.jpg" align="right" width="230" alt="The Team Liquid PH boss entrance">
 
-**🌊 Boss: Team Liquid PH (OVR 109).** Sanford, KarlTzy, Sanji, Teddy and Jaypee are the hardest five in the game, with their own entrance and play calls. You can't scout them. You can only beat them.
+**🌊 Boss: Team Liquid PH (OVR 120).** Sanford, KarlTzy, Sanji, Teddy and Jaypee are the hardest five in the game, with their own entrance and play calls. You can't scout them. You can only beat them.
 
 - They wait in one of every three Collegiate Cup finals, where the prize doubles to 💎 6,000.
 - Your first win unlocks the *Tidebreaker* mission: 💎 5,000 and a Rainbow Ticket.
@@ -244,7 +245,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Ranked Mode with live strategy calls, and choose the card on your Home tab |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Level up UR cards to OVR 120 with diamonds, and a stronger Team Liquid PH |
+| **[Beta 208](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-208)** | Ranked Mode with live strategy calls, and choose the card on your Home tab |
 | **[Beta 205](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-205)** | UR card owners can use their own photo as their profile picture |
 | **[Beta 202](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-202)** | Lord March: a slain Lord marches down one lane and can end the game |
 | **[Beta 199](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-199)** | UR card owners can use their own photo as their profile cover |

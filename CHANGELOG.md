@@ -3,6 +3,10 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- UR cards now start at OVR 105. UR cards you already own move up too and keep the levels they gained.
+- Level up a UR card to OVR 120: tap the card and choose Level up. There are 15 levels, each costs more than the last, and all of them together cost 35,000 diamonds. There is no daily limit.
+- Another UR card of the same role still gives +1 OVR for free, now up to OVR 120.
+- Team Liquid PH got stronger: the boss team is now OVR 120.
 - Ranked Mode is here: climb from Warrior to Mythical Immortal. A win gives a star, a loss takes one, and every rank has its own emblem and reward.
 - The higher your rank, the stronger your opponents, up to OVR 130. Your cards can't match that, so your brain has to.
 - Live calls: in a ranked match the game stops about seven times and shows what the other team is up to. Pick the right answer in time and your five get much stronger. Skip the live game and you play without them.
