@@ -3,6 +3,7 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Real player photos: Reizuu, Kaldryx, Niiicxzz, Truk, METANOIA and Akashii of Balanghai Esports now appear on their cards.
 - Friend match: play your Main Five against a friend on the same Wi-Fi. One of you creates a 7-digit code in Play, and you both draft and watch the same match. Both phones need the same game version.
 - Team chemistry: five players who play, win and train together build a bond worth up to +3 OVR. Tap Team chemistry in Club to see why. With the same-team bonus, a line-up can have +4 at most.
 - A short tour for new players, from the first pull to the first match. You can skip it, or replay it from Help on Home.
