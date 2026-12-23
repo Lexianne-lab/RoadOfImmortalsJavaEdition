@@ -5,6 +5,7 @@ When a build is published, the lines that the last Beta did not have become its 
 
 - Christmas login: log in on six days and claim all six Balanghai Esports Men's players as SSR cards at OVR 99. The days don't have to be in a row. The event ends on February 28, 2027.
 - You received: a new pop-up with light, confetti and sound shows every reward you get, from missions, matches, the story, login and AFK diamonds to new collectibles.
+- A new MVP transition plays before every MVP screen: the letters land one by one, then the screen opens on the winner. Tap to skip it.
 - Red dots show where something is waiting: finished missions, event rewards, a Christmas player, full AFK diamonds, and new collectibles and achievements.
 - The featured player of each Scout banner now changes every day at midnight on your phone's clock.
 - New icon: Parol, for claiming all six Christmas players.

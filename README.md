@@ -230,7 +230,7 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Christmas login with six OVR 99 players, reward pop-up with sound, red dots, and a new featured player every day |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Christmas login with six OVR 99 players, reward pop-up with sound, MVP transition, red dots, and a new featured player every day |
 | **[Beta 177](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-177)** | Photos of the Balanghai Esports players on their cards |
 | **[Beta 174](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-174)** | Friend matches on the same Wi-Fi, team chemistry, a tour for new players, and a Help page with feedback |
 | **[Beta 171](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-171)** | MVP screen with stats for all ten players, player training, match predictor, save files, and a calmer layout that fits one screen |
