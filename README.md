@@ -45,7 +45,7 @@ flowchart LR
 
 ### 🎫 Scout
 
-Two banners, **Balanghai** and **UAAP**. Each has a weekly featured card that takes half of all SR and SSR pulls.
+Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes every day and takes half of all SR and SSR pulls.
 
 | Rarity | Chance | OVR |
 |:--|:-:|:-:|
@@ -191,7 +191,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
-- Collect **146 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
+- Collect **147 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
 - Chase **88 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns the profile into a picture you can send to friends.
@@ -209,12 +209,18 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 </table>
 </div>
 
+<img src="docs/christmas.jpg" align="right" width="230" alt="The Christmas login with the six Balanghai Esports players at OVR 99">
+
+- **🎄 Christmas login:** log in on six days, in a row or not, and claim all six Balanghai Esports Men's players as SSR cards at **OVR 99**. It ends on **February 28, 2027**.
 - **Daily login:** the reward claims itself when a new day starts. Day 4 adds a Golden Ticket and day 7 a Rainbow Ticket, then the 7 days start again.
 - **🌈 Rainbow Ticket:** pick any player from any team and get them as an SSR at OVR 100. You also earn one at 1,000 weekly event points, by winning 10 Cups and by beating the boss.
 - **💎 AFK diamonds:** earn 15 an hour while the game is closed, and up to 30 as your manager level grows. Claim them on Home. Storage fills up after 12 hours.
 - **Golden Ticket:** one pull that is always SR or better.
 - **Weekly events** change every Monday: Violet Storm, Scrim Rush, Road to the Cup, Recycler Rave, Knockout Week and Campus Clash.
 - **Missions:** daily, weekly and legacy missions pay diamonds and XP for your manager level.
+- **🔴 Red dots** show where a reward or a new collectible is waiting, and a pop-up shows everything you receive.
+
+<br clear="right">
 
 ### 🎧 Music
 
@@ -224,7 +230,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Photos of the Balanghai Esports players on their cards |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Christmas login with six OVR 99 players, reward pop-up with sound, MVP transition, red dots, and a new featured player every day |
+| **[Beta 177](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-177)** | Photos of the Balanghai Esports players on their cards |
 | **[Beta 174](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-174)** | Friend matches on the same Wi-Fi, team chemistry, a tour for new players, and a Help page with feedback |
 | **[Beta 171](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-171)** | MVP screen with stats for all ten players, player training, match predictor, save files, and a calmer layout that fits one screen |
 | **[Beta 168](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-168)** | The story moves to Caraga State University with a new script, 44 covers and Rainbow Immortals |

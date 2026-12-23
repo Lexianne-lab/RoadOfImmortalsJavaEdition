@@ -3,6 +3,12 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Christmas login: log in on six days and claim all six Balanghai Esports Men's players as SSR cards at OVR 99. The days don't have to be in a row. The event ends on February 28, 2027.
+- You received: a new pop-up with light, confetti and sound shows every reward you get, from missions, matches, the story, login and AFK diamonds to new collectibles.
+- A new MVP transition plays before every MVP screen: the letters land one by one, then the screen opens on the winner. Tap to skip it.
+- Red dots show where something is waiting: finished missions, event rewards, a Christmas player, full AFK diamonds, and new collectibles and achievements.
+- The featured player of each Scout banner now changes every day at midnight on your phone's clock.
+- New icon: Parol, for claiming all six Christmas players.
 - Real player photos: Reizuu, Kaldryx, Niiicxzz, Truk, METANOIA and Akashii of Balanghai Esports now appear on their cards.
 - Friend match: play your Main Five against a friend on the same Wi-Fi. One of you creates a 7-digit code in Play, and you both draft and watch the same match. Both phones need the same game version.
 - Team chemistry: five players who play, win and train together build a bond worth up to +3 OVR. Tap Team chemistry in Club to see why. With the same-team bonus, a line-up can have +4 at most.
