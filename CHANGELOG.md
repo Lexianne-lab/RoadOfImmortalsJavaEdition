@@ -3,6 +3,13 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Ranked Mode is here: climb from Warrior to Mythical Immortal. A win gives a star, a loss takes one, and every rank has its own emblem and reward.
+- The higher your rank, the stronger your opponents, up to OVR 130. Your cards can't match that, so your brain has to.
+- Live calls: in a ranked match the game stops about seven times and shows what the other team is up to. Pick the right answer in time and your five get much stronger. Skip the live game and you play without them.
+- Star Protection can save your star after a loss, and Star Raising can give you two stars for a win.
+- Ranked seasons last 12 weeks. Your best rank pays a reward, and the next season starts a few ranks lower.
+- 3 new collectibles for reaching Epic, Mythic and Mythical Immortal.
+- Choose the card on your Home tab: tap any of your cards and press Show on Home.
 - Own at least one UR card? You can now use your own photo as your round profile picture too. Tap the picture on your profile, then drag, nudge, zoom and turn it until it fits. Your border stays around it.
 - Lord March: the team that takes the Lord now sends it down one lane, with its players behind it. Slay it on the way, or it breaks the towers, walks into the base and ends the game.
 - Watch the Lord's health ring on the map. A slain Lord is gone, and the defenders get gold.

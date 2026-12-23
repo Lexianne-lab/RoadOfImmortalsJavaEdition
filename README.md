@@ -99,6 +99,10 @@ Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where y
 
 Every game opens with a **10-ban draft** from **40 original heroes**, with 30 seconds a turn. The match then plays out in about three minutes across early, mid and late game. Role circles move over the three lanes, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**. Whoever takes the Lord sends it on a **Lord March** down one lane: the other team slays it, or it walks into their base and ends the game.
 
+**Ranked Mode** takes you from Warrior to Mythical Immortal, one star at a time. Opponents grow up to OVR 130, far above any card. To beat them, watch the match: about seven times a game you see what the other team is up to and pick your answer before the time runs out. Skip the live game and you play without these calls.
+
+![Ranked Mode: the emblem and stars, a live call and a new rank](docs/ranked.jpg)
+
 Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Then face the boss. Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
 
 <img src="docs/boss.jpg" align="right" width="230" alt="The Team Liquid PH boss entrance">
@@ -240,7 +244,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | UR card owners can use their own photo as their profile picture |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Ranked Mode with live strategy calls, and choose the card on your Home tab |
+| **[Beta 205](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-205)** | UR card owners can use their own photo as their profile picture |
 | **[Beta 202](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-202)** | Lord March: a slain Lord marches down one lane and can end the game |
 | **[Beta 199](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-199)** | UR card owners can use their own photo as their profile cover |
 | **[Beta 196](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-196)** | A UR card for your first 7 login days |
@@ -272,6 +277,7 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 - 10-ban hero draft with 40 original heroes
 - Live match simulation on a three-lane map, with play-by-play text and a scoreboard
+- Ranked Mode with stars, 12-week seasons and live strategy calls
 - Turtle and Lord fights, and a Lord March that can end the game
 - Separate Balanghai and UAAP banners, each with a weekly featured card
 - Weekly events, daily and weekly missions, and manager levels
