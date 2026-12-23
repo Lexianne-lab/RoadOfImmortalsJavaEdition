@@ -55,6 +55,9 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 | 🟨 **SSR** | **1%** | **95 to 99** |
 | 🌈 **Rainbow SSR** | Rainbow Ticket or duplicates | **100+** |
 | 🔥 **UR** | **0.2%** | **105 to 120** |
+| 👑 **UR+** | **0.1%** | **120** |
+
+**👑 UR+ cards are the strongest of them all.** Only the players of Balanghai Esports and Balanghai Empress have one. They come at OVR 120 with the highest stats, so there is nothing to level up. Your 500th scout is sure to give one, and so is every 1,500th after that. They can't be sold or traded.
 
 **🔥 UR cards are yours to design.** Each one burns with moving flames and lightning, and has its own pull animation. Add your photo, your player name, your team and your signature. The role and the card design stay as they are.
 
@@ -254,7 +257,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Manager Skills: step into a match once in each series |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | UR+ cards for Balanghai Esports and Empress players, with their own pull |
+| **[Beta 214](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-214)** | Manager Skills: step into a match once in each series |
 | **[Beta 211](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-211)** | Level up UR cards to OVR 120 with diamonds, and a stronger Team Liquid PH |
 | **[Beta 208](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-208)** | Ranked Mode with live strategy calls, and choose the card on your Home tab |
 | **[Beta 205](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-205)** | UR card owners can use their own photo as their profile picture |

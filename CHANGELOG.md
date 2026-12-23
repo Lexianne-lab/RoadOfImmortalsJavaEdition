@@ -3,6 +3,11 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- UR+ cards are here: a royal new rarity above UR, only for the players of Balanghai Esports and Balanghai Empress. Each one is OVR 120 with the highest stats in the game and never needs a level up.
+- A UR+ card has a 0.1% chance in every scout, on both banners. Your 500th scout from this update is sure to give one, and so is every 1,500th after that. A lucky one doesn't reset the counter.
+- UR+ cards have their own pull: walk through the castle gate and see who kneels. Tap to skip.
+- A UR+ card stays apart from the player's other cards, so you can own both. It can't be sold or traded. Once you have all twelve, another one pays 5,000 diamonds.
+- Someone hid a secret in the game. Can you find it?
 - Manager Skills: tap Skill during a match to step in and help your five. You can use one skill in each series, and the match waits while you choose.
 - Four skills: Time-out brings fallen players back, Sponsor money gives gold, Battle cry makes your five much stronger for 30 seconds, and Lord breaker slays the enemy Lord on its march.
 - Skills cost 2 to 4 skill points (SP). Earn up to 8 SP a day: 1 for each daily mission and 2 for the daily chest. Everyone starts with 3.
