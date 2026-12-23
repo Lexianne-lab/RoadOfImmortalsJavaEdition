@@ -104,6 +104,15 @@ Every game opens with a **10-ban draft** from **40 original heroes**, with 30 se
 
 ![Ranked Mode: the emblem and stars, a live call and a new rank](docs/ranked.jpg)
 
+**📣 Manager Skills.** Once in each series you can step in from the bench. Tap **Skill** during a match, and the game waits while you choose. Skills cost skill points (SP), which you earn from daily missions. Friend matches have no skills.
+
+| Skill | Cost | What it does |
+|:--|:--|:--|
+| Time-out | 2 SP | Fallen players return now, and your five are a bit stronger for 20 seconds |
+| Sponsor money | 3 SP | Each of your five gets 600 gold |
+| Battle cry | 4 SP | Your five are much stronger for 30 seconds |
+| Lord breaker | 3 SP | Slays the enemy Lord on its march |
+
 Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Then face the boss. Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
 
 <img src="docs/boss.jpg" align="right" width="230" alt="The Team Liquid PH boss entrance">
@@ -232,7 +241,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 - **💎 AFK diamonds:** earn 15 an hour while the game is closed, and up to 30 as your manager level grows. Claim them on Home. Storage fills up after 12 hours.
 - **Golden Ticket:** one pull that is always SR or better.
 - **Weekly events** change every Monday: Violet Storm, Scrim Rush, Road to the Cup, Recycler Rave, Knockout Week and Campus Clash.
-- **Missions:** daily, weekly and legacy missions pay diamonds and XP for your manager level.
+- **Missions:** daily, weekly and legacy missions pay diamonds and XP for your manager level. Daily missions also pay up to 8 skill points a day.
 - **🔴 Red dots** show where a reward or a new collectible is waiting, and a pop-up shows everything you receive.
 
 <br clear="right">
@@ -245,7 +254,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Level up UR cards to OVR 120 with diamonds, and a stronger Team Liquid PH |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Manager Skills: step into a match once in each series |
+| **[Beta 211](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-211)** | Level up UR cards to OVR 120 with diamonds, and a stronger Team Liquid PH |
 | **[Beta 208](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-208)** | Ranked Mode with live strategy calls, and choose the card on your Home tab |
 | **[Beta 205](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-205)** | UR card owners can use their own photo as their profile picture |
 | **[Beta 202](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-202)** | Lord March: a slain Lord marches down one lane and can end the game |

@@ -3,6 +3,10 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Manager Skills: tap Skill during a match to step in and help your five. You can use one skill in each series, and the match waits while you choose.
+- Four skills: Time-out brings fallen players back, Sponsor money gives gold, Battle cry makes your five much stronger for 30 seconds, and Lord breaker slays the enemy Lord on its march.
+- Skills cost 2 to 4 skill points (SP). Earn up to 8 SP a day: 1 for each daily mission and 2 for the daily chest. Everyone starts with 3.
+- Manager Skills work in scrims, the Cup, the League, Ranked Mode, story matches and against the boss, but not in friend matches.
 - UR cards now start at OVR 105. UR cards you already own move up too and keep the levels they gained.
 - Level up a UR card to OVR 120: tap the card and choose Level up. There are 15 levels, each costs more than the last, and all of them together cost 35,000 diamonds. There is no daily limit.
 - Another UR card of the same role still gives +1 OVR for free, now up to OVR 120.
