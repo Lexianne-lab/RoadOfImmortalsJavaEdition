@@ -3,6 +3,9 @@
 The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
 When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
 
+- Tap any card to show it off: a big popup with the card and its stats on the left, and buttons to play a role, bench, train or sell on the right.
+- Selling a card now asks you first.
+- UR cards are now exactly as big as every other card. Your photo keeps its place.
 - UR photo editor: drag the photo anywhere on the card, with guide lines while you move it.
 - New nudge arrows move your photo or signature a tiny step at a time. Hold one to keep moving, or tap Center.
 - Every slider in the UR editor has − and + for fine steps.
