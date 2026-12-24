@@ -29,6 +29,8 @@ jobs:
       - run: cp -r assets/. project/app/src/main/assets/ 2>/dev/null || true
       - run: mkdir -p project/app/src/main/assets/audio && cp -r audio/. project/app/src/main/assets/audio/ 2>/dev/null || true
       - run: find project/app/src/main/assets \( -name 'README*' -o -name '*.md' -o -name 'CREDITS*' -o -name '.gitkeep' \) -delete
+      - name: Add the patch notes and the license to the game
+        run: cp CHANGELOG.md project/app/src/main/assets/notes.txt && cp LICENSE project/app/src/main/assets/license.txt
       - name: Build
         run: |
           export ROI_BUILD=$((100 + GITHUB_RUN_NUMBER))
