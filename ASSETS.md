@@ -51,7 +51,7 @@ These rules don't limit your rights to the code under the GPL. As section 7(e) o
 Road of Immortals is a work of fiction. It uses the names below in a fictional setting, out of respect for Philippine esports. The matches, results, ratings and stories are made up.
 
 - **UAAP and its schools:** UST Teletigers, UP Maroons, ADMU Loyola, DLSU Viridis, NU Bulldogs, FEU Tamaraws, UE Warriors and Adamson Falcons. Their players in the game are fictional.
-- **Esports teams:** Blacklist International, ECHO, AP Bren, ONIC Philippines, RSG Philippines, Team Liquid PH and Urian Vanguards. Team Liquid PH appears with the names of its real players, and what they do in the game is fictional.
+- **Esports teams:** Blacklist International, ECHO, AP Bren, ONIC Philippines, RSG Philippines, Team Liquid PH and Urian Vanguards. Team Liquid PH appears with the names of its real players, and what they do in the game is fictional. In the FPS mode, all players of other clubs are fictional.
 - **Games:** Call of Duty: Mobile and Valorant are named only to say which game a BLH player competes in. The maps, the matches and the Ghost Division team are our own.
 
 All names belong to their owners. These organizations did not make, sponsor or endorse this game. If you represent one of them and want a name changed or removed, please contact us.
