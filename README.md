@@ -221,7 +221,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 - Collect **148 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
 - Chase **90 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
-- **Share** turns the profile into a picture you can send to friends.
+- **Share** turns your profile, or any card you own, into a square picture for social media.
 
 ### 🎁 Rewards every day
 
@@ -257,7 +257,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A pop-up with a burning crown when you leave the game |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Square pictures of your profile and your cards to share on social media |
+| **[Beta 236](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-236)** | A pop-up with a burning crown when you leave the game |
 | **[Beta 233](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-233)** | Usage rules for the logos, art and photos, and thanks to the UAAP and the teams, on the Credits page |
 | **[Beta 230](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-230)** | Patch Notes for every version in Help, and the license on the Credits page |
 | **[Beta 226](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-226)** | A smoother interface: five tabs with icons, clearer buttons, and Quests and Music at the top |
