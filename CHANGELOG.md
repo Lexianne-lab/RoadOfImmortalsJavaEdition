@@ -5,10 +5,10 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · The FPS mode
+## This version · The FPS mode and the CODM teams
 
 - **A whole new FPS mode:** press **Switch to FPS** in the Club tab. The game turns **green**, a new animation plays, and Play follows. You get a second Main Five, and your MOBA cards stay just as you left them.
-- **FPS cards:** the players of **CODM BT1 (Hiraya), CODM BT2 (Kabihid), CODM GT (Lady CODM) and BLH Valorant** have their own banner. A **green border** means Call of Duty: Mobile and a **red border** means Valorant. They can play in one team, but FPS cards and MOBA cards never mix.
+- **FPS cards:** the players of **CODM BT1 (Hiraya), CODM BT2 (Kabihid) and CODM GT (Lady CODM)** have their own banner. BLH Valorant joins in the next update. A **green border** means Call of Duty: Mobile and a **red border** means Valorant. They can play in one team, but FPS cards and MOBA cards never mix.
 - **Three ways to play:** Search and Destroy, Capture the Flag and Team Deathmatch, with guns, rounds and bombs. Play Best of 3 or 5, or **All 3** and **All 5** to play every map.
 - **Map Veto instead of hero bans:** ban and pick from **seven maps**, then choose a loadout that fits the map.
 - **UR and UR+ cards for FPS:** every card now shows an **FPS or MOBA tag**. UR+ is for the BLH players only.
