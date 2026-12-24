@@ -5,7 +5,12 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Exit pop-up
+## This version · Pictures to share
+
+- **Share your profile:** Share now makes one **square picture** with your best card, win rate, Club OVR, rank and trophies, instead of a long one.
+- **Share a card:** tap any of your cards and press **Share** for a picture of the card with its stats, ready for social media.
+
+## Beta 236 · Dec 24, 2026 · Exit pop-up
 
 - **New exit pop-up:** press Back on Home and a **burning crown** asks if you really want to leave. It also tells you what is waiting for you.
 
