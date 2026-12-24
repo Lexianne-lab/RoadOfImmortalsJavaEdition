@@ -257,7 +257,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Patch Notes for every version in Help, and the license on the Credits page |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Usage rules for the logos, art and photos, and thanks to the UAAP and the teams, on the Credits page |
+| **[Beta 230](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-230)** | Patch Notes for every version in Help, and the license on the Credits page |
 | **[Beta 226](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-226)** | A smoother interface: five tabs with icons, clearer buttons, and Quests and Music at the top |
 | **[Beta 223](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-223)** | The Home tab is an altar: a temple in the clouds with burning torches |
 | **[Beta 220](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-220)** | UR+ cards move: a waving flag, purple petals, gold glitter and light around the frame |
@@ -391,7 +392,10 @@ You can be a contributor!
 
 **CSU GaMEE × Balanghai Esports**
 
-© 2027 · CSU · GAMEE and Balanghai Esports. All rights reserved.<br>
-See [LICENSE](LICENSE) for the code license.
+**Code and game data:** free to fork under the [GNU GPL version 3](LICENSE).<br>
+**Names, logos, art, videos and player photos:** © 2027 CSU-GaMEE and Balanghai Esports. All rights reserved.<br>
+Making your own version? Use your own assets. See the [usage rules](ASSETS.md).
+
+**With thanks to the UAAP, its schools and the esports teams in this game.** Their names belong to their owners and appear in a fictional setting. They did not make, sponsor or endorse this game. See the [full list](ASSETS.md#names-of-other-organizations).
 
 </div>

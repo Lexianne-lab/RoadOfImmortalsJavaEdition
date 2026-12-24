@@ -1,5 +1,7 @@
 # Player portraits and profiles
 
+**The photos here are not under the GPL.** See the [usage rules](../ASSETS.md).
+
 Drop each player's portrait here. CI copies this folder into the app at build time.
 
 - File name = player name in lowercase, letters and digits only (no spaces, dots or accents).

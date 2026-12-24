@@ -1,5 +1,7 @@
 # UI assets
 
+**`ui/` and `video/` are owned by CSU-GaMEE and Balanghai Esports and are not under the GPL.** See the [usage rules](../ASSETS.md).
+
 Everything in `assets/` is copied into the app at build time (`assets/ui`, `assets/fonts`).
 
 - `crown.png`: ROI crown mark (white on transparent), used in the top bar, card watermark.
