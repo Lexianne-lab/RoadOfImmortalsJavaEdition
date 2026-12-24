@@ -1,112 +1,266 @@
-# What's new
+# Patch notes
 
-The game shows these lines in its update pop-up. Add one short line per change at the top of the list, starting with `- `.
-When a build is published, the lines that the last Beta did not have become its release notes. Older versions are in the [README](README.md).
+The game shows this whole file on **Help → Patch Notes**, and the newest version's lines in its update pop-up.
 
-- A smoother look for the whole game: rounded buttons, bigger tap areas and larger small text. Gold is always the main button, and violet shows what you picked.
-- The bar at the bottom now has five tabs with icons: Home, Scout, Play, Club and Story. Quests and Music moved to two icons at the top, next to your diamonds.
-- Scout is easier to read: two bars show how close your guaranteed SSR and UR+ are, and Rates opens the full details.
-- Play keeps the opponent, series, strategy and prediction together, right above Play scrim.
-- Pages slide in softly. A big Club opens and scrolls faster, and it stays in place after you change a card.
-- The Home tab is now an altar of immortals: your card stands in a temple in the clouds, with a burning torch in front of each pillar.
-- UR+ cards came alive: purple petals fall, gold glitter rises, light runs around the golden frame, and the royal cloth behind the player waves slowly like a flag.
-- UR+ cards are here: a royal new rarity above UR, only for the players of Balanghai Esports and Balanghai Empress. Each one is OVR 120 with the highest stats in the game and never needs a level up.
-- A UR+ card has a 0.1% chance in every scout, on both banners. Your 500th scout from this update is sure to give one, and so is every 1,500th after that. A lucky one doesn't reset the counter.
-- UR+ cards have their own pull: walk through the castle gate and see who kneels. Tap to skip.
-- A UR+ card stays apart from the player's other cards, so you can own both. It can't be sold or traded. Once you have all twelve, another one pays 5,000 diamonds.
-- Someone hid a secret in the game. Can you find it?
-- Manager Skills: tap Skill during a match to step in and help your five. You can use one skill in each series, and the match waits while you choose.
-- Four skills: Time-out brings fallen players back, Sponsor money gives gold, Battle cry makes your five much stronger for 30 seconds, and Lord breaker slays the enemy Lord on its march.
-- Skills cost 2 to 4 skill points (SP). Earn up to 8 SP a day: 1 for each daily mission and 2 for the daily chest. Everyone starts with 3.
-- Manager Skills work in scrims, the Cup, the League, Ranked Mode, story matches and against the boss, but not in friend matches.
-- UR cards now start at OVR 105. UR cards you already own move up too and keep the levels they gained.
-- Level up a UR card to OVR 120: tap the card and choose Level up. There are 15 levels, each costs more than the last, and all of them together cost 35,000 diamonds. There is no daily limit.
-- Another UR card of the same role still gives +1 OVR for free, now up to OVR 120.
-- Team Liquid PH got stronger: the boss team is now OVR 120.
-- Ranked Mode is here: climb from Warrior to Mythical Immortal. A win gives a star, a loss takes one, and every rank has its own emblem and reward.
-- The higher your rank, the stronger your opponents, up to OVR 130. Your cards can't match that, so your brain has to.
-- Live calls: in a ranked match the game stops about seven times and shows what the other team is up to. Pick the right answer in time and your five get much stronger. Skip the live game and you play without them.
-- Star Protection can save your star after a loss, and Star Raising can give you two stars for a win.
-- Ranked seasons last 12 weeks. Your best rank pays a reward, and the next season starts a few ranks lower.
-- 3 new collectibles for reaching Epic, Mythic and Mythical Immortal.
-- Choose the card on your Home tab: tap any of your cards and press Show on Home.
-- Own at least one UR card? You can now use your own photo as your round profile picture too. Tap the picture on your profile, then drag, nudge, zoom and turn it until it fits. Your border stays around it.
-- Lord March: the team that takes the Lord now sends it down one lane, with its players behind it. Slay it on the way, or it breaks the towers, walks into the base and ends the game.
-- Watch the Lord's health ring on the map. A slain Lord is gone, and the defenders get gold.
-- Win chances for predictions are updated for the new matches.
-- Own at least one UR card? You can now use your own photo as your profile cover. Tap the cover on your profile, then drag, nudge, zoom and turn the photo until it fits.
-- Daily login: your first finished 7 days now end with an Ultra Rare card. From the second week on, day 7 gives the Rainbow Ticket as usual.
-- Tap any card to show it off: a big popup with the card and its stats on the left, and buttons to play a role, bench, train or sell on the right.
-- Selling a card now asks you first.
-- UR cards are now exactly as big as every other card. Your photo keeps its place.
-- UR photo editor: drag the photo anywhere on the card, with guide lines while you move it.
-- New nudge arrows move your photo or signature a tiny step at a time. Hold one to keep moving, or tap Center.
-- Every slider in the UR editor has − and + for fine steps.
-- Easier card trades: type the 7-digit code once to connect, then both players tap Approve. No need to type the code again.
-- Send messages to the other player while you trade. You need this version on both phones to see them.
-- New Ultra Rare cards: a red UR card at OVR 103 that burns with moving flames and lightning wherever it is shown. Both Scout banners have it, at 0.2% a pull.
-- A UR card is yours to design: add your own photo, player name and team. Its OVR, role and card design never change.
-- Photo editor for UR cards: drag to crop, pinch to zoom and turn, flip, and change brightness, contrast and color.
-- Add your signature to a UR card from a PNG, place it where you like, and make it gold or white. A plain paper background is removed for you.
-- Pulling a UR card plays its own animation, with new fire and choir sounds.
-- There is one UR card for each role, and another one of the same role upgrades it. UR cards can't be sold or traded. To change one later, tap it in Club and choose Customize.
-- Save files now carry your UR photos and signatures too.
-- 2 new achievements, Living Flame and That's Me, and a new icon.
-- Christmas login: log in on six days and claim all six Balanghai Esports Men's players as SSR cards at OVR 99. The days don't have to be in a row. The event ends on February 28, 2027.
-- You received: a new pop-up with light, confetti and sound shows every reward you get, from missions, matches, the story, login and AFK diamonds to new collectibles.
-- A new MVP transition plays before every MVP screen: the letters land one by one, then the screen opens on the winner. Tap to skip it.
-- Red dots show where something is waiting: finished missions, event rewards, a Christmas player, full AFK diamonds, and new collectibles and achievements.
-- The featured player of each Scout banner now changes every day at midnight on your phone's clock.
-- New icon: Parol, for claiming all six Christmas players.
-- Real player photos: Reizuu, Kaldryx, Niiicxzz, Truk, METANOIA and Akashii of Balanghai Esports now appear on their cards.
-- Friend match: play your Main Five against a friend on the same Wi-Fi. One of you creates a 7-digit code in Play, and you both draft and watch the same match. Both phones need the same game version.
-- Team chemistry: five players who play, win and train together build a bond worth up to +3 OVR. Tap Team chemistry in Club to see why. With the same-team bonus, a line-up can have +4 at most.
-- A short tour for new players, from the first pull to the first match. You can skip it, or replay it from Help on Home.
-- New Help page: the tour, how a match works, and Send feedback, which copies a report and opens the CSU GaMEE page on Facebook.
-- 2 new achievements: Friendly Fire and Like Family.
-- A calmer look: Home, Play, Story, Music and Quests each fit on one screen with no scrolling, with smaller buttons and more blank space. A gold dot on Quests means a reward is waiting.
-- MVP screen after every game and series: the MVP's card, and takedowns, deaths, assists, gold and a rating for all ten players. Tap the button early to skip it.
-- Quick results in the Immortals League show it too. You can turn that off on the League page.
-- Tap a card in Club to see that player's games, win rate and MVP awards.
-- Player training: tap a card and pay diamonds for +1 OVR and stats. A card has 5 levels, trains once a day, and your club can train 3 times a day.
-- Match predictor: put 100, 250 or 500 diamonds on your own team before a scrim, up to 5 times a day. You see your chance and your prize first.
-- Save file: export your whole club to a file and import it on another phone. You see what is in the file first, and you can undo an import.
-- 4 new achievements and 5 new icons and photos to collect.
-- The story now takes place at Caraga State University: Batok Hall, the Library, the CSU Gymnasium, BBC Food, the Carabao Center, the COFES Bldg, the CSU Field and the Green Gate.
-- The Library, Batok Hall, the CSU Gymnasium and the COFES Bldg are drawn to look more like the real ones.
-- All five careers, the ♥ scenes and the epilogue are rewritten, with new jokes, new trouble and a carabao named Ma'am.
-- 44 new covers for your profile, one for each big moment in the story. Chapters and endings you already finished count.
-- See all of them under Memories in the Story tab. Locked ones tell you how to earn them.
-- Rainbow Immortals: finish a career to open five rainbow trials. Win them all and that player's card grows from OVR 95 to a rainbow OVR 100.
-- New achievement: Rainbow Immortal, with three tiers.
-- If you were in the middle of a chapter, that chapter starts again. Everything you finished is kept.
-- New Story mode, Row Your Destiny: a visual novel with a career for each role. It has its own Story tab in the bar below.
-- Follow Pader, Kidlat, Hiraya, Barya and Sagwan from a small computer shop to the national final. Avatars move, talk and change their faces.
-- Your answers build the team's bond, which helps in story matches. Each career has a normal and a best ending.
-- Optional ♥ romance scenes in every career, each with its own ending. Skip them and you miss no diamonds, tickets or cards.
-- Finish a career to get ◆ 1,900 in all, a Golden Ticket and that player's SSR card. Finish all five to open the epilogue.
-- 4 new achievements and 6 new icons, borders, covers and photos to collect.
-- Smoother intro: the CSU GaMEE logo fades to black before the Balanghai Esports logo appears.
-- 77 achievements in 232 tiers, for scouting, your club, matches, every mode, the league and daily play. 10 of them are secret.
-- 50 new icons, borders, covers and photos to collect, 91 in total. Achievement points unlock some of them.
-- Progress you already made counts where your save shows it.
-- The AFK diamonds box on Home is slimmer.
-- Duplicates now upgrade your first card every time: +1 OVR and stats up to OVR 105, and a star up to 5. Fully upgraded cards pay diamonds instead.
-- Every card has five stats: Laning, Mechanics, Map sense, Teamfight and Survival. They count in matches. Tap a card in Club to see them.
-- Already have separate copies? Tap Merge duplicates in Club.
-- Earn AFK diamonds while the game is closed, up to 12 hours. Claim them on Home.
-- Diamonds have a new icon.
-- New Profile page: set your name, club and text, and show your best card, stats, win rates and trophies. Open it at the top of Home.
-- Collect 41 icons, borders, covers and photos. Most come from the Immortals League. Rewards you already earned unlock right away.
-- New History tab with your last 30 games and every player's stats.
-- See your league seasons and seasonal achievements.
-- Share your profile as a picture.
-- New mode: Immortals League. Play a full season with a league table, play-ins and playoffs. Find it on the Play page.
-- Follow the bracket all the way to a Best of 9 grand final.
-- Immortality rule: the upper bracket team wins the final at 4 games, unless the other team gets to 4 first and breaks the shield. Then the first to 5 wins.
-- No repeats: in a playoff series, a team can't pick a hero it already used. Heroes come back after games 4 and 8.
-- Play each game live or take a quick result. Your season is saved after every game.
-- Champions get ◆ 8,000 and a Golden Ticket, and your first title completes a new mission with a Rainbow Ticket.
-- New update pop-up: when you open the game online, it tells you if a new version is ready.
-- The pop-up lists what changed. Tap Update now, or Later to keep playing.
-- If you skipped a few versions, you see the changes from all of them.
+Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
+Only the lines under the first heading become the release notes.
+
+## This version · Patch Notes and the license
+
+- **Patch Notes:** open **Help** on Home to see every change in every version, from the first Alpha to today.
+- **Why this game exists:** the Credits page now tells its purpose, to immortalize the legacies of our BLH players.
+- **License:** the Credits page now shows the game's open source license, the GNU GPL version 3. You can read all of it in the game, even offline.
+
+## Beta 226 · Dec 24, 2026 · A smoother look
+
+- **A smoother look for the whole game:** rounded buttons, bigger tap areas and larger small text. Gold is always the main button, and violet shows what you picked.
+- **The bar at the bottom now has five tabs with icons:** Home, Scout, Play, Club and Story. Quests and Music moved to two icons at the top, next to your diamonds.
+- **Scout is easier to read:** two bars show how close your guaranteed SSR and UR+ are, and Rates opens the full details.
+- Play keeps the opponent, series, strategy and prediction together, **right above Play scrim**.
+- Pages slide in softly. A big Club **opens and scrolls faster**, and it stays in place after you change a card.
+
+## Beta 223 · Dec 24, 2026 · Altar of immortals on Home
+
+- **The Home tab is now an altar of immortals:** your card stands in a temple in the clouds, with a burning torch in front of each pillar.
+
+## Beta 220 · Dec 24, 2026 · UR+ cards come alive
+
+- **UR+ cards came alive:** purple petals fall, gold glitter rises, light runs around the golden frame, and the royal cloth behind the player waves slowly like a flag.
+
+## Beta 217 · Dec 24, 2026 · UR+ cards
+
+- **UR+ cards are here:** a royal new rarity above UR, only for the players of Balanghai Esports and Balanghai Empress. Each one is **OVR 120** with the highest stats in the game and never needs a level up.
+- A UR+ card has a **0.1%** chance in every scout, on both banners. Your 500th scout from this update is sure to give one, and so is every 1,500th after that. A lucky one doesn't reset the counter.
+- **UR+ cards have their own pull:** walk through the castle gate and see who kneels. Tap to skip.
+- A UR+ card stays apart from the player's other cards, so you can own both. It **can't be sold or traded**. Once you have all twelve, another one pays **5,000 diamonds**.
+- **Someone hid a secret** in the game. Can you find it?
+
+## Beta 214 · Dec 23, 2026 · Manager Skills
+
+- **Manager Skills:** tap Skill during a match to step in and help your five. You can use one skill in each series, and the match waits while you choose.
+- **Four skills:** Time-out brings fallen players back, Sponsor money gives gold, Battle cry makes your five much stronger for 30 seconds, and Lord breaker slays the enemy Lord on its march.
+- Skills cost **2 to 4 skill points** (SP). Earn up to 8 SP a day: 1 for each daily mission and 2 for the daily chest. Everyone starts with 3.
+- Manager Skills **work in** scrims, the Cup, the League, Ranked Mode, story matches and against the boss, but not in friend matches.
+
+## Beta 211 · Dec 23, 2026 · UR cards up to OVR 120
+
+- UR cards now **start at OVR 105**. UR cards you already own move up too and keep the levels they gained.
+- **Level up a UR card to OVR 120:** tap the card and choose Level up. There are 15 levels, each costs more than the last, and all of them together cost **35,000 diamonds**. There is no daily limit.
+- Another UR card of the same role still gives **+1 OVR** for free, now **up to OVR 120**.
+- **Team Liquid PH got stronger:** the boss team is now **OVR 120**.
+
+## Beta 208 · Dec 23, 2026 · Ranked Mode
+
+- **Ranked Mode is here:** climb from Warrior to Mythical Immortal. A win gives a star, a loss takes one, and every rank has its own emblem and reward.
+- The higher your rank, the stronger your opponents, **up to OVR 130**. Your cards can't match that, so your brain has to.
+- **Live calls:** in a ranked match the game stops about seven times and shows what the other team is up to. Pick the right answer in time and your five get much stronger. Skip the live game and you play without them.
+- **Star Protection** can save your star after a loss, and Star Raising can give you two stars for a win.
+- Ranked seasons last **12 weeks**. Your best rank pays a reward, and the next season starts a few ranks lower.
+- **3 new collectibles** for reaching Epic, Mythic and Mythical Immortal.
+- **Choose the card on your Home tab:** tap any of your cards and press Show on Home.
+
+## Beta 205 · Dec 23, 2026 · Your photo as profile picture
+
+- Own at least one UR card? You can now use **your own photo as your round profile picture** too. Tap the picture on your profile, then drag, nudge, zoom and turn it until it fits. Your border stays around it.
+
+## Beta 202 · Dec 23, 2026 · Lord March
+
+- **Lord March:** the team that takes the Lord now sends it down one lane, with its players behind it. Slay it on the way, or it breaks the towers, walks into the base and ends the game.
+- Watch the **Lord's health ring** on the map. A slain Lord is gone, and the defenders get gold.
+- **Win chances** for predictions are updated for the new matches.
+
+## Beta 199 · Dec 23, 2026 · Your photo as profile cover
+
+- Own at least one UR card? You can now use **your own photo as your profile cover**. Tap the cover on your profile, then drag, nudge, zoom and turn the photo until it fits.
+
+## Beta 196 · Dec 23, 2026 · UR card for 7 login days
+
+- **Daily login:** your first finished 7 days now end with an Ultra Rare card. From the second week on, day 7 gives the Rainbow Ticket as usual.
+
+## Beta 193 · Dec 23, 2026 · Card showcase
+
+- **Tap any card to show it off:** a big popup with the card and its stats on the left, and buttons to play a role, bench, train or sell on the right.
+- Selling a card now **asks you first**.
+- UR cards are now **exactly as big as every other card**. Your photo keeps its place.
+
+## Beta 190 · Dec 23, 2026 · Better UR photo editor
+
+- **UR photo editor:** drag the photo anywhere on the card, with guide lines while you move it.
+- **New nudge arrows** move your photo or signature a tiny step at a time. Hold one to keep moving, or tap Center.
+- Every slider in the UR editor has **− and +** for fine steps.
+
+## Beta 187 · Dec 23, 2026 · Easier card trades
+
+- **Easier card trades:** type the 7-digit code once to connect, then both players tap Approve. No need to type the code again.
+- **Send messages** to the other player while you trade. You need this version on both phones to see them.
+
+## Beta 184 · Dec 23, 2026 · Ultra Rare cards
+
+- **New Ultra Rare cards:** a red UR card at **OVR 103** that burns with moving flames and lightning wherever it is shown. Both Scout banners have it, at **0.2%** a pull.
+- **A UR card is yours to design:** add your own photo, player name and team. Its OVR, role and card design never change.
+- **Photo editor for UR cards:** drag to crop, pinch to zoom and turn, flip, and change brightness, contrast and color.
+- **Add your signature** to a UR card from a PNG, place it where you like, and make it gold or white. A plain paper background is removed for you.
+- Pulling a UR card plays **its own animation**, with new fire and choir sounds.
+- There is one UR card for each role, and another one of the same role upgrades it. UR cards **can't be sold or traded**. To change one later, tap it in Club and choose Customize.
+- Save files now carry **your UR photos and signatures** too.
+- **2 new achievements**, Living Flame and That's Me, and a new icon.
+
+## Beta 182 · Dec 23, 2026 · Christmas login and rewards
+
+- **Christmas login:** log in on six days and claim all six Balanghai Esports Men's players as SSR cards at **OVR 99**. The days don't have to be in a row. The event ends on February 28, 2027.
+- **You received:** a new pop-up with light, confetti and sound shows every reward you get, from missions, matches, the story, login and AFK diamonds to new collectibles.
+- **A new MVP transition plays before every MVP screen:** the letters land one by one, then the screen opens on the winner. Tap to skip it.
+- **Red dots show where something is waiting:** finished missions, event rewards, a Christmas player, full AFK diamonds, and new collectibles and achievements.
+- The featured player of each Scout banner now **changes every day** at midnight on your phone's clock.
+- **New icon:** Parol, for claiming all six Christmas players.
+
+## Beta 177 · Dec 23, 2026 · Real player photos
+
+- **Real player photos:** Reizuu, Kaldryx, Niiicxzz, Truk, METANOIA and Akashii of Balanghai Esports now appear on their cards.
+
+## Beta 174 · Dec 23, 2026 · Friend match and team chemistry
+
+- **Friend match:** play your Main Five against a friend on the same Wi-Fi. One of you creates a 7-digit code in Play, and you both draft and watch the same match. Both phones need the same game version.
+- **Team chemistry:** five players who play, win and train together build a bond worth up to **+3 OVR**. Tap Team chemistry in Club to see why. With the same-team bonus, a line-up can have +4 at most.
+- A **short tour** for new players, from the first pull to the first match. You can skip it, or replay it from Help on Home.
+- **New Help page:** the tour, how a match works, and Send feedback, which copies a report and opens the CSU GaMEE page on Facebook.
+- **2 new achievements:** Friendly Fire and Like Family.
+
+## Beta 171 · Dec 23, 2026 · MVP, training and save files
+
+- **A calmer look:** Home, Play, Story, Music and Quests each fit on one screen with no scrolling, with smaller buttons and more blank space. A gold dot on Quests means a reward is waiting.
+- **MVP screen after every game and series:** the MVP's card, and takedowns, deaths, assists, gold and a rating for all ten players. Tap the button early to skip it.
+- **Quick results** in the Immortals League show it too. You can turn that off on the League page.
+- Tap a card in Club to see that player's **games, win rate and MVP awards**.
+- **Player training:** tap a card and pay diamonds for **+1 OVR** and stats. A card has 5 levels, trains once a day, and your club can train 3 times a day.
+- **Match predictor:** put **100, 250 or 500 diamonds** on your own team before a scrim, up to 5 times a day. You see your chance and your prize first.
+- **Save file:** export your whole club to a file and import it on another phone. You see what is in the file first, and you can undo an import.
+- **4 new achievements** and 5 new icons and photos to collect.
+
+## Beta 168 · Dec 22, 2026 · Story at Caraga State University
+
+- **The story now takes place at Caraga State University:** Batok Hall, the Library, the CSU Gymnasium, BBC Food, the Carabao Center, the COFES Bldg, the CSU Field and the Green Gate.
+- The Library, **Batok Hall**, the CSU Gymnasium and the COFES Bldg are drawn to look more like the real ones.
+- All five careers, the ♥ scenes and the epilogue are **rewritten**, with new jokes, new trouble and a carabao named Ma'am.
+- **44 new covers** for your profile, one for each big moment in the story. Chapters and endings you already finished count.
+- See **all of them** under Memories in the Story tab. Locked ones tell you how to earn them.
+- **Rainbow Immortals:** finish a career to open five rainbow trials. Win them all and that player's card grows from **OVR 95** to a rainbow **OVR 100**.
+- **New achievement:** Rainbow Immortal, with three tiers.
+- If you were in the middle of a chapter, that chapter **starts again**. Everything you finished is kept.
+
+## Beta 164 · Dec 22, 2026 · Story mode
+
+- **New Story mode, Row Your Destiny:** a visual novel with a career for each role. It has its own Story tab in the bar below.
+- Follow **Pader, Kidlat, Hiraya, Barya and Sagwan** from a small computer shop to the national final. Avatars move, talk and change their faces.
+- Your answers build the **team's bond**, which helps in story matches. Each career has a normal and a best ending.
+- Optional **♥ romance scenes** in every career, each with its own ending. Skip them and you miss no diamonds, tickets or cards.
+- Finish a career to get ◆ **1,900** in all, a Golden Ticket and that player's SSR card. Finish all five to open the epilogue.
+- **4 new achievements** and 6 new icons, borders, covers and photos to collect.
+
+## Beta 160 · Dec 22, 2026 · Smoother intro
+
+- **Smoother intro:** the CSU GaMEE logo fades to black before the Balanghai Esports logo appears.
+
+## Beta 157 · Dec 22, 2026 · Achievements and card stats
+
+- **77 achievements** in 232 tiers, for scouting, your club, matches, every mode, the league and daily play. 10 of them are secret.
+- **50 new icons, borders, covers and photos** to collect, 91 in total. Achievement points unlock some of them.
+- **Progress you already made** counts where your save shows it.
+- The **AFK diamonds** box on Home is slimmer.
+- **Duplicates now upgrade your first card every time:** **+1 OVR** and stats up to **OVR 105**, and a star up to 5. Fully upgraded cards pay diamonds instead.
+- **Every card has five stats:** Laning, Mechanics, Map sense, Teamfight and Survival. They count in matches. Tap a card in Club to see them.
+- Already have separate copies? Tap **Merge duplicates** in Club.
+- Earn **AFK diamonds** while the game is closed, up to 12 hours. Claim them on Home.
+- Diamonds have a **new icon**.
+
+## Beta 152 · Dec 22, 2026 · Profile page
+
+- **New Profile page:** set your name, club and text, and show your best card, stats, win rates and trophies. Open it at the top of Home.
+- Collect **41 icons, borders, covers and photos**. Most come from the Immortals League. Rewards you already earned unlock right away.
+- New **History tab** with your last 30 games and every player's stats.
+- See your **league seasons** and seasonal achievements.
+- **Share your profile** as a picture.
+
+## Beta 149 · Dec 22, 2026 · Immortals League
+
+- **New mode:** Immortals League. Play a full season with a league table, play-ins and playoffs. Find it on the Play page.
+- Follow the **bracket** all the way to a Best of 9 grand final.
+- **Immortality rule:** the upper bracket team wins the final at 4 games, unless the other team gets to 4 first and breaks the shield. Then the first to 5 wins.
+- **No repeats:** in a playoff series, a team can't pick a hero it already used. Heroes come back after games 4 and 8.
+- Play each game **live or take a quick result**. Your season is saved after every game.
+- **Champions** get **◆ 8,000** and a Golden Ticket, and your first title completes a new mission with a Rainbow Ticket.
+
+## Beta 146 · Dec 22, 2026 · Update pop-up
+
+- **New update pop-up:** when you open the game online, it tells you if a new version is ready.
+- The pop-up **lists what changed**. Tap Update now, or Later to keep playing.
+- If you skipped a few versions, you see the changes from **all of them**.
+
+## Beta 143 · Dec 22, 2026 · Team Liquid PH boss
+
+- **New boss:** Team Liquid PH, the hardest five in the game at **OVR 109**. You can only beat them, never scout them.
+- Find them in Play and in some **Collegiate Cup** finals, where the prize doubles to **◆ 6,000**.
+- **New mission, Tidebreaker:** beat them once for **◆ 5,000** and a Rainbow Ticket.
+
+## Beta 138 · Dec 22, 2026 · Classic battle screen
+
+- The battle screen from **Beta 132** is back. The daily login and the Rainbow Ticket stay.
+
+## Beta 135 · Dec 22, 2026 · Daily login and Rainbow Ticket
+
+- **Daily login:** a 7-day pop-up claims each day's reward by itself. Day 4 adds a Golden Ticket and day 7 a Rainbow Ticket.
+- **Rainbow Ticket:** pick any player from any team as an SSR card at **OVR 100**.
+- **Rainbow cards:** every SSR card at **OVR 100** or more has a rainbow look.
+- A new weekly event reward at **1,000 points**.
+
+## Beta 132 · Dec 22, 2026 · Cleaner Credits
+
+- Names on the Credits page are now in regular text, so they are **easier to read**.
+
+## Beta 129 · Dec 22, 2026 · UAAP players in Balanghai banner
+
+- **UAAP players** with anime faces now also come from the Balanghai banner.
+
+## Beta 126 · Dec 22, 2026 · The big Beta update
+
+- Later updates install over this one, so **your save is kept**. Coming from an older version? Uninstall it once first.
+- **Recycler:** turn spare Base, Rare and SR cards into diamonds. You pick which SR cards go.
+- **600 anime faces** for the fictional UAAP players.
+- The objectives on the map are now **Turtle and Lord**, with new emblems.
+- **New sounds** for battles and card pulls.
+- **Fixed:** buttons showed the wrong colors when pressed or when the screen was redrawn.
+
+## Beta 122 · Dec 22, 2026 · First Beta
+
+- **Match simulation:** watch matches live on a three-lane map, from early to late game, with text that calls every play.
+- **Draft mode:** 10 bans before every match and 40 original heroes to choose from.
+- **Scouting:** Balanghai and UAAP have their own banners, each with a featured player.
+- **Card trading:** swap cards with a 7-digit code on the same Wi-Fi or hotspot.
+- **Events and missions:** weekly events on Home, new missions, and a Recycler for extra SR cards.
+- **Music tab:** play songs from your phone or paste a YT Music link. The old built-in songs are gone.
+- **New look:** a CSU GaMEE and Balanghai Esports intro, a loading screen and an app icon.
+- **Updates and Credits:** check for new versions in the game and meet the team.
+
+## Alpha 004 · Dec 19, 2026 · The Premium Update
+
+- **New look:** a violet portrait layout with five tabs, and a lobby that shows your best card.
+- **Player cards:** crown-cut corners, a frame in the color of the rarity, and OVR, role and rarity on every card.
+- **Scouting animations:** packs glow and shake, and SSR pulls get a full walkout.
+- **Music:** background songs and a mute button.
+- Club shows your **Main Five as a lane map**.
+
+## Alpha 003 · Dec 18, 2026 · Small update
+
+- **No list** of changes was published for this version.
+
+## Alpha 002 · Dec 17, 2026 · Rosters and scrims
+
+- **Official rosters:** start with all 6 players of Balanghai Empress or Balanghai Esports.
+- **Scrims:** Best of 1, 3 or 5 with a live series score and up to **◆ 300**.
+- **Match phases:** win 2 of 3 phases, early, mid and late game, to win a game.
+- **Auto-dismantle:** turn spare cards under **OVR 90** into diamonds. Your Main Five stays safe.
+- **Neon Violet theme** and a better fit on phone screens.
+
+## Alpha 001 · Dec 17, 2026 · The first version
+
+- The **first test version** of Road of Immortals.

@@ -257,7 +257,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A smoother interface: five tabs with icons, clearer buttons, and Quests and Music at the top |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Patch Notes for every version in Help, and the license on the Credits page |
+| **[Beta 226](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-226)** | A smoother interface: five tabs with icons, clearer buttons, and Quests and Music at the top |
 | **[Beta 223](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-223)** | The Home tab is an altar: a temple in the clouds with burning torches |
 | **[Beta 220](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-220)** | UR+ cards move: a waving flag, purple petals, gold glitter and light around the frame |
 | **[Beta 217](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-217)** | UR+ cards for Balanghai Esports and Empress players, with their own pull |
@@ -366,6 +367,9 @@ The build is signed with the `ROI_KEYSTORE` secret in **Settings → Secrets and
 ## 👑 Credits
 
 <img src="assets/ui/logo_beta.png" width="150" alt="Road of Immortals Mobile Beta logo">
+
+This app is made to **immortalize the legacies of our BLH players**.<br>
+To make it to this app means that the players **made history** with CSU-GaMEE and the Community.
 
 **Developers**<br>
 Lynelle Lacapag<br>

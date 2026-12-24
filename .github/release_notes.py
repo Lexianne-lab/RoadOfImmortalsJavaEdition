@@ -1,4 +1,4 @@
-"""Prints the notes for the next release: every bullet in CHANGELOG.md that the last published Beta did not have.
+"""Prints the notes for the next release: the bullets under the first "## " heading of CHANGELOG.md that the last published Beta did not have.
 The game shows these notes in its update pop-up. Needs the gh command and GH_TOKEN, as in the Build APK workflow."""
 import json, os, re, subprocess, sys
 
@@ -11,6 +11,7 @@ def bullets(text):
 
 
 def notes(now, before):
+    now = now.split("\n## ", 2)[1]  # older versions stay on the Patch Notes page
     old = set(bullets(before))
     return "\n".join(b for b in bullets(now) if b not in old) or FALLBACK
 
