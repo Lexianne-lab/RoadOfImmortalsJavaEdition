@@ -257,7 +257,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Usage rules for the logos, art and photos, and thanks to the UAAP and the teams, on the Credits page |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A pop-up with a burning crown when you leave the game |
+| **[Beta 233](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-233)** | Usage rules for the logos, art and photos, and thanks to the UAAP and the teams, on the Credits page |
 | **[Beta 230](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-230)** | Patch Notes for every version in Help, and the license on the Credits page |
 | **[Beta 226](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-226)** | A smoother interface: five tabs with icons, clearer buttons, and Quests and Music at the top |
 | **[Beta 223](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-223)** | The Home tab is an altar: a temple in the clouds with burning torches |
