@@ -5,7 +5,13 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Real gunfights and new faces
+## This version · Five-minute holiday millionaire
+
+- **1,000,000 diamonds for 5 minutes:** open the game on **December 25** or **January 1** and start your five minutes when you are ready. Spend it all on **scouts and UR level ups**. The clock doesn't stop, even if you close the game.
+- **UR+ holiday sale:** for the same five minutes, one **UR+ card** is on sale for all 1,000,000 of them.
+- **Your own diamonds are safe:** when the time is up or the holiday diamonds are gone, your own count comes back. You keep every card and level you got.
+
+## Beta 249 · Dec 24, 2026 · Real gunfights and new faces
 
 - **Real FPS movement:** every player now finds their own way, checks corners, holds angles and takes cover behind walls to heal or reload. Nobody shoots through a wall anymore.
 - **Real gunfights:** you see every **bullet, muzzle flash and headshot**. Players slide out of the line of fire, and smokes, flashbangs and grenades change the fight.

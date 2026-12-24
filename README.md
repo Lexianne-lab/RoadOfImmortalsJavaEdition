@@ -238,6 +238,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 <img src="docs/christmas.jpg" align="right" width="230" alt="The Christmas login with the six Balanghai Esports players at OVR 99">
 
+- **💎 Holiday diamonds:** on **December 25** and **January 1**, get **1,000,000 diamonds for five minutes** and spend them on scouts, UR level ups or one UR+ card on sale. Your own diamonds come back untouched.
 - **🎄 Christmas login:** log in on six days, in a row or not, and claim all six Balanghai Esports Men's players as SSR cards at **OVR 99**. It ends on **February 28, 2027**.
 - **Daily login:** the reward claims itself when a new day starts. Day 4 adds a Golden Ticket. Day 7 of your first week adds a **UR card**, and day 7 of every later week a Rainbow Ticket.
 - **🌈 Rainbow Ticket:** pick any player from any team and get them as an SSR at OVR 100. You also earn one at 1,000 weekly event points, by winning 10 Cups and by beating the boss.
@@ -257,7 +258,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | FPS matches with real movement, bullets, dodges and headshots, and anime faces for the FPS players of other clubs |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | 1,000,000 holiday diamonds for five minutes on December 25 and January 1, with a UR+ card on sale |
+| **[Beta 249](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-249)** | FPS matches with real movement, bullets, dodges and headshots, and anime faces for the FPS players of other clubs |
 | **[Beta 246](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-246)** | The FPS mode with the CODM BT1, BT2 and GT players, Map Veto, seven maps, and three ways to play |
 | **[Beta 239](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-239)** | Square pictures of your profile and your cards to share on social media |
 | **[Beta 236](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-236)** | A pop-up with a burning crown when you leave the game |
