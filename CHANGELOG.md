@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Usage rules and thanks
+## This version · Exit pop-up
+
+- **New exit pop-up:** press Back on Home and a **burning crown** asks if you really want to leave. It also tells you what is waiting for you.
+
+## Beta 233 · Dec 24, 2026 · Usage rules and thanks
 
 - **Usage rules in Credits:** the code of the game is free to fork, but the logos, art, videos and player photos belong to **CSU-GaMEE and Balanghai Esports**. Making your own version? Use your own.
 - **Thanks to the UAAP and every team in the game:** Credits now names them and explains that the game uses their names in a **fictional setting**.
