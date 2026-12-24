@@ -368,6 +368,9 @@ The build is signed with the `ROI_KEYSTORE` secret in **Settings → Secrets and
 
 <img src="assets/ui/logo_beta.png" width="150" alt="Road of Immortals Mobile Beta logo">
 
+This app is made to **immortalize the legacies of our BLH players**.<br>
+To make it to this app means that the players **made history** with CSU-GaMEE and the Community.
+
 **Developers**<br>
 Lynelle Lacapag<br>
 Ravi Quir

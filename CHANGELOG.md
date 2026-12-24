@@ -8,6 +8,7 @@ Only the lines under the first heading become the release notes.
 ## This version · Patch Notes and the license
 
 - **Patch Notes:** open **Help** on Home to see every change in every version, from the first Alpha to today.
+- **Why this game exists:** the Credits page now tells its purpose, to immortalize the legacies of our BLH players.
 - **License:** the Credits page now shows the game's open source license, the GNU GPL version 3. You can read all of it in the game, even offline.
 
 ## Beta 226 · Dec 24, 2026 · A smoother look
