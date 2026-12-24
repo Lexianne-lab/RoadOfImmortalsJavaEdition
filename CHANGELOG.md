@@ -5,7 +5,16 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Pictures to share
+## This version · The FPS mode
+
+- **A whole new FPS mode:** press **Switch to FPS** in the Club tab. The game turns **green**, a new animation plays, and Play follows. You get a second Main Five, and your MOBA cards stay just as you left them.
+- **FPS cards:** the players of **CODM BT1 (Hiraya), CODM BT2 (Kabihid), CODM GT (Lady CODM) and BLH Valorant** have their own banner. A **green border** means Call of Duty: Mobile and a **red border** means Valorant. They can play in one team, but FPS cards and MOBA cards never mix.
+- **Three ways to play:** Search and Destroy, Capture the Flag and Team Deathmatch, with guns, rounds and bombs. Play Best of 3 or 5, or **All 3** and **All 5** to play every map.
+- **Map Veto instead of hero bans:** ban and pick from **seven maps**, then choose a loadout that fits the map.
+- **UR and UR+ cards for FPS:** every card now shows an **FPS or MOBA tag**. UR+ is for the BLH players only.
+- **FPS ranked, league and rewards:** the FPS mode has its own rank and season, 17 achievements, new icons, borders and covers, and a new boss, **Ghost Division**.
+
+## Beta 239 · Dec 24, 2026 · Pictures to share
 
 - **Share your profile:** Share now makes one **square picture** with your best card, win rate, Club OVR, rank and trophies, instead of a long one.
 - **Share a card:** tap any of your cards and press **Share** for a picture of the card with its stats, ready for social media.
