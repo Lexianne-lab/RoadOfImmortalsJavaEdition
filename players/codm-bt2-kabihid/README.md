@@ -9,11 +9,11 @@ Put the photos of the six CODM BT2 (Kabihid) players here. They are for the FPS 
 - Special poses for the UR+ cards go in the [`ur-plus/`](ur-plus/) folder in here, with the same file name. Without one, the UR+ card uses the standard photo.
 - A player without a photo shows a silhouette.
 
-| # | Player | File |
-|---|---|---|
-| 1 | to be announced | |
-| 2 | to be announced | |
-| 3 | to be announced | |
-| 4 | to be announced | |
-| 5 | to be announced | |
-| 6 | to be announced | |
+| # | Player | Role | File |
+|---|---|---|---|
+| 1 | Yuu | Flex | `yuu.png` |
+| 2 | Coil | Flex | `coil.png` |
+| 3 | Astraeus | Anchor | `astraeus.png` |
+| 4 | Tinn | Anchor | `tinn.png` |
+| 5 | Andre | Slayer | `andre.png` |
+| 6 | Charles | Anchor | `charles.png` |

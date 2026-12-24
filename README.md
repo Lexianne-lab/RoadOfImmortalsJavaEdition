@@ -257,7 +257,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Square pictures of your profile and your cards to share on social media |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The FPS mode with the CODM BT1, BT2 and GT players, Map Veto, seven maps, and three ways to play |
+| **[Beta 239](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-239)** | Square pictures of your profile and your cards to share on social media |
 | **[Beta 236](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-236)** | A pop-up with a burning crown when you leave the game |
 | **[Beta 233](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-233)** | Usage rules for the logos, art and photos, and thanks to the UAAP and the teams, on the Credits page |
 | **[Beta 230](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-230)** | Patch Notes for every version in Help, and the license on the Credits page |
