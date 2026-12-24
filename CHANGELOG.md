@@ -5,7 +5,15 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · The FPS mode and the CODM teams
+## This version · Real gunfights and new faces
+
+- **Real FPS movement:** every player now finds their own way, checks corners, holds angles and takes cover behind walls to heal or reload. Nobody shoots through a wall anymore.
+- **Real gunfights:** you see every **bullet, muzzle flash and headshot**. Players slide out of the line of fire, and smokes, flashbangs and grenades change the fight.
+- **Rounds you can follow:** plants, defuses, flag runs and trades now happen on the map. A **kill feed** shows who took down whom, and light cones show what your five can see.
+- **Guns matter:** SMGs win up close, rifles in the middle and snipers far away. Pick the loadout that fits the map.
+- **New faces:** all FPS players of the other clubs have their own **anime face with combat gear**.
+
+## Beta 246 · Dec 24, 2026 · The FPS mode and the CODM teams
 
 - **A whole new FPS mode:** press **Switch to FPS** in the Club tab. The game turns **green**, a new animation plays, and Play follows. You get a second Main Five, and your MOBA cards stay just as you left them.
 - **FPS cards:** the players of **CODM BT1 (Hiraya), CODM BT2 (Kabihid) and CODM GT (Lady CODM)** have their own banner. BLH Valorant joins in the next update. A **green border** means Call of Duty: Mobile and a **red border** means Valorant. They can play in one team, but FPS cards and MOBA cards never mix.
