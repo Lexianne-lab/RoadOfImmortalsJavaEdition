@@ -2,13 +2,17 @@
 
 ## Game music (`audio/music/`)
 
-Every song in this folder plays in a loop from the moment the game opens, in alphabetical order. The file name is the title players see. Players can turn it off in the Music tab, or play their own mp3 and m4a files or YT Music links.
+Every song in this folder plays in a loop from the moment the game opens, in the order of the number in its file name. The rest of the name is the title players see. Players can turn it off in the Music tab, or play their own mp3 and m4a files or YT Music links.
 
-| Songs | Artist | Source | License |
+| Song | Artist | Source | License |
 |---|---|---|---|
-| Coins, Final Level, Hard Mode, Legends | HoliznaCC0 | [Gamer Beats (Collection)](https://opengameart.org/content/gamer-beats-collection) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Set It Up | Shane Ivers | [silvermansound.com](https://www.silvermansound.com/free-music/set-it-up) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| When You See Me Now | HoliznaRAPS | [Free Music Archive](https://freemusicarchive.org/music/holiznaraps/when-you-see-me-now/when-you-see-me-now/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| H O L I Z N A | HoliznaRAPS | [Free Music Archive](https://freemusicarchive.org/music/holiznaraps/h-o-l-i-z-n-a/h-o-l-i-z-n-a/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Phases | HoliznaRAPS | [Free Music Archive](https://freemusicarchive.org/music/holiznaraps/phases/phases/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Flat Lining (explicit) | HoliznaRAPS | [Free Music Archive](https://freemusicarchive.org/music/holiznaraps/flat-lining/flat-lining/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-The songs were set to the same loudness and saved as 48 kbps Opus. Only add a song whose license allows use in a game and in this public repository, and add it to this table.
+Changes: silence at the end was cut, and the songs were set to the same loudness and saved as 64 kbps Opus. In Set It Up, 1.5 seconds at 2:02 were filled with the same passage from two bars earlier, because the file we received was damaged there. Only add a song whose license allows use in a game and in this public repository, and add it to this table.
 
 ## Sound effects (`audio/sfx/`)
 
