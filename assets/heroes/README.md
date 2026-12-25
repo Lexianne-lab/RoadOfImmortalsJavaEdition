@@ -13,6 +13,6 @@ To add a hero, copy a line and change it:
 | `early`, `mid`, `late` | Strength in each phase, 1 to 10. Keep the total near 20 |
 | `skills` | Three skill names, the last one is the ultimate |
 
-**Icons:** the game draws one for every hero. To use your own art, add a square image named after the hero in lowercase, such as `sigwa.png` or `sigwa.jpg` (256×256 is enough).
+**Avatars:** each hero has a square picture named after them in lowercase, such as `sigwa.webp` (192×192; `.png` and `.jpg` work too). Keep the face in the middle, a little above the center: the map cuts a circle around it. The pictures were generated with Canva's AI from our own descriptions. The game adds the border and the badge in the color of the `type`. A hero without a picture gets a drawn emblem.
 
 The build stops with a message if a line has a mistake, so a broken roster never reaches players. Keep at least 30 heroes.

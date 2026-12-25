@@ -101,7 +101,7 @@ Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where y
 
 ### ⚔️ Draft and battle
 
-Every game opens with a **10-ban draft** from **40 original heroes**, with 30 seconds a turn. The match then plays out in about three minutes across early, mid and late game. The heroes walk the three lanes, the jungle and the river, and fight with swords, arrows, magic and crowd control, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**. Whoever takes the Lord sends it on a **Lord March** down one lane: the other team slays it, or it walks into their base and ends the game.
+Every game opens with a **10-ban draft** from **40 original heroes**, each with their own anime avatar, with 30 seconds a turn. The border color and badge show whether a hero is a Tank, Fighter, Assassin, Mage, Marksman or Support. The match then plays out in about three minutes across early, mid and late game. The heroes walk the three lanes, the jungle and the river, and fight with swords, arrows, magic and crowd control, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**. Whoever takes the Lord sends it on a **Lord March** down one lane: the other team slays it, or it walks into their base and ends the game.
 
 **Ranked Mode** takes you from Warrior to Mythical Immortal, one star at a time. Opponents grow up to OVR 130, above any card. To beat them, watch the match: about seven times a game you see what the other team is up to and pick your answer before the time runs out. Skip the live game and you play without these calls.
 
@@ -259,6 +259,7 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 | Version | Changes |
 |:--|:--|
 | **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | MOBA mode opens without a freeze, and matches run smoother |
+| **[Beta 265](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-265)** | MOBA mode opens without a freeze and matches run smoother |
 | **[Beta 261](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-261)** | Every UR card you pull is a separate card, and only diamonds level it up |
 | **[Beta 258](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-258)** | A real MOBA map with jungle, river and three towers a lane, and fights with swords, arrows, magic and crowd control |
 | **[Beta 255](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-255)** | Security updates |
