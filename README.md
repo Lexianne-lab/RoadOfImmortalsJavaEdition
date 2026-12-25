@@ -252,13 +252,14 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 ### 🎧 Music
 
-Play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. Bass boost and Vocal clear are optional.
+Hip-hop beats by HoliznaCC0 play in a loop when the game opens. Turn them off in the music player, or play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. Bass boost and Vocal clear are optional.
 
 ## 🆕 What's new in the Beta
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | MOBA mode opens without a freeze, and matches run smoother |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Hip-hop beats play when the game opens, with an off switch in the music player |
+| **[Beta 267](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-267)** | 40 hero avatars with type colors in the MOBA draft and on the map |
 | **[Beta 265](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-265)** | MOBA mode opens without a freeze and matches run smoother |
 | **[Beta 261](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-261)** | Every UR card you pull is a separate card, and only diamonds level it up |
 | **[Beta 258](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-258)** | A real MOBA map with jungle, river and three towers a lane, and fights with swords, arrows, magic and crowd control |
@@ -342,7 +343,7 @@ You can be a contributor! Good places to start:
 | [`players/`](players/README.md) | Player portraits. A picture here replaces the card's drawn face or silhouette |
 | [`assets/heroes/`](assets/heroes/README.md) | Your own original heroes and their icons |
 | [`assets/story/`](assets/story/README.md) | Story lines, scenes and characters, in plain text |
-| [`audio/`](audio/README.md) | Sound effects |
+| [`audio/`](audio/README.md) | Sound effects and game music |
 | `RoadOfImmortals-native.zip` | The Android project, in plain Java with no libraries |
 
 <details>

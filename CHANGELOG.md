@@ -5,7 +5,13 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Meet the heroes
+## This version · Game music
+
+- **Game music:** four hip-hop beats by **HoliznaCC0** now play when you open the game, one after another in a **loop**.
+- **Your choice:** turn **Game music** off in the music player at any time, or play your **own songs** and YT Music links instead.
+- **No interruptions:** if another app is already playing music, the game stays quiet.
+
+## Beta 267 · Dec 25, 2026 · Meet the heroes
 
 - **40 hero avatars:** every hero in the MOBA draft now has their own **anime portrait**, drawn from their name and skills.
 - **Border colors:** Tank is **blue**, Fighter **orange**, Assassin **red**, Mage **violet**, Marksman **yellow** and Support **green**. A small badge in the lower right corner shows the same type.

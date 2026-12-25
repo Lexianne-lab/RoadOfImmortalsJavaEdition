@@ -45,6 +45,7 @@ These rules don't limit your rights to the code under the GPL. As section 7(e) o
 | Files | License |
 |:--|:--|
 | The sounds in `audio/` | CC0, free for any use |
+| The music in `audio/music/`, by HoliznaCC0 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), free for any use. Source: [Gamer Beats](https://opengameart.org/content/gamer-beats-collection) |
 | `assets/fonts/cinzel.ttf` | [SIL Open Font License 1.1](assets/fonts/cinzel-OFL.txt) |
 
 ## Names of other organizations
