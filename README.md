@@ -67,11 +67,11 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 
 - Drag the photo to place it, nudge it with the arrows, pinch to zoom and turn it, and change its brightness, contrast and color. The signature is a PNG, in its own color, gold or white.
 - Level up a UR card with diamonds from OVR 105 to **OVR 120**. The 15 levels go from 💎 500 to 💎 4,700, 💎 35,000 in all.
-- There is one UR card for each role. Another one of the same role gives it a level for free. UR cards can't be sold or traded.
+- Every UR card you pull is a separate card, even in a role you already have, with its own design and level. Only diamonds level it up. UR cards can't be sold or traded.
 - With at least one UR card, you can also use your own photo as your profile cover.
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - An SSR is guaranteed within 50 pulls.
-- A duplicate upgrades the first card you got: **+1 OVR and stats** up to OVR 105, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
+- A duplicate of any card below UR upgrades the first card you got: **+1 OVR and stats** up to OVR 105, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
 - **🏋️ Training:** tap a card in Club, choose Train and pay diamonds for +1 OVR and stats. A card has 5 levels and stops at OVR 104. Each player trains once a day, and your club 3 times a day.
 - Got separate copies from a trade or an older version? Tap **Merge duplicates** in Club.
 - The fictional UAAP players have 600 different anime faces, all drawn by the game's own code.
@@ -258,7 +258,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A real MOBA map with jungle, river and three towers a lane, and fights with swords, arrows, magic and crowd control |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Every UR card you pull is a separate card, and only diamonds level it up |
+| **[Beta 258](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-258)** | A real MOBA map with jungle, river and three towers a lane, and fights with swords, arrows, magic and crowd control |
 | **[Beta 255](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-255)** | Security updates |
 | **[Beta 252](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-252)** | 1,000,000 holiday diamonds for five minutes on December 25 and January 1, with a UR+ card on sale |
 | **[Beta 249](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-249)** | FPS matches with real movement, bullets, dodges and headshots, and anime faces for the FPS players of other clubs |
