@@ -45,7 +45,9 @@ These rules don't limit your rights to the code under the GPL. As section 7(e) o
 | Files | License |
 |:--|:--|
 | The sounds in `audio/` | CC0, free for any use |
-| The music in `audio/music/`, by HoliznaCC0 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), free for any use. Source: [Gamer Beats](https://opengameart.org/content/gamer-beats-collection) |
+| Set It Up, by [Shane Ivers](https://www.silvermansound.com/free-music/set-it-up), in `audio/music/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| H O L I Z N A, Phases and Flat Lining, by [HoliznaRAPS](https://freemusicarchive.org/music/holiznaraps/), in `audio/music/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| When You See Me Now, by [HoliznaRAPS](https://freemusicarchive.org/music/holiznaraps/), in `audio/music/` | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `assets/fonts/cinzel.ttf` | [SIL Open Font License 1.1](assets/fonts/cinzel-OFL.txt) |
 
 ## Names of other organizations

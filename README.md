@@ -252,13 +252,14 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 ### 🎧 Music
 
-Hip-hop beats by HoliznaCC0 play in a loop when the game opens. Turn them off in the music player, or play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. Bass boost and Vocal clear are optional.
+Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game opens. Turn them off in the music player, or play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. Bass boost and Vocal clear are optional.
 
 ## 🆕 What's new in the Beta
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Hip-hop beats play when the game opens, with an off switch in the music player |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Five new hip-hop and rap songs when the game opens |
+| **[Beta 272](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-272)** | Music plays when the game opens, with an off switch in the music player |
 | **[Beta 267](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-267)** | 40 hero avatars with type colors in the MOBA draft and on the map |
 | **[Beta 265](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-265)** | MOBA mode opens without a freeze and matches run smoother |
 | **[Beta 261](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-261)** | Every UR card you pull is a separate card, and only diamonds level it up |
