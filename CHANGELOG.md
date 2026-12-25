@@ -5,7 +5,13 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · A real MOBA map
+## This version · Every UR is its own card
+
+- **No more UR duplicates:** every UR card you pull is now a **new, separate card**, even in a role you already have. Give each one its own photo, name, team and signature.
+- **UR level ups cost diamonds only:** another UR card no longer adds a free level or a star.
+- **Your cards are safe:** the UR cards you already have keep their design, level and stars.
+
+## Beta 258 · Dec 25, 2026 · A real MOBA map
 
 - **A map you know:** two bases in opposite corners, **three lanes with three towers each**, a river across the middle, the **Lord and Turtle pits**, jungle walls, bushes, buffs and camps.
 - **Heroes move like in a MOBA:** laners stand behind their minions, junglers clear camps, roamers rotate, and everyone walks **around the walls** to join a fight.
