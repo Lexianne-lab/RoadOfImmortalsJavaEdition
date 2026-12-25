@@ -258,7 +258,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Five new hip-hop and rap songs when the game opens |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The full original of Set It Up in the game music |
+| **[Beta 274](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-274)** | Five new hip-hop and rap songs when the game opens |
 | **[Beta 272](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-272)** | Music plays when the game opens, with an off switch in the music player |
 | **[Beta 267](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-267)** | 40 hero avatars with type colors in the MOBA draft and on the map |
 | **[Beta 265](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-265)** | MOBA mode opens without a freeze and matches run smoother |

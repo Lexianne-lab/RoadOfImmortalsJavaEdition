@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · New songs
+## This version · Set It Up, repaired
+
+- **Set It Up** now plays the artist's full original. The copy in Beta 274 had a **patched spot** at 2:02.
+
+## Beta 274 · Dec 25, 2026 · New songs
 
 - **Five new songs:** Set It Up by **Shane Ivers**, and When You See Me Now, H O L I Z N A, Phases and Flat Lining by **HoliznaRAPS**. They replace the first four.
 - **Lyrics:** Flat Lining has **explicit lyrics**. You can turn **Game music** off in the music player.
