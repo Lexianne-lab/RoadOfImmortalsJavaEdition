@@ -7,7 +7,7 @@ Only the lines under the first heading become the release notes.
 
 ## This version · Game music
 
-- **Game music:** songs now play when you open the game, one after another in a **loop**.
+- **Game music:** four hip-hop beats by **HoliznaCC0** now play when you open the game, one after another in a **loop**.
 - **Your choice:** turn **Game music** off in the music player at any time, or play your **own songs** and YT Music links instead.
 - **No interruptions:** if another app is already playing music, the game stays quiet.
 

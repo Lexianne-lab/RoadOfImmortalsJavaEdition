@@ -1,6 +1,14 @@
 # Audio
 
-The game ships no songs. Players use the Music tab to play their own mp3 and m4a files or YT Music links.
+## Game music (`audio/music/`)
+
+Every song in this folder plays in a loop from the moment the game opens, in alphabetical order. The file name is the title players see. Players can turn it off in the Music tab, or play their own mp3 and m4a files or YT Music links.
+
+| Songs | Artist | Source | License |
+|---|---|---|---|
+| Coins, Final Level, Hard Mode, Legends | HoliznaCC0 | [Gamer Beats (Collection)](https://opengameart.org/content/gamer-beats-collection) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+The songs were set to the same loudness and saved as 48 kbps Opus. Only add a song whose license allows use in a game and in this public repository, and add it to this table.
 
 ## Sound effects (`audio/sfx/`)
 
