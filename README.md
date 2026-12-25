@@ -258,7 +258,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | 1,000,000 holiday diamonds for five minutes on December 25 and January 1, with a UR+ card on sale |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Security updates |
+| **[Beta 252](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-252)** | 1,000,000 holiday diamonds for five minutes on December 25 and January 1, with a UR+ card on sale |
 | **[Beta 249](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-249)** | FPS matches with real movement, bullets, dodges and headshots, and anime faces for the FPS players of other clubs |
 | **[Beta 246](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-246)** | The FPS mode with the CODM BT1, BT2 and GT players, Map Veto, seven maps, and three ways to play |
 | **[Beta 239](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-239)** | Square pictures of your profile and your cards to share on social media |
