@@ -5,7 +5,13 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Every UR is its own card
+## This version · Smoother MOBA mode
+
+- **No more freeze:** changing to MOBA mode and starting your first MOBA match no longer stop for a moment while the **map** gets ready.
+- **Smoother matches:** the map, towers and minions take **less work** to draw, and live calls open without a hitch.
+- **Nothing burns in the background:** your **UR cards** rest while a match or a draft is open, so your phone has more power for the game.
+
+## Beta 261 · Dec 25, 2026 · Every UR is its own card
 
 - **No more UR duplicates:** every UR card you pull is now a **new, separate card**, even in a role you already have. Give each one its own photo, name, team and signature.
 - **UR level ups cost diamonds only:** another UR card no longer adds a free level or a star.

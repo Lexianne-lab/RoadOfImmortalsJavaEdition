@@ -258,7 +258,8 @@ Play the mp3 and m4a files on your phone at their original quality, or paste a Y
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Every UR card you pull is a separate card, and only diamonds level it up |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | MOBA mode opens without a freeze, and matches run smoother |
+| **[Beta 261](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-261)** | Every UR card you pull is a separate card, and only diamonds level it up |
 | **[Beta 258](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-258)** | A real MOBA map with jungle, river and three towers a lane, and fights with swords, arrows, magic and crowd control |
 | **[Beta 255](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-255)** | Security updates |
 | **[Beta 252](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-252)** | 1,000,000 holiday diamonds for five minutes on December 25 and January 1, with a UR+ card on sale |
