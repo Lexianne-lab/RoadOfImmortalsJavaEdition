@@ -5,7 +5,14 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Smoother MOBA mode
+## This version · Meet the heroes
+
+- **40 hero avatars:** every hero in the MOBA draft now has their own **anime portrait**, drawn from their name and skills.
+- **Border colors:** Tank is **blue**, Fighter **orange**, Assassin **red**, Mage **violet**, Marksman **yellow** and Support **green**. A small badge in the lower right corner shows the same type.
+- **Legend:** the draft screen lists what every color and badge means.
+- **Heroes on the map:** the same faces walk the lanes and fight in the match. The small letter is their lane, in the color of their type.
+
+## Beta 265 · Dec 25, 2026 · Smoother MOBA mode
 
 - **No more freeze:** changing to MOBA mode and starting your first MOBA match no longer stop for a moment while the **map** gets ready.
 - **Smoother matches:** the map, towers and minions take **less work** to draw, and live calls open without a hitch.
