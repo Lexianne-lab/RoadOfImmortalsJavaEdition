@@ -5,7 +5,15 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Security updates
+## This version · A real MOBA map
+
+- **A map you know:** two bases in opposite corners, **three lanes with three towers each**, a river across the middle, the **Lord and Turtle pits**, jungle walls, bushes, buffs and camps.
+- **Heroes move like in a MOBA:** laners stand behind their minions, junglers clear camps, roamers rotate, and everyone walks **around the walls** to join a fight.
+- **You see every fight:** swords **clash** up close, and arrows, bullets and magic fly from far away. Assassins dash in, and ranged heroes keep their distance.
+- **Tanks and crowd control:** tanks raise their shields and **crack the ground**. Hooks pull, roots and ice hold, whirlwinds lift, and stunned heroes see stars.
+- **A longer march:** each lane now has a third tower in the base, so the **Lord** has one more to break.
+
+## Beta 255 · Dec 25, 2026 · Security updates
 
 - Security updates to the app: salted PBKDF2 key derivation and stricter access control for internal components.
 
