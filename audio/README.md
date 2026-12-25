@@ -12,7 +12,7 @@ Every song in this folder plays in a loop from the moment the game opens, in the
 | Phases | HoliznaRAPS | [Free Music Archive](https://freemusicarchive.org/music/holiznaraps/phases/phases/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Flat Lining (explicit) | HoliznaRAPS | [Free Music Archive](https://freemusicarchive.org/music/holiznaraps/flat-lining/flat-lining/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
-Changes: silence at the end was cut, and the songs were set to the same loudness and saved as 64 kbps Opus. In Set It Up, 1.5 seconds at 2:02 were filled with the same passage from two bars earlier, because the file we received was damaged there. Only add a song whose license allows use in a game and in this public repository, and add it to this table.
+Changes: silence at the end was cut, and the songs were set to the same loudness and saved as 64 kbps Opus. Only add a song whose license allows use in a game and in this public repository, and add it to this table.
 
 ## Sound effects (`audio/sfx/`)
 
