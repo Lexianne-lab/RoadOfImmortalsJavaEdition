@@ -5,7 +5,14 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Hardpoint
+## This version · Free Scouts
+
+- **Free Scouts:** get **10 free Scouts every 5 hours**, even while the game is closed. They **add up without a limit** and never run out. Use them on any banner in the Scout tab.
+- **What they count for:** the SSR and UR+ guarantees and your missions, but not **weekly event points**.
+- **SSR up to OVR 120:** duplicates now raise an SSR to **120** instead of 105. SSRs that stopped at 105 **can grow again**.
+- **Red dots:** the bottom bar shows them again when something is ready to claim.
+
+## Beta 280 · Dec 26, 2026 · Hardpoint
 
 - **Hardpoint:** a new FPS game mode with the rules of CODM. Hold the marked hill **alone** for 1 point a second. The first team to **150 points** wins.
 - **Contested:** nobody scores while both teams are on the hill. It turns **green** for you, **red** for them and **orange** when contested.
