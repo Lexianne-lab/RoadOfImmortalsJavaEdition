@@ -5,7 +5,17 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Free Scouts
+## This version · Challenges
+
+- **Immortal Tower:** 100 floors that get harder, up to **OVR 140**. Every fifth floor has its own rule. Each floor pays once, with a **Golden Ticket** every 10 floors and a **Rainbow Ticket** on floors 50 and 100.
+- **Equal Cup:** free to enter, as often as you like. Every player on both sides is **OVR 100**, so your draft and your calls decide it. Each round pays once a week.
+- **Underdog bonus:** beat a team with a higher OVR and win up to **3 times the diamonds** in scrims, the Cup, Ranked and the League.
+- **Coach's report:** after a lost game, see the main reason and **one thing to try next**.
+- **Bench assignments:** send reserve players away for a few hours to earn **skill points** and **half-price training**. Three new ones every day, in Club.
+- **Wishlist:** pick one SSR in Scout. You are sure to get that player **within 150 scouts**, and free Scouts count.
+- **More to earn:** four new achievements and three new collectibles. Tap **Challenges** in Play for the Tower and the Equal Cup.
+
+## Beta 283 · Dec 26, 2026 · Free Scouts
 
 - **Free Scouts:** get **10 free Scouts every 5 hours**, even while the game is closed. They **add up without a limit** and never run out. Use them on any banner in the Scout tab.
 - **What they count for:** the SSR and UR+ guarantees and your missions, but not **weekly event points**.

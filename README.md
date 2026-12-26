@@ -72,6 +72,7 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - **🎁 Free Scouts:** get 10 free Scouts every 5 hours. They add up without a limit and never run out. They count for the guarantees and missions, but not for weekly event points.
 - An SSR is guaranteed within 50 pulls.
+- **⭐ Wishlist:** pick one SSR and you are sure to get that player within 150 scouts. Free Scouts count.
 - A duplicate of any card below UR upgrades the first card you got: **+1 OVR and stats** up to OVR 105, or **OVR 120 for an SSR**, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
 - **🏋️ Training:** tap a card in Club, choose Train and pay diamonds for +1 OVR and stats. A card has 5 levels and stops at OVR 104. Each player trains once a day, and your club 3 times a day.
 - Got separate copies from a trade or an older version? Tap **Merge duplicates** in Club.
@@ -96,6 +97,8 @@ Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where y
 
 **Card trade:** two phones on the same Wi-Fi or hotspot swap a card with a one-time 7-digit code. Both players then tap Approve, and you can send each other messages while you decide.
 
+**Bench assignments:** send reserve players away for 2 to 8 hours to earn skill points and half-price training. Three new ones every day. Players who are away can't play.
+
 **Recycler:** turn spare Base, Rare and SR cards into diamonds. You choose which SR cards go.
 
 <br clear="right">
@@ -118,6 +121,13 @@ Every game opens with a **10-ban draft** from **40 original heroes**, each with 
 | Lord breaker | 3 SP | Slays the enemy Lord on its march |
 
 Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Then face the boss. Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
+
+**🗼 Challenges** test how well you manage, not only how strong your cards are:
+
+- **Immortal Tower:** 100 floors, from OVR 80 to OVR 140. Every fifth floor has a rule, such as UAAP players only or no skipping. Each floor pays once, with a Golden Ticket every 10 floors and a Rainbow Ticket on floors 50 and 100.
+- **Equal Cup:** free to enter. Every player on both sides is OVR 100, so your draft and live calls decide it. Each of the three rounds pays once a week.
+- **Underdog bonus:** beat a stronger team and win up to 3 times the diamonds in scrims, the Cup, Ranked and the League.
+- **Coach's report:** after a lost game, see the main reason and one thing to try next.
 
 <img src="docs/boss.jpg" align="right" width="230" alt="The Team Liquid PH boss entrance">
 
@@ -219,8 +229,8 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
-- Collect **148 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
-- Chase **108 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
+- Collect **151 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
+- Chase **112 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns your profile, or any card you own, into a square picture for social media.
 
@@ -259,7 +269,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | 10 free Scouts every 5 hours, and SSR cards that reach OVR 120 with duplicates |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Immortal Tower, Equal Cup, underdog bonus, Coach's report, bench assignments and a wishlist |
+| **[Beta 283](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-283)** | 10 free Scouts every 5 hours, and SSR cards that reach OVR 120 with duplicates |
 | **[Beta 280](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-280)** | Hardpoint, a new FPS game mode with the rules of CODM |
 | **[Beta 277](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-277)** | The full original of Set It Up in the game music |
 | **[Beta 274](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-274)** | Five new hip-hop and rap songs when the game opens |
