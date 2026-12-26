@@ -5,7 +5,17 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Lord and Turtle icons
+## This version · Weapons and skill effects
+
+- **Pixel weapons:** all 40 MOBA heroes hold **their own weapon** on the map: swords, twin daggers, claws, spears, bows, guns, a rocket launcher, staffs and more.
+- **Shields for tanks:** every tank carries a **shield** in front, and it lights up when it takes a hit.
+- **Own shots:** arrows, bullets, rockets, stars, ice shards and fireballs show **who is attacking**. Sparks and trails have the color of each weapon.
+- **Skill icons:** a small icon appears next to a hero who uses a skill. A **violet** ring is your team and a **red** ring is theirs.
+- **Crowd control in words:** you now read **STUNNED**, **HOOKED**, **ROOTED**, **FROZEN** or **AIRBORNE** above the hero who can't move.
+- **Danger zones:** the circle on the ground has the color of the team that cast it.
+- **Clearer teamfights:** heroes stand a little further apart, and weapons no longer cover the faces.
+
+## Beta 289 · Dec 26, 2026 · Lord and Turtle icons
 
 - **Lord and Turtle icons:** they are bigger and sit in the middle of their circles on the MOBA map. The marching Lord is centered too.
 
