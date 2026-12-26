@@ -5,7 +5,16 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Set It Up, repaired
+## This version · Hardpoint
+
+- **Hardpoint:** a new FPS game mode with the rules of CODM. Hold the marked hill **alone** for 1 point a second. The first team to **150 points** wins.
+- **Contested:** nobody scores while both teams are on the hill. It turns **green** for you, **red** for them and **orange** when contested.
+- **Rotation:** the hill moves every **60 seconds** through five places on each map. The next one shows **15 seconds** early, and your **Anchor** goes there first.
+- **How to play it:** choose **HP** as the game mode of a scrim. It also comes up in Mixed, Ranked, the League and friend matches.
+- **King of the Hill:** a new achievement for winning Hardpoint maps.
+- **Fairer cover:** hurt players on both sides of an FPS map now choose their cover in the same way.
+
+## Beta 277 · Dec 25, 2026 · Set It Up, repaired
 
 - **Set It Up** now plays the artist's full original. The copy in Beta 274 had a **patched spot** at 2:02.
 
