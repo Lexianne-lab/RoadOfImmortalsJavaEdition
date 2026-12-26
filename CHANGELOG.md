@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Challenges
+## This version · Lord and Turtle icons
+
+- **Lord and Turtle icons:** they are bigger and sit in the middle of their circles on the MOBA map. The marching Lord is centered too.
+
+## Beta 286 · Dec 26, 2026 · Challenges
 
 - **Immortal Tower:** 100 floors that get harder, up to **OVR 140**. Every fifth floor has its own rule. Each floor pays once, with a **Golden Ticket** every 10 floors and a **Rainbow Ticket** on floors 50 and 100.
 - **Equal Cup:** free to enter, as often as you like. Every player on both sides is **OVR 100**, so your draft and your calls decide it. Each round pays once a week.
