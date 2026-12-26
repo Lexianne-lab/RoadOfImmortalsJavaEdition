@@ -70,8 +70,9 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 - Every UR card you pull is a separate card, even in a role you already have, with its own design and level. Only diamonds level it up. UR cards can't be sold or traded.
 - With at least one UR card, you can also use your own photo as your profile cover.
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
+- **🎁 Free Scouts:** get 10 free Scouts every 5 hours. They add up without a limit and never run out. They count for the guarantees and missions, but not for weekly event points.
 - An SSR is guaranteed within 50 pulls.
-- A duplicate of any card below UR upgrades the first card you got: **+1 OVR and stats** up to OVR 105, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
+- A duplicate of any card below UR upgrades the first card you got: **+1 OVR and stats** up to OVR 105, or **OVR 120 for an SSR**, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
 - **🏋️ Training:** tap a card in Club, choose Train and pay diamonds for +1 OVR and stats. A card has 5 levels and stops at OVR 104. Each player trains once a day, and your club 3 times a day.
 - Got separate copies from a trade or an older version? Tap **Merge duplicates** in Club.
 - The fictional UAAP players have 600 different anime faces, all drawn by the game's own code.
@@ -258,7 +259,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Hardpoint, a new FPS game mode with the rules of CODM |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | 10 free Scouts every 5 hours, and SSR cards that reach OVR 120 with duplicates |
+| **[Beta 280](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-280)** | Hardpoint, a new FPS game mode with the rules of CODM |
 | **[Beta 277](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-277)** | The full original of Set It Up in the game music |
 | **[Beta 274](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-274)** | Five new hip-hop and rap songs when the game opens |
 | **[Beta 272](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-272)** | Music plays when the game opens, with an off switch in the music player |
