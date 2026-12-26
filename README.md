@@ -269,7 +269,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Bigger, centered Lord and Turtle icons on the MOBA map |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Pixel weapons for all 40 MOBA heroes, skill icons and crowd control in words |
+| **[Beta 289](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-289)** | Bigger, centered Lord and Turtle icons on the MOBA map |
 | **[Beta 286](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-286)** | Immortal Tower, Equal Cup, underdog bonus, bench assignments, wishlist and a Coach's report |
 | **[Beta 283](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-283)** | 10 free Scouts every 5 hours, and SSR cards that reach OVR 120 with duplicates |
 | **[Beta 280](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-280)** | Hardpoint, a new FPS game mode with the rules of CODM |
