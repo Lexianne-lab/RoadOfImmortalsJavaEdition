@@ -219,7 +219,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 - Set your manager name, club name and a short text about you.
 - Show your best card, stats, win rate in each mode, trophies and league seasons.
 - Collect **148 icons, borders, covers and photos** from the Immortals League, the story, the Cup, the boss, events, achievements and milestones.
-- Chase **90 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
+- Chase **108 achievements** with up to five tiers each. Every tier pays achievement points, and points unlock more collectibles. 10 achievements are secret.
 - The **History** tab keeps your last 30 games with takedowns, gold, towers, objectives and every player's score.
 - **Share** turns your profile, or any card you own, into a square picture for social media.
 
@@ -258,7 +258,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The full original of Set It Up in the game music |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Hardpoint, a new FPS game mode with the rules of CODM |
+| **[Beta 277](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-277)** | The full original of Set It Up in the game music |
 | **[Beta 274](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-274)** | Five new hip-hop and rap songs when the game opens |
 | **[Beta 272](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-272)** | Music plays when the game opens, with an off switch in the music player |
 | **[Beta 267](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-267)** | 40 hero avatars with type colors in the MOBA draft and on the map |
