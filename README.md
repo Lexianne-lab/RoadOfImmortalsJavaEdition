@@ -269,7 +269,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | No more looping drum beat during matches |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Reminders in the notification bar for free Scouts, events and new Betas |
+| **[Beta 298](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-298)** | No more looping drum beat during matches |
 | **[Beta 295](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-295)** | Smaller weapons and calmer normal attacks in MOBA teamfights |
 | **[Beta 292](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-292)** | Pixel weapons for all 40 MOBA heroes, skill icons and crowd control in words |
 | **[Beta 289](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-289)** | Bigger, centered Lord and Turtle icons on the MOBA map |
