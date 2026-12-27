@@ -5,7 +5,12 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Taunts
+## This version · Button sounds
+
+- **Button sounds:** every button now makes a **short click**, in the game and in its pop-ups. Main gold buttons **ring**, and Back, Close and Cancel sound **softer**.
+- **Your choice:** turn them off with **Mute button clicks** in **Music → Sound**.
+
+## Beta 304 · Dec 27, 2026 · Taunts
 
 - **MOBA:** after a highlight, a player **spams recall** as soon as no enemy is near. Highlights are two or more takedowns in a row, a tower, the Turtle or the Lord.
 - **FPS:** players **crouch, spin, jump** or **spray a crown** on the floor after two quick takedowns, a flag capture or a round win.
