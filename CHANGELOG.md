@@ -5,7 +5,12 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Tutorial with Kaldryx
+## This version · Music page on small phones
+
+- **Small phones:** the whole **Music** tab fits on the screen again, volume slider included.
+- The song's **time** now sits beside the artist's name.
+
+## Beta 313 · Dec 27, 2026 · Tutorial with Kaldryx
 
 - **Tutorial:** new managers now play a short tutorial with **Kaldryx** before the rest of the game opens, from the first **Scout ×10** to the first **match**.
 - **Follow the glow:** the button to tap next **glows**, and everything else waits until the tutorial ends.
