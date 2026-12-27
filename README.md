@@ -105,7 +105,7 @@ Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where y
 
 ### ⚔️ Draft and battle
 
-Every game opens with a **10-ban draft** from **40 original heroes**, each with their own anime avatar, with 30 seconds a turn. The border color and badge show whether a hero is a Tank, Fighter, Assassin, Mage, Marksman or Support. The match then plays out in about three minutes across early, mid and late game. The heroes walk the three lanes, the jungle and the river, and fight with swords, arrows, magic and crowd control, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**. Whoever takes the Lord sends it on a **Lord March** down one lane: the other team slays it, or it walks into their base and ends the game.
+Every game opens with a **10-ban draft** from **40 original heroes**, each with their own anime avatar, with 30 seconds a turn. The border color and badge show whether a hero is a Tank, Fighter, Assassin, Mage, Marksman or Support. Every hero **counters three others**, and on your pick the best counters to the enemy's team are **green**. A countered hero is weaker in lanes and teamfights and loses their OVR lead, so a good draft can beat a stronger team. The match then plays out in about three minutes across early, mid and late game. The heroes walk the three lanes, the jungle and the river, and fight with swords, arrows, magic and crowd control, the text bar calls every macro and micro play, and teams fight over the **Turtle** and the **Lord**. Whoever takes the Lord sends it on a **Lord March** down one lane: the other team slays it, or it walks into their base and ends the game.
 
 **Ranked Mode** takes you from Warrior to Mythical Immortal, one star at a time. Opponents grow up to OVR 130, above any card. To beat them, watch the match: about seven times a game you see what the other team is up to and pick your answer before the time runs out. Skip the live game and you play without these calls.
 
@@ -269,7 +269,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A tutorial with Kaldryx for new managers |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Hero counters, with recommended picks in green in the MOBA draft |
+| **[Beta 313](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-313)** | A tutorial with Kaldryx for new managers |
 | **[Beta 310](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-310)** | A volume slider for all music and sounds |
 | **[Beta 307](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-307)** | Short click sounds on every button, with a switch to mute them |
 | **[Beta 304](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-304)** | Taunts after a highlight: recall spam in MOBA; crouch, spin, jump or spray in FPS |

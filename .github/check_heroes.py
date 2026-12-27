@@ -21,6 +21,13 @@ for i, h in enumerate(heroes, 1):
         if type(h.get(p)) is not int or not 1 <= h[p] <= 10: errors.append(f"{who}: {p} must be a whole number from 1 to 10")
     s = h.get("skills")
     if not isinstance(s, list) or len(s) != 3 or not all(isinstance(x, str) and x for x in s): errors.append(f"{who}: needs exactly 3 skill names")
+beats = {h.get("name"): h.get("beats") for h in heroes}
+for name, b in beats.items():
+    if not isinstance(b, list) or len(set(map(str, b))) != 3 or len(b) != 3: errors.append(f"{name}: beats needs exactly 3 different heroes"); continue
+    for x in b:
+        if x not in beats or x == name: errors.append(f"{name}: beats has an unknown hero or itself: {x}")
+        elif name in (beats[x] or []): errors.append(f"{name} and {x} can't both beat each other")
+    if not any(name in (o or []) for o in beats.values()): errors.append(f"{name}: no hero beats it")
 if len(heroes) < 30: errors.append(f"only {len(heroes)} heroes, the draft needs at least 30")
 if errors: sys.exit("\n".join(errors))
 print(f"{len(heroes)} heroes OK")
