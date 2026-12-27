@@ -5,7 +5,12 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Button sounds
+## This version · Volume slider
+
+- **Volume slider:** set how loud the game is in the **Music** tab, from **0% to 100%**. The game remembers your choice.
+- **For every sound:** it works for the game's songs, your own files, YT Music links, matches, card pulls and buttons.
+
+## Beta 307 · Dec 27, 2026 · Button sounds
 
 - **Button sounds:** every button now makes a **short click**, in the game and in its pop-ups. Main gold buttons **ring**, and Back, Close and Cancel sound **softer**.
 - **Your choice:** turn them off with **Mute button clicks** in **Music → Sound**.
