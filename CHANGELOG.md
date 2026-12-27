@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Clearer teamfights
+## This version · No more match drums
+
+- **Match sound:** the drum beat that looped during every match is gone, in MOBA and FPS. Now you only hear **your music** and the sounds of the plays.
+
+## Beta 295 · Dec 27, 2026 · Clearer teamfights
 
 - **Smaller weapons:** weapons and shields on the MOBA map are about **a third smaller**, so you can follow a teamfight again.
 - **Skills stand out:** normal attacks have small shots and quiet trails. Big shots and bright trails now mean **a skill**.
