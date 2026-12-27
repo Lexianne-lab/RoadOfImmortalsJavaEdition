@@ -5,7 +5,16 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Hero counters
+## This version · Chaos Run
+
+- **Chaos Run:** a new MOBA challenge in **Play → Challenges**. Win **seven matches** in a row. Lose once, and you go **back to the start**.
+- **Absurd cards:** before every match you pick **one of three cards**, and they **add up**. There are **26**, from **Rain of Cows** and **Jeepney Express** to **Laser Eyes** and **Chickenzilla**.
+- **CHAOS button:** in the match, it sets off **all your cards at once**. It charges again in 30 seconds.
+- **Silly teams:** every run brings other opponents, such as **Five Cats, One Keyboard**, and they have absurd cards too.
+- **Final boss:** **Nanay** told you it was the last game. She has a **slipper**, and she knows where the **router** is.
+- **Fair for every club:** your five always play at **OVR 100**. Each stage pays **once a week**, and Nanay also drops a **Golden Ticket**.
+
+## Beta 321 · Dec 27, 2026 · Hero counters
 
 - **Hero counters:** in MOBA, every hero now **beats three heroes** and **loses to three**. Tap a hero in the draft to see which ones.
 - **Recommended picks:** on **your pick**, once the enemy has a hero, the heroes that counter their team turn **green** and move to the front.

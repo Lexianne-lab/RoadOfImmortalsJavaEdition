@@ -16,6 +16,7 @@ Road of Immortals has two parts with different rules:
 - The player photos in `players/`, and the names and likenesses of the Balanghai players
 - The app icons inside `RoadOfImmortals-native.zip` (the `res/mipmap-*` and `res/drawable-*` folders)
 - The hero avatars and the weapon pictures in `assets/heroes/` (the hero data in `heroes.json` is game data)
+- The Chaos Run pictures in `assets/chaos/`
 - `banner.png` and the pictures in `docs/`
 
 ## What you can do
