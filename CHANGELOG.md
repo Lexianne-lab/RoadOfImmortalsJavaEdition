@@ -5,7 +5,14 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Phone notifications
+## This version · Taunts
+
+- **MOBA:** after a highlight, a player **spams recall** as soon as no enemy is near. Highlights are two or more takedowns in a row, a tower, the Turtle or the Lord.
+- **FPS:** players **crouch, spin, jump** or **spray a crown** on the floor after two quick takedowns, a flag capture or a round win.
+- **Both teams taunt**, with short words like "EZ" or "WHO'S NEXT?". An enemy who comes close breaks it.
+- **Only for show:** a taunt never changes the result of a match.
+
+## Beta 301 · Dec 27, 2026 · Phone notifications
 
 - **Notification bar:** your phone now reminds you, even when the game is closed. **Allow notifications** when Android asks.
 - **Free Scouts:** a reminder when new free Scouts are ready, **once a day** at most.
