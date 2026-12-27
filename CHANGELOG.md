@@ -5,7 +5,15 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · No more match drums
+## This version · Phone notifications
+
+- **Notification bar:** your phone now reminds you, even when the game is closed. **Allow notifications** when Android asks.
+- **Free Scouts:** a reminder when new free Scouts are ready, **once a day** at most.
+- **New events:** a reminder when a new weekly event starts and on **holiday diamond** days.
+- **New Betas:** a reminder when an update is out, with what's new.
+- **Your choice:** reminders only come between **8 AM and 9 PM**. Turn each kind on or off in **Help → Phone notifications**.
+
+## Beta 298 · Dec 27, 2026 · No more match drums
 
 - **Match sound:** the drum beat that looped during every match is gone, in MOBA and FPS. Now you only hear **your music** and the sounds of the plays.
 
