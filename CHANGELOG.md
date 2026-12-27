@@ -5,7 +5,14 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Volume slider
+## This version · Tutorial with Kaldryx
+
+- **Tutorial:** new managers now play a short tutorial with **Kaldryx** before the rest of the game opens, from the first **Scout ×10** to the first **match**.
+- **Follow the glow:** the button to tap next **glows**, and everything else waits until the tutorial ends.
+- **Moving phones?** Tap **Load save** on the first step to bring your club back.
+- **Replay it** any time from **Help → Tour of the game**.
+
+## Beta 310 · Dec 27, 2026 · Volume slider
 
 - **Volume slider:** set how loud the game is in the **Music** tab, from **0% to 100%**. The game remembers your choice.
 - **For every sound:** it works for the game's songs, your own files, YT Music links, matches, card pulls and buttons.
