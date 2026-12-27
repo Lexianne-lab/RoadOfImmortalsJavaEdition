@@ -13,6 +13,11 @@ Only the lines under the first heading become the release notes.
 - **Beat stronger teams:** a counter also takes away the **OVR lead** of the hero it beats. The enemy can counter you too, so watch their picks.
 - **Rebalanced:** in MOBA, live calls help a bit less against much stronger teams, and the win chance in **predictions** now expects a good draft.
 
+## Beta 317 · Dec 27, 2026 · Music page on small phones
+
+- **Small phones:** the whole **Music** tab fits on the screen again, volume slider included.
+- The song's **time** now sits beside the artist's name.
+
 ## Beta 313 · Dec 27, 2026 · Tutorial with Kaldryx
 
 - **Tutorial:** new managers now play a short tutorial with **Kaldryx** before the rest of the game opens, from the first **Scout ×10** to the first **match**.

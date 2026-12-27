@@ -270,6 +270,7 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 | Version | Changes |
 |:--|:--|
 | **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Hero counters, with recommended picks in green in the MOBA draft |
+| **[Beta 317](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-317)** | The Music tab fits small phones again |
 | **[Beta 313](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-313)** | A tutorial with Kaldryx for new managers |
 | **[Beta 310](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-310)** | A volume slider for all music and sounds |
 | **[Beta 307](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-307)** | Short click sounds on every button, with a switch to mute them |
