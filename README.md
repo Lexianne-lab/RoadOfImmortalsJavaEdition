@@ -269,7 +269,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Taunts after a highlight: recall spam in MOBA; crouch, spin, jump or spray in FPS |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Short click sounds on every button, with a switch to mute them |
+| **[Beta 304](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-304)** | Taunts after a highlight: recall spam in MOBA; crouch, spin, jump or spray in FPS |
 | **[Beta 301](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-301)** | Reminders in the notification bar for free Scouts, events and new Betas |
 | **[Beta 298](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-298)** | No more looping drum beat during matches |
 | **[Beta 295](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-295)** | Smaller weapons and calmer normal attacks in MOBA teamfights |

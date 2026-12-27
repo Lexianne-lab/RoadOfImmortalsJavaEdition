@@ -26,6 +26,9 @@ All generated from scratch for this project with a Python synth script (no sampl
 | sfx_notes.ogg | Two 8-bit notes on the Balanghai Esports logo in the intro |
 | sfx_reward.ogg | Chime of the reward pop-up |
 | sfx_pop.ogg | Each item that lands in the reward pop-up |
+| sfx_tap.ogg | Every button, tab and card you tap |
+| sfx_ok.ogg | Main (gold) buttons and the main button of a pop-up |
+| sfx_back.ogg | Back, Close, Cancel and similar buttons |
 | sfx_bells.ogg | Sleigh bells when a Christmas player is claimed |
 | sfx_ur_rise.ogg | UR pull: heartbeat and rising fire before the burst |
 | sfx_ur_burst.ogg | UR pull: the burst, with a choir chord |
