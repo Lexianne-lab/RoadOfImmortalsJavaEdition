@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · SPAM CHAOS
+## This version · Chaos Run on Home
+
+- **Chaos Run button:** open the **Chaos Run** straight from **Home**. It is next to **Play**, which is now in the center, with **Scout** on the other side. In FPS mode the button is hidden, because the Chaos Run is for MOBA only.
+
+## Beta 326 · Dec 28, 2026 · SPAM CHAOS
 
 - **SPAM CHAOS:** at the start of the **early, mid and late game** of a Chaos Run, the CHAOS button turns into a **rainbow** for **10 seconds**. **Tap as fast as you can**: every tap throws something at the enemy, and every tenth tap uses a **whole card**. Two thumbs count twice.
 - **14 new cards:** there are now **40**, such as **Oops, Wrong Button**, **Turbo Lechon**, **Rocket Toilet**, **The GOAT** and **Flying Whale, Landing Badly**. Most of them explode.

@@ -270,7 +270,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | SPAM CHAOS and 14 new cards in the Chaos Run |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A Chaos Run button on Home |
+| **[Beta 326](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-326)** | SPAM CHAOS and 14 new cards in the Chaos Run |
 | **[Beta 323](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-323)** | Chaos Run, a roguelike MOBA challenge with 26 absurd cards and a final boss |
 | **[Beta 321](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-321)** | Hero counters, with recommended picks in green in the MOBA draft |
 | **[Beta 317](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-317)** | The Music tab fits small phones again |
