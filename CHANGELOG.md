@@ -5,7 +5,14 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Chaos Run
+## This version · SPAM CHAOS
+
+- **SPAM CHAOS:** at the start of the **early, mid and late game** of a Chaos Run, the CHAOS button turns into a **rainbow** for **10 seconds**. **Tap as fast as you can**: every tap throws something at the enemy, and every tenth tap uses a **whole card**. Two thumbs count twice.
+- **14 new cards:** there are now **40**, such as **Oops, Wrong Button**, **Turbo Lechon**, **Rocket Toilet**, **The GOAT** and **Flying Whale, Landing Badly**. Most of them explode.
+- **CHAOS at 2× and 4×:** the button is ready **sooner**, but it is **weaker**: **40%** of the power at 2× and **25%** at 4×. At 1× it still uses **all your cards**.
+- **Two new silly teams:** **Math Teachers United** and the **Street Party Committee**. Because you hit harder now, the enemy teams are **stronger** too.
+
+## Beta 323 · Dec 27, 2026 · Chaos Run
 
 - **Chaos Run:** a new MOBA challenge in **Play → Challenges**. Win **seven matches** in a row. Lose once, and you go **back to the start**.
 - **Absurd cards:** before every match you pick **one of three cards**, and they **add up**. There are **26**, from **Rain of Cows** and **Jeepney Express** to **Laser Eyes** and **Chickenzilla**.

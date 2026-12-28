@@ -125,7 +125,7 @@ Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to B
 **🗼 Challenges** test how well you manage, not only how strong your cards are:
 
 - **Immortal Tower:** 100 floors, from OVR 80 to OVR 140. Every fifth floor has a rule, such as UAAP players only or no skipping. Each floor pays once, with a Golden Ticket every 10 floors and a Rainbow Ticket on floors 50 and 100.
-- **Chaos Run (MOBA):** seven matches with one absurd card before each, chosen from three. The cards add up, the CHAOS button uses all of them at once, and one loss sends you back to the start. Nanay is the final boss.
+- **Chaos Run (MOBA):** seven matches with one absurd card before each, chosen from three. The cards add up, the CHAOS button uses all of them at once (sooner but weaker at 2× and 4×), SPAM CHAOS opens for 10 seconds in each part of the match, and one loss sends you back to the start. Nanay is the final boss.
 - **Equal Cup:** free to enter. Every player on both sides is OVR 100, so your draft and live calls decide it. Each of the three rounds pays once a week.
 - **Underdog bonus:** beat a stronger team and win up to 3 times the diamonds in scrims, the Cup, Ranked and the League.
 - **Coach's report:** after a lost game, see the main reason and one thing to try next.
@@ -270,7 +270,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Chaos Run, a roguelike MOBA challenge with 26 absurd cards and a final boss |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | SPAM CHAOS and 14 new cards in the Chaos Run |
+| **[Beta 323](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-323)** | Chaos Run, a roguelike MOBA challenge with 26 absurd cards and a final boss |
 | **[Beta 321](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-321)** | Hero counters, with recommended picks in green in the MOBA draft |
 | **[Beta 317](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-317)** | The Music tab fits small phones again |
 | **[Beta 313](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-313)** | A tutorial with Kaldryx for new managers |
