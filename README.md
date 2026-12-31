@@ -279,7 +279,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Chaos Run becomes a roguelike: 50 floors on a branching map, rest stops, stores, items and five bosses |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Kaldryx's tutorial photo sits higher and fades softly beside the text |
+| **[Beta 344](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-344)** | Chaos Run becomes a roguelike: 50 floors on a branching map, rest stops, stores, items and five bosses |
 | **[Beta 341](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-341)** | Two new UR cards: Amethyst Wonder and Eternal Glory |
 | **[Beta 338](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-338)** | Fictional names for every university team, pro team and boss player |
 | **[Beta 335](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-335)** | The game opens with a random song |
