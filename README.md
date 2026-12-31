@@ -45,7 +45,7 @@ flowchart LR
 
 ### 🎫 Scout
 
-Four banners: **Balanghai**, **UAAP**, **FPS** and **Eternity**. Each has a featured card that changes every day and takes half of all SR and SSR pulls. On the Eternity banner, it is a manager.
+Four banners: **Balanghai**, **UAPL**, **FPS** and **Eternity**. Each has a featured card that changes every day and takes half of all SR and SSR pulls. On the Eternity banner, it is a manager.
 
 | Rarity | Chance | OVR |
 |:--|:-:|:-:|
@@ -80,7 +80,7 @@ Four banners: **Balanghai**, **UAAP**, **FPS** and **Eternity**. Each has a feat
 - A duplicate of any card below UR upgrades the first card you got: **+1 OVR and stats** up to OVR 105, or **OVR 120 for an SSR**, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
 - **🏋️ Training:** tap a card in Club, choose Train and pay diamonds for +1 OVR and stats. A card has 5 levels and stops at OVR 104. Each player trains once a day, and your club 3 times a day.
 - Got separate copies from a trade or an older version? Tap **Merge duplicates** in Club.
-- The fictional UAAP players have 600 different anime faces, all drawn by the game's own code.
+- The fictional UAPL players have 600 different anime faces, all drawn by the game's own code.
 
 ### 👥 Build your Main Five
 
@@ -113,7 +113,7 @@ Every game opens with a **10-ban draft** from **40 original heroes**, each with 
 
 **Ranked Mode** takes you from Warrior to Mythical Immortal, one star at a time. Opponents grow up to OVR 130, above any card. To beat them, watch the match: about seven times a game you see what the other team is up to and pick your answer before the time runs out. Skip the live game and you play without these calls.
 
-![Ranked Mode: the emblem and stars, a live call and a new rank](docs/ranked.jpg)
+![Ranked Mode: the emblem and stars, two live calls and a great call](docs/ranked.jpg)
 
 **♾️ Immortal Skills.** The manager you pick in Club helps your five in every match, in MOBA and FPS. The skill works by itself: a small boost for the whole game, and a big one at the manager's own moment, when their card takes over the screen for one second.
 
@@ -125,19 +125,19 @@ Every game opens with a **10-ban draft** from **40 original heroes**, each with 
 | Moon, Legend Shoutcaster | Play-by-Play | Every few takedowns: 15 seconds of hype |
 | Xerin, Tekken 8 CSU Legend | Undefeated | Late game: your five refuse to lose |
 
-Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Then face the boss. Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
+Play a Best of 1, 3 or 5 against seven opponents, from Agusan Defenders (82) to Blackbook Intl (98). Then face the boss. Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
 
 **🗼 Challenges** test how well you manage, not only how strong your cards are:
 
-- **Immortal Tower:** 100 floors, from OVR 80 to OVR 140. Every fifth floor has a rule, such as UAAP players only or no skipping. Each floor pays once, with a Golden Ticket every 10 floors and a Rainbow Ticket on floors 50 and 100.
+- **Immortal Tower:** 100 floors, from OVR 80 to OVR 140. Every fifth floor has a rule, such as UAPL players only or no skipping. Each floor pays once, with a Golden Ticket every 10 floors and a Rainbow Ticket on floors 50 and 100.
 - **Chaos Run (MOBA):** seven matches with one absurd card before each, chosen from three. The cards add up, the CHAOS button uses all of them at once (sooner but weaker at 2× and 4×), SPAM CHAOS opens for 10 seconds in each part of the match, and one loss sends you back to the start. Nanay is the final boss.
 - **Equal Cup:** free to enter. Every player on both sides is OVR 100, so your draft and live calls decide it. Each of the three rounds pays once a week.
 - **Underdog bonus:** beat a stronger team and win up to 3 times the diamonds in scrims, the Cup, Ranked and the League.
 - **Coach's report:** after a lost game, see the main reason and one thing to try next.
 
-<img src="docs/boss.jpg" align="right" width="230" alt="The Team Liquid PH boss entrance">
+<img src="docs/boss.jpg" align="right" width="230" alt="The Team Tidal PH boss entrance">
 
-**🌊 Boss: Team Liquid PH (OVR 120).** Sanford, KarlTzy, Sanji, Teddy and Jaypee are the hardest five in the game, with their own entrance and play calls. You can't scout them. You can only beat them.
+**🌊 Boss: Team Tidal PH (OVR 120).** Sandrof, KralTyz, Sajin, Teodi and Jeypay are the hardest five in the game, with their own entrance and play calls. You can't scout them. You can only beat them.
 
 - They wait in one of every three Collegiate Cup finals, where the prize doubles to 💎 6,000.
 - Your first win unlocks the *Tidebreaker* mission: 💎 5,000 and a Rainbow Ticket.
@@ -275,7 +275,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The game opens with a random song |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Fictional names for every league, team and boss player |
+| **[Beta 335](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-335)** | The game opens with a random song |
 | **[Beta 332](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-332)** | Cards of Eternity and Immortal Skills, in place of Manager Skills |
 | **[Beta 329](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-329)** | A Chaos Run button on Home |
 | **[Beta 326](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-326)** | SPAM CHAOS and 14 new cards in the Chaos Run |
@@ -307,14 +308,14 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 | **[Beta 246](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-246)** | The FPS mode with the CODM BT1, BT2 and GT players, Map Veto, seven maps, and three ways to play |
 | **[Beta 239](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-239)** | Square pictures of your profile and your cards to share on social media |
 | **[Beta 236](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-236)** | A pop-up with a burning crown when you leave the game |
-| **[Beta 233](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-233)** | Usage rules for the logos, art and photos, and thanks to the UAAP and the teams, on the Credits page |
+| **[Beta 233](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-233)** | Usage rules for the logos, art and photos on the Credits page |
 | **[Beta 230](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-230)** | Patch Notes for every version in Help, and the license on the Credits page |
 | **[Beta 226](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-226)** | A smoother interface: five tabs with icons, clearer buttons, and Quests and Music at the top |
 | **[Beta 223](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-223)** | The Home tab is an altar: a temple in the clouds with burning torches |
 | **[Beta 220](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-220)** | UR+ cards move: a waving flag, purple petals, gold glitter and light around the frame |
 | **[Beta 217](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-217)** | UR+ cards for Balanghai Esports and Empress players, with their own pull |
 | **[Beta 214](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-214)** | Manager Skills: step into a match once in each series |
-| **[Beta 211](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-211)** | Level up UR cards to OVR 120 with diamonds, and a stronger Team Liquid PH |
+| **[Beta 211](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-211)** | Level up UR cards to OVR 120 with diamonds, and a stronger Team Tidal PH |
 | **[Beta 208](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-208)** | Ranked Mode with live strategy calls, and choose the card on your Home tab |
 | **[Beta 205](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-205)** | UR card owners can use their own photo as their profile picture |
 | **[Beta 202](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-202)** | Lord March: a slain Lord marches down one lane and can end the game |
@@ -334,11 +335,11 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 | **[Beta 152](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-152)** | Profile page with match history, trophies and 41 collectibles, and a picture to share |
 | **[Beta 149](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-149)** | Immortals League: seasons with a table, play-ins, playoffs, a bracket and a Best of 9 final |
 | **[Beta 146](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-146)** | Update pop-up with the changelog when you open the game online |
-| **[Beta 143](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-143)** | Team Liquid PH boss at OVR 109, in Play and the Collegiate Cup |
+| **[Beta 143](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-143)** | Team Tidal PH boss at OVR 109, in Play and the Collegiate Cup |
 | **[Beta 138](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-138)** | The classic battle screen is back |
 | **[Beta 135](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-135)** | 7-day login pop-up, Rainbow Ticket, rainbow cards at OVR 100, new 1,000-point event reward |
 | **[Beta 132](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-132)** | Cleaner text on the Credits page |
-| **[Beta 129](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-129)** | UAAP players join the Balanghai banner |
+| **[Beta 129](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-129)** | UAPL players join the Balanghai banner |
 | **[Beta 126](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-126)** | The big Beta update, listed below |
 
 <details>
@@ -350,12 +351,12 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 - Live match simulation on a three-lane map, with play-by-play text and a scoreboard
 - Ranked Mode with stars, 12-week seasons and live strategy calls
 - Turtle and Lord fights, and a Lord March that can end the game
-- Balanghai, UAAP, FPS and Eternity banners, each with a featured card
+- Balanghai, UAPL, FPS and Eternity banners, each with a featured card
 - Weekly events, daily and weekly missions, and manager levels
 - SR recycler
 - Card trade with a 7-digit code
 - Music tab for songs on the phone and YT Music links
-- Anime faces for the fictional UAAP players
+- Anime faces for the fictional UAPL players
 - New black intro from CSU GaMEE and Balanghai Esports, with 8-bit notes, and new logos
 - Credits page
 - In-game updates from GitHub Releases
@@ -446,6 +447,6 @@ You can be a contributor!
 **Names, logos, art, videos and player photos:** © 2027 CSU-GaMEE and Balanghai Esports. All rights reserved.<br>
 Making your own version? Use your own assets. See the [usage rules](ASSETS.md).
 
-**With thanks to the UAAP, its schools and the esports teams in this game.** Their names belong to their owners and appear in a fictional setting. They did not make, sponsor or endorse this game. See the [full list](ASSETS.md#names-of-other-organizations).
+**This is a work of fiction.** Every league, school team, pro team and player outside Balanghai is made up. This game is not connected to any other school, league, esports team or game company. See the [names in this game](ASSETS.md#names-of-teams-players-and-games).
 
 </div>

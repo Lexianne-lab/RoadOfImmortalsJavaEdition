@@ -51,15 +51,15 @@ These rules don't limit your rights to the code under the GPL. As section 7(e) o
 | When You See Me Now, by [HoliznaRAPS](https://freemusicarchive.org/music/holiznaraps/), in `audio/music/` | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `assets/fonts/cinzel.ttf` | [SIL Open Font License 1.1](assets/fonts/cinzel-OFL.txt) |
 
-## Names of other organizations
+## Names of teams, players and games
 
-Road of Immortals is a work of fiction. It uses the names below in a fictional setting, out of respect for Philippine esports. The matches, results, ratings and stories are made up.
+Road of Immortals is a work of fiction.
 
-- **UAAP and its schools:** UST Teletigers, UP Maroons, ADMU Loyola, DLSU Viridis, NU Bulldogs, FEU Tamaraws, UE Warriors and Adamson Falcons. Their players in the game are fictional.
-- **Esports teams:** Blacklist International, ECHO, AP Bren, ONIC Philippines, RSG Philippines, Team Liquid PH and Urian Vanguards. Team Liquid PH appears with the names of its real players, and what they do in the game is fictional. In the FPS mode, all players of other clubs are fictional.
-- **Games:** Call of Duty: Mobile and Valorant are named only to say which game a BLH player competes in. The maps, the matches and the Ghost Division team are our own.
+- **Made-up names:** the UAPL, its university teams, the pro teams, the boss teams and all their players are fictional. So are the matches, results, ratings and stories.
+- **Our own teams:** only the players and managers of Balanghai Esports, Balanghai Empress and CSU-GaMEE are real.
+- **Games:** Call of Duty: Mobile and Valorant are named only to say which game a BLH player competes in. Those names belong to their owners. The maps and the matches are our own.
 
-All names belong to their owners. These organizations did not make, sponsor or endorse this game. If you represent one of them and want a name changed or removed, please contact us.
+This game is not connected to, sponsored by or endorsed by any other school, league, esports team or game company. If you think a name is too close to yours, please contact us.
 
 ## Contact and permission
 

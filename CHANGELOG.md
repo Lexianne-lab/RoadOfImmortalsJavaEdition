@@ -5,7 +5,14 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Shuffled music
+## This version · New team names
+
+- **Fictional teams:** every university team, pro team and boss player now has a **made-up name**, ready for launch. The university league is now the **UAPL**.
+- **New names:** España Telecats, Diliman Crimson, Katipunan Blues, Taft Verdes, Sampaloc Hounds, Morayta Carabaos, Recto Gladiators, Ermita Hawks, Blackbook Intl, REVERB, Apex Bryn, IONIC PH, Regis PH and Agusan Defenders.
+- **New boss name:** the boss team is now **Team Tidal PH**. It is as strong as before.
+- **Your club is safe:** your cards, stars, training and match history **stay**. They only show the new names. **Balanghai Esports and Empress** keep their real names.
+
+## Beta 335 · Dec 31, 2026 · Shuffled music
 
 - **Shuffled game music:** the game now opens with a **random song**, and the rest follow in a **random order**. To hear them in the same order every time, turn off **Shuffle** in **Music → Sound**.
 
@@ -213,7 +220,7 @@ Only the lines under the first heading become the release notes.
 ## Beta 233 · Dec 24, 2026 · Usage rules and thanks
 
 - **Usage rules in Credits:** the code of the game is free to fork, but the logos, art, videos and player photos belong to **CSU-GaMEE and Balanghai Esports**. Making your own version? Use your own.
-- **Thanks to the UAAP and every team in the game:** Credits now names them and explains that the game uses their names in a **fictional setting**.
+- **Fiction note:** Credits now explains that the teams appear in a **fictional setting**.
 
 ## Beta 230 · Dec 24, 2026 · Patch Notes and the license
 
@@ -257,7 +264,7 @@ Only the lines under the first heading become the release notes.
 - UR cards now **start at OVR 105**. UR cards you already own move up too and keep the levels they gained.
 - **Level up a UR card to OVR 120:** tap the card and choose Level up. There are 15 levels, each costs more than the last, and all of them together cost **35,000 diamonds**. There is no daily limit.
 - Another UR card of the same role still gives **+1 OVR** for free, now **up to OVR 120**.
-- **Team Liquid PH got stronger:** the boss team is now **OVR 120**.
+- **Team Tidal PH got stronger:** the boss team is now **OVR 120**.
 
 ## Beta 208 · Dec 23, 2026 · Ranked Mode
 
@@ -406,9 +413,9 @@ Only the lines under the first heading become the release notes.
 - The pop-up **lists what changed**. Tap Update now, or Later to keep playing.
 - If you skipped a few versions, you see the changes from **all of them**.
 
-## Beta 143 · Dec 22, 2026 · Team Liquid PH boss
+## Beta 143 · Dec 22, 2026 · Team Tidal PH boss
 
-- **New boss:** Team Liquid PH, the hardest five in the game at **OVR 109**. You can only beat them, never scout them.
+- **New boss:** Team Tidal PH, the hardest five in the game at **OVR 109**. You can only beat them, never scout them.
 - Find them in Play and in some **Collegiate Cup** finals, where the prize doubles to **◆ 6,000**.
 - **New mission, Tidebreaker:** beat them once for **◆ 5,000** and a Rainbow Ticket.
 
@@ -427,15 +434,15 @@ Only the lines under the first heading become the release notes.
 
 - Names on the Credits page are now in regular text, so they are **easier to read**.
 
-## Beta 129 · Dec 22, 2026 · UAAP players in Balanghai banner
+## Beta 129 · Dec 22, 2026 · UAPL players in Balanghai banner
 
-- **UAAP players** with anime faces now also come from the Balanghai banner.
+- **UAPL players** with anime faces now also come from the Balanghai banner.
 
 ## Beta 126 · Dec 22, 2026 · The big Beta update
 
 - Later updates install over this one, so **your save is kept**. Coming from an older version? Uninstall it once first.
 - **Recycler:** turn spare Base, Rare and SR cards into diamonds. You pick which SR cards go.
-- **600 anime faces** for the fictional UAAP players.
+- **600 anime faces** for the fictional UAPL players.
 - The objectives on the map are now **Turtle and Lord**, with new emblems.
 - **New sounds** for battles and card pulls.
 - **Fixed:** buttons showed the wrong colors when pressed or when the screen was redrawn.
@@ -444,7 +451,7 @@ Only the lines under the first heading become the release notes.
 
 - **Match simulation:** watch matches live on a three-lane map, from early to late game, with text that calls every play.
 - **Draft mode:** 10 bans before every match and 40 original heroes to choose from.
-- **Scouting:** Balanghai and UAAP have their own banners, each with a featured player.
+- **Scouting:** Balanghai and UAPL have their own banners, each with a featured player.
 - **Card trading:** swap cards with a 7-digit code on the same Wi-Fi or hotspot.
 - **Events and missions:** weekly events on Home, new missions, and a Recycler for extra SR cards.
 - **Music tab:** play songs from your phone or paste a YT Music link. The old built-in songs are gone.

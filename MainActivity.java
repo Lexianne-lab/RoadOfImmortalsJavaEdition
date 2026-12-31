@@ -15,15 +15,15 @@ import java.util.*;
 public class MainActivity extends Activity {
   static final String[] ROLES={"EXP","Jungle","Mid","Gold","Roam"}, RAR={"Base","R","SR","SSR"};
   static final int[] COL={0xFF4B5563,0xFF2563EB,0xFF8A00C4,0xFFB8860B}, OPP={82,86,88,90,94,96,98};
-  static final String[] OPPN={"Urian Vanguards (82)","UP Maroons (86)","UST Teletigers (88)","ADMU Loyola (90)","NU Bulldogs (94)","DLSU Viridis (96)","Blacklist Intl (98)"};
+  static final String[] OPPN={"Agusan Defenders (82)","Diliman Crimson (86)","España Telecats (88)","Katipunan Blues (90)","Sampaloc Hounds (94)","Taft Verdes (96)","Blackbook Intl (98)"};
   static final String[] IGNS={"Shadow","Vortex","Kael","Zephyr","Nova","Echo","Phantom","Aegis","Valkyrie","Athena","Luna","Freya","Raven","Talon","Zenith"};
-  static final String[] TEAMS={"UST Teletigers","UP Maroons","ADMU Loyola","DLSU Viridis","NU Bulldogs","FEU Tamaraws","UE Warriors","Adamson Falcons","Blacklist Intl","ECHO","AP Bren","ONIC PH","RSG PH"};
+  static final String[] TEAMS={"España Telecats","Diliman Crimson","Katipunan Blues","Taft Verdes","Sampaloc Hounds","Morayta Carabaos","Recto Gladiators","Ermita Hawks","Blackbook Intl","REVERB","Apex Bryn","IONIC PH","Regis PH"};
   static final String M="Balanghai Esports", W="Balanghai Empress";
   static final String[][] STARS={{"Reizuu","Gold",M},{"Kaldryx.","EXP",M},{"Niiicxzz","Mid",M},{"Truk","Roam",M},{"METANOIA","Jungle",M},{"Akashii","EXP",M},
     {"RIESHA","Roam",W},{"REESEIIY.","Gold",W},{"VYXÉN.","Jungle",W},{"ZHILIAN IX.","EXP",W},{"SAIZA.","Mid",W},{"KYUUU.","Gold",W}};
   static final String[] GOOD={"First blood secured","Turtle taken","Lord push breaks their base"}, BAD={"Gank punishes your lane","Turtle lost","Lord push hits your base"};
   static final String[] MID={"scout","play","win","big","giant","bal","emp"};
-  static final String[] MT={"Daily: scout once","Daily: play 1 scrim series","Daily: win 2 scrim series","Daily: beat DLSU or Blacklist","Giant Slayer: beat Blacklist in a Bo5","Balanghai Pride: SR+ Esports five, right roles","Empress Reign: SR+ Empress five, right roles"};
+  static final String[] MT={"Daily: scout once","Daily: play 1 scrim series","Daily: win 2 scrim series","Daily: beat DLSU or Blacklist","Giant Slayer: beat Blackbook in a Bo5","Balanghai Pride: SR+ Esports five, right roles","Empress Reign: SR+ Empress five, right roles"};
   static final int[] MG={1,1,2,1,1,1,1}, MP={500,500,400,500,3000,5000,5000};
 
   static class Card { String n,r,t; int ovr,rar,stars,slot=-1;
@@ -124,7 +124,7 @@ public class MainActivity extends Activity {
     body.removeAllViews(); roll(); scroll.scrollTo(0,0);
     for(int i=0;i<4;i++)paint(tabs[i],i==tab);
     if(tab==0){
-      LinearLayout ban=panel(); label(ban,"Balanghai & UAAP banner",21,GOLD);
+      LinearLayout ban=panel(); label(ban,"Balanghai & UAPL banner",21,GOLD);
       label(ban,"Guaranteed SSR within "+(50-pity)+" pulls",13,Color.WHITE); bar(ban,pity,50);
       LinearLayout row=new LinearLayout(this); ban.addView(row);
       wide(btn(row,"1x scout\n💎 300",()->pull(1))); wide(btn(row,"10x scout\n💎 3,000",()->pull(10)));

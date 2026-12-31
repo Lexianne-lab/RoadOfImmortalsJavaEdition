@@ -21,22 +21,22 @@ public class MainActivity extends Activity {
   static final int[] COL = {0xFF4B5563, 0xFF2563EB, 0xFF8A00C4, 0xFFB8860B};
   static final int[] OPP = {82, 86, 88, 90, 94, 96, 98, 101, 105};
   static final String[] OPPN = {
-    "Urian Vanguards (82)", "UP Maroons (86)", "UST Teletigers (88)",
-    "ADMU Loyola (90)", "NU Bulldogs (94)", "DLSU Viridis (96)",
-    "Blacklist Intl (98)", "ONIC PH (101)", "AP Bren (105)"
+    "Agusan Defenders (82)", "Diliman Crimson (86)", "España Telecats (88)",
+    "Katipunan Blues (90)", "Sampaloc Hounds (94)", "Taft Verdes (96)",
+    "Blackbook Intl (98)", "IONIC PH (101)", "Apex Bryn (105)"
   };
   static final String[] IGNS = {
     "Shadow", "Vortex", "Kael", "Zephyr", "Nova", "Echo", "Phantom",
     "Aegis", "Valkyrie", "Athena", "Luna", "Freya", "Raven", "Talon", "Zenith"
   };
   static final String[] TEAMS = {
-    "UST Teletigers", "UP Maroons", "ADMU Loyola", "DLSU Viridis",
-    "NU Bulldogs", "FEU Tamaraws", "UE Warriors", "Adamson Falcons",
-    "Blacklist Intl", "ECHO", "AP Bren", "ONIC PH", "RSG PH"
+    "España Telecats", "Diliman Crimson", "Katipunan Blues", "Taft Verdes",
+    "Sampaloc Hounds", "Morayta Carabaos", "Recto Gladiators", "Ermita Hawks",
+    "Blackbook Intl", "REVERB", "Apex Bryn", "IONIC PH", "Regis PH"
   };
-  static final String[] CUP_R0 = {"Urian Vanguards", "FEU Tamaraws", "UE Warriors", "Adamson Falcons"};
-  static final String[] CUP_R1 = {"UP Maroons", "UST Teletigers", "ADMU Loyola", "NU Bulldogs"};
-  static final String[] CUP_R2 = {"DLSU Viridis", "Blacklist Intl", "ONIC PH", "AP Bren", "ECHO", "RSG PH"};
+  static final String[] CUP_R0 = {"Agusan Defenders", "Morayta Carabaos", "Recto Gladiators", "Ermita Hawks"};
+  static final String[] CUP_R1 = {"Diliman Crimson", "España Telecats", "Katipunan Blues", "Sampaloc Hounds"};
+  static final String[] CUP_R2 = {"Taft Verdes", "Blackbook Intl", "IONIC PH", "Apex Bryn", "REVERB", "Regis PH"};
   static final String[] STRATS = {"Balanced", "Early aggression", "Objective control", "Late game"};
   static final int[][] STRAT_MOD = {{0, 0, 0}, {5, 0, -4}, {-4, 5, 0}, {0, -4, 5}};
   static final String[] PHASES = {"Early", "Mid", "Late"};
@@ -67,8 +67,8 @@ public class MainActivity extends Activity {
     "Daily: scout once",
     "Daily: play 1 scrim or cup",
     "Daily: win 2 series",
-    "Daily: beat DLSU, Blacklist, ONIC, or AP Bren",
-    "Giant Slayer: beat Blacklist+ in a Bo5",
+    "Daily: beat DLSU, Blacklist, ONIC, or Apex Bryn",
+    "Giant Slayer: beat Blackbook+ in a Bo5",
     "Balanghai Pride: SR+ Esports five, right roles",
     "Empress Reign: SR+ Empress five, right roles",
     "Cup Champion: win a Collegiate Cup",
@@ -572,7 +572,7 @@ public class MainActivity extends Activity {
     LinearLayout ban = panel(body);
     label(ban, spot ? "Balanghai Spotlight" : "Standard Collegiate & MPL", 20, spot ? BRIGHT : GOLD);
     label(ban, spot ? "Boosted 2% SSR & 60% Balanghai star rate on every pull."
-                    : "Balanced pool of Balanghai stars, UAAP & MPL players.", 12, MUTED);
+                    : "Balanced pool of Balanghai stars, UAPL & MPL players.", 12, MUTED);
     spacer(ban, 4);
     label(ban, "Guaranteed SSR within " + (50 - pity) + " pulls (shared pity)", 13, Color.WHITE);
     bar(ban, pity, 50, spot ? BRIGHT : GOLD);
