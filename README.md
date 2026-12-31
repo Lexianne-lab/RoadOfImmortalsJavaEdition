@@ -269,13 +269,14 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 ### 🎧 Music
 
-Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game opens. Turn them off in the music player, or play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. A slider sets the volume of all music and sounds. Bass boost and Vocal clear are optional.
+Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the game opens. Turn them off in the music player, or play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. A slider sets the volume of all music and sounds. Bass boost and Vocal clear are optional.
 
 ## 🆕 What's new in the Beta
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Cards of Eternity and Immortal Skills, in place of Manager Skills |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The game opens with a random song |
+| **[Beta 332](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-332)** | Cards of Eternity and Immortal Skills, in place of Manager Skills |
 | **[Beta 329](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-329)** | A Chaos Run button on Home |
 | **[Beta 326](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-326)** | SPAM CHAOS and 14 new cards in the Chaos Run |
 | **[Beta 323](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-323)** | Chaos Run, a roguelike MOBA challenge with 26 absurd cards and a final boss |

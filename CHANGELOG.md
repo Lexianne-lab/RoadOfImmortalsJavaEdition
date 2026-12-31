@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Cards of Eternity
+## This version · Shuffled music
+
+- **Shuffled game music:** the game now opens with a **random song**, and the rest follow in a **random order**. To hear them in the same order every time, turn off **Shuffle** in **Music → Sound**.
+
+## Beta 332 · Dec 31, 2026 · Cards of Eternity
 
 - **Cards of Eternity:** the five managers who led CSU-GaMEE join the game: **Sp1cyramz, Grey, Vianna, Moon and Xerin**. Find them on the new **Eternity** banner in Scout. One is guaranteed **within 80 scouts**, and each one enters through the doors of the **Hall of Immortals**.
 - **Immortal Skills:** pick one manager in **Club**. Their skill works by itself in the **whole match**, in MOBA and FPS, and grows much stronger at its **big moment**. The manager appears on the screen for one second, and the boost begins.
