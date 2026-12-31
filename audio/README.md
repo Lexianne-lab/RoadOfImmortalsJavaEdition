@@ -32,6 +32,8 @@ All generated from scratch for this project with a Python synth script (no sampl
 | sfx_bells.ogg | Sleigh bells when a Christmas player is claimed |
 | sfx_ur_rise.ogg | UR pull: heartbeat and rising fire before the burst |
 | sfx_ur_burst.ogg | UR pull: the burst, with a choir chord |
+| sfx_amethyst_rise.ogg, sfx_amethyst_burst.ogg | Amethyst Wonder pull: growing crystals and glass chords, then the crystal breaks |
+| sfx_glory_rise.ogg, sfx_glory_burst.ogg | Eternal Glory pull: choir, drums and brass, then the fanfare |
 | sfx_coe_rise.ogg | Card of Eternity pull: three knocks on the doors and a rising chord before the burst |
 | sfx_coe_skill.ogg | A manager uses their Immortal Skill, and the card lands in the pull |
 
