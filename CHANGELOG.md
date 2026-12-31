@@ -5,7 +5,14 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · New team names
+## This version · Two new UR cards
+
+- **Amethyst Wonder:** a new **violet and gold** UR card. Crystal butterflies circle you, light runs along a golden web, and it breaks out of a **giant crystal** when you pull it.
+- **Eternal Glory:** a new **gold and white** UR card. A golden halo never stops turning behind you, and it comes down between **wings of light** when you pull it.
+- **Three looks, same chance:** a UR pull is still **1 in 500**. Each one is now a burning UR, an Amethyst Wonder or an Eternal Glory, with **equal chances** and the same strength.
+- **Still yours to design:** add your photo, name, team and signature to the new cards too. The UR cards you already have **stay as they are**.
+
+## Beta 338 · Dec 31, 2026 · New team names
 
 - **Fictional teams:** every university team, pro team and boss player now has a **made-up name**, ready for launch. The university league is now the **UAPL**.
 - **New names:** España Telecats, Diliman Crimson, Katipunan Blues, Taft Verdes, Sampaloc Hounds, Morayta Carabaos, Recto Gladiators, Ermita Hawks, Blackbook Intl, REVERB, Apex Bryn, IONIC PH, Regis PH and Agusan Defenders.

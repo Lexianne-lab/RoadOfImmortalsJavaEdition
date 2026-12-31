@@ -67,6 +67,10 @@ Four banners: **Balanghai**, **UAPL**, **FPS** and **Eternity**. Each has a feat
 
 <img src="docs/ur.jpg" width="100%" alt="Three UR cards, two with a photo and a sample signature">
 
+**Two more looks:** a UR card can also be the violet and gold **Amethyst Wonder** or the gold and white **Eternal Glory**. Each has its own effects and pull animation. All three looks are equally likely and equally strong.
+
+<img src="docs/ur-regal.jpg" width="100%" alt="An Amethyst Wonder and an Eternal Glory UR card">
+
 <sub>The signatures in this picture are samples.</sub>
 
 - Drag the photo to place it, nudge it with the arrows, pinch to zoom and turn it, and change its brightness, contrast and color. The signature is a PNG, in its own color, gold or white.
@@ -276,6 +280,7 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 | Version | Changes |
 |:--|:--|
 | **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Fictional names for every league, team and boss player |
+| **[Beta 338](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-338)** | Fictional names for every university team, pro team and boss player |
 | **[Beta 335](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-335)** | The game opens with a random song |
 | **[Beta 332](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-332)** | Cards of Eternity and Immortal Skills, in place of Manager Skills |
 | **[Beta 329](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-329)** | A Chaos Run button on Home |
