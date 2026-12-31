@@ -5,7 +5,16 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Chaos Run on Home
+## This version · Cards of Eternity
+
+- **Cards of Eternity:** the five managers who led CSU-GaMEE join the game: **Sp1cyramz, Grey, Vianna, Moon and Xerin**. Find them on the new **Eternity** banner in Scout. One is guaranteed **within 80 scouts**, and each one enters through the doors of the **Hall of Immortals**.
+- **Immortal Skills:** pick one manager in **Club**. Their skill works by itself in the **whole match**, in MOBA and FPS, and grows much stronger at its **big moment**. The manager appears on the screen for one second, and the boost begins.
+- **Five big moments:** Sp1cyramz owns the **early game**, Grey the **mid game** and Xerin the **late game**. Vianna **freezes** the other team when you fall behind, and Moon hypes your five up when they are **on fire**.
+- **Stars, not OVR:** each duplicate manager adds a **star**, up to 5, and makes the skill stronger. After that, a duplicate pays **3,000 diamonds**.
+- **Friend matches:** both managers use their skills. There are none in the Equal Cup, the Chaos Run and on Tower floors with the rule "No Immortal Skills".
+- **Manager Skills are gone:** each skill point you had left becomes **100 diamonds**. Daily missions, their chest and bench assignments pay diamonds in place of skill points.
+
+## Beta 329 · Dec 28, 2026 · Chaos Run on Home
 
 - **Chaos Run button:** open the **Chaos Run** straight from **Home**. It is next to **Play**, which is now in the center, with **Scout** on the other side. In FPS mode the button is hidden, because the Chaos Run is for MOBA only.
 
