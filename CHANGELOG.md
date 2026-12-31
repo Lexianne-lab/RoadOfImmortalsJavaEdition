@@ -5,7 +5,19 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Two new UR cards
+## This version · Chaos Run: 50 floors
+
+- **A real roguelike:** the Chaos Run is now a map of **50 floors in 5 acts**. The paths split like a bracket, and **you choose** the next enemy, rest stop, store or surprise.
+- **Rest stops:** pick **one of three Chaos Cards**, or take a nap and get a heart back.
+- **Three hearts:** a lost match costs one heart, and you may try another way. The run ends when **all hearts are gone**.
+- **Coins and 14 items:** win coins, spend them at the **sari-sari store**, open treasure and find items like the **Haunted Doll** and Nanay's **Borrowed Slipper**. They last the whole run.
+- **More chaos:** **12 new teams**, elites with more cards, 10 weird surprises, and **house rules** that change a match for both teams.
+- **Five bosses:** every act ends with one, and they **refuse to lose** the first time.
+- **Nanay is furious:** the final boss now fights **three rounds**, blocks most of your cards and **takes some of them away**.
+- **Look for the lightning:** the Chaos Run button is now marked **Roguelike**. The cards of a run you had already started come with you to floor 1.
+- **Weekly rewards:** floors 1, 10, 20, 30, 40 and 50 pay the same **3,000 diamonds and a Golden Ticket** in all.
+
+## Beta 341 · Dec 31, 2026 · Two new UR cards
 
 - **Amethyst Wonder:** a new **violet and gold** UR card. Crystal butterflies circle you, light runs along a golden web, and it breaks out of a **giant crystal** when you pull it.
 - **Eternal Glory:** a new **gold and white** UR card. A golden halo never stops turning behind you, and it comes down between **wings of light** when you pull it.
