@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Chaos Run: 50 floors
+## This version · Tutorial photo
+
+- **Kaldryx's photo:** it now sits higher in the tutorial box, and his shoulder **fades softly** into the background beside the text.
+
+## Beta 344 · Dec 31, 2026 · Chaos Run: 50 floors
 
 - **A real roguelike:** the Chaos Run is now a map of **50 floors in 5 acts**. The paths split like a bracket, and **you choose** the next enemy, rest stop, store or surprise.
 - **Rest stops:** pick **one of three Chaos Cards**, or take a nap and get a heart back.
