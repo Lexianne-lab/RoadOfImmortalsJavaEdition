@@ -134,7 +134,7 @@ Play a Best of 1, 3 or 5 against seven opponents, from Agusan Defenders (82) to 
 **🗼 Challenges** test how well you manage, not only how strong your cards are:
 
 - **Immortal Tower:** 100 floors, from OVR 80 to OVR 140. Every fifth floor has a rule, such as UAPL players only or no skipping. Each floor pays once, with a Golden Ticket every 10 floors and a Rainbow Ticket on floors 50 and 100.
-- **Chaos Run (MOBA):** seven matches with one absurd card before each, chosen from three. The cards add up, the CHAOS button uses all of them at once (sooner but weaker at 2× and 4×), SPAM CHAOS opens for 10 seconds in each part of the match, and one loss sends you back to the start. Nanay is the final boss.
+- **Chaos Run (MOBA roguelike):** 50 floors in five acts on a map that branches like a bracket. Choose your enemies, elites, stores, treasure and surprises, and pick one of three absurd cards at every rest stop. Cards and items add up, three lost matches end the run, the CHAOS button uses all your cards at once (sooner but weaker at 2× and 4×), and SPAM CHAOS opens for 10 seconds in each part of a match. Every act has a boss, and Nanay fights three rounds at the end.
 - **Equal Cup:** free to enter. Every player on both sides is OVR 100, so your draft and live calls decide it. Each of the three rounds pays once a week.
 - **Underdog bonus:** beat a stronger team and win up to 3 times the diamonds in scrims, the Cup, Ranked and the League.
 - **Coach's report:** after a lost game, see the main reason and one thing to try next.
@@ -279,7 +279,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Fictional names for every league, team and boss player |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Chaos Run becomes a roguelike: 50 floors on a branching map, rest stops, stores, items and five bosses |
+| **[Beta 341](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-341)** | Two new UR cards: Amethyst Wonder and Eternal Glory |
 | **[Beta 338](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-338)** | Fictional names for every university team, pro team and boss player |
 | **[Beta 335](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-335)** | The game opens with a random song |
 | **[Beta 332](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-332)** | Cards of Eternity and Immortal Skills, in place of Manager Skills |
