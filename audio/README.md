@@ -32,5 +32,7 @@ All generated from scratch for this project with a Python synth script (no sampl
 | sfx_bells.ogg | Sleigh bells when a Christmas player is claimed |
 | sfx_ur_rise.ogg | UR pull: heartbeat and rising fire before the burst |
 | sfx_ur_burst.ogg | UR pull: the burst, with a choir chord |
+| sfx_coe_rise.ogg | Card of Eternity pull: three knocks on the doors and a rising chord before the burst |
+| sfx_coe_skill.ogg | A manager uses their Immortal Skill, and the card lands in the pull |
 
 `ur_plus.ogg` is the sound of the whole UR+ pull (23.5 seconds): the first 9.5 seconds play under the film. It is made the same way. License: CC0.

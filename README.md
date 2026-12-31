@@ -45,7 +45,7 @@ flowchart LR
 
 ### 🎫 Scout
 
-Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes every day and takes half of all SR and SSR pulls.
+Four banners: **Balanghai**, **UAAP**, **FPS** and **Eternity**. Each has a featured card that changes every day and takes half of all SR and SSR pulls. On the Eternity banner, it is a manager.
 
 | Rarity | Chance | OVR |
 |:--|:-:|:-:|
@@ -56,6 +56,10 @@ Two banners, **Balanghai** and **UAAP**. Each has a featured card that changes e
 | 🌈 **Rainbow SSR** | Rainbow Ticket or duplicates | **100+** |
 | 🔥 **UR** | **0.2%** | **105 to 120** |
 | 👑 **UR+** | **0.1%** | **120** |
+
+**♾️ Cards of Eternity are the managers who led CSU-GaMEE.** You only find them on the Eternity banner: a 0.7% chance with each scout, and one is guaranteed within 80. Pick one in Club to run your team. A duplicate adds a star, up to 5, and makes the Immortal Skill stronger.
+
+![The Eternity banner, a pull, the card in the Show popup and an Immortal Skill in a match](docs/eternity.jpg)
 
 **👑 UR+ cards are the strongest of them all.** Only the players of Balanghai Esports and Balanghai Empress have one. They come at OVR 120 with the highest stats, so there is nothing to level up. Your 500th scout is sure to give one, and so is every 1,500th after that. They can't be sold or traded.
 
@@ -97,7 +101,7 @@ Team bonuses add up to +4 at most. Tap **Team chemistry** in Club to see where y
 
 **Card trade:** two phones on the same Wi-Fi or hotspot swap a card with a one-time 7-digit code. Both players then tap Approve, and you can send each other messages while you decide.
 
-**Bench assignments:** send reserve players away for 2 to 8 hours to earn skill points and half-price training. Three new ones every day. Players who are away can't play.
+**Bench assignments:** send reserve players away for 2 to 8 hours to earn diamonds and half-price training. Three new ones every day. Players who are away can't play.
 
 **Recycler:** turn spare Base, Rare and SR cards into diamonds. You choose which SR cards go.
 
@@ -111,14 +115,15 @@ Every game opens with a **10-ban draft** from **40 original heroes**, each with 
 
 ![Ranked Mode: the emblem and stars, a live call and a new rank](docs/ranked.jpg)
 
-**📣 Manager Skills.** Once in each series you can step in from the bench. Tap **Skill** during a match, and the game waits while you choose. Skills cost skill points (SP), which you earn from daily missions. Friend matches have no skills.
+**♾️ Immortal Skills.** The manager you pick in Club helps your five in every match, in MOBA and FPS. The skill works by itself: a small boost for the whole game, and a big one at the manager's own moment, when their card takes over the screen for one second.
 
-| Skill | Cost | What it does |
+| Manager | Immortal Skill | Big moment |
 |:--|:--|:--|
-| Time-out | 2 SP | Fallen players return now, and your five are a bit stronger for 20 seconds |
-| Sponsor money | 3 SP | Each of your five gets 600 gold |
-| Battle cry | 4 SP | Your five are much stronger for 30 seconds |
-| Lord breaker | 3 SP | Slays the enemy Lord on its march |
+| Sp1cyramz, Founder | The First Spark | Early game: your five are at their best from the first second |
+| Grey, Second President | Living Legacy | Mid game: gold for each player, and a stronger five |
+| Vianna, Third President | Crystal Freeze | When you fall behind: the other team is frozen, and your five are healed |
+| Moon, Legend Shoutcaster | Play-by-Play | Every few takedowns: 15 seconds of hype |
+| Xerin, Tekken 8 CSU Legend | Undefeated | Late game: your five refuse to lose |
 
 Play a Best of 1, 3 or 5 against seven opponents, from Urian Vanguards (82) to Blacklist Intl (98). Then face the boss. Or pay 💎 500 for the **Collegiate Cup** and win three rounds to take home 💎 3,000.
 
@@ -257,7 +262,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 - **💎 AFK diamonds:** earn 15 an hour while the game is closed, and up to 30 as your manager level grows. Claim them on Home. Storage fills up after 12 hours.
 - **Golden Ticket:** one pull that is always SR or better.
 - **Weekly events** change every Monday: Violet Storm, Scrim Rush, Road to the Cup, Recycler Rave, Knockout Week and Campus Clash.
-- **Missions:** daily, weekly and legacy missions pay diamonds and XP for your manager level. Daily missions also pay up to 8 skill points a day.
+- **Missions:** daily, weekly and legacy missions pay diamonds and XP for your manager level.
 - **🔴 Red dots** show where a reward or a new collectible is waiting, and a pop-up shows everything you receive.
 
 <br clear="right">
@@ -270,7 +275,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A Chaos Run button on Home |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Cards of Eternity and Immortal Skills, in place of Manager Skills |
+| **[Beta 329](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-329)** | A Chaos Run button on Home |
 | **[Beta 326](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-326)** | SPAM CHAOS and 14 new cards in the Chaos Run |
 | **[Beta 323](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-323)** | Chaos Run, a roguelike MOBA challenge with 26 absurd cards and a final boss |
 | **[Beta 321](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-321)** | Hero counters, with recommended picks in green in the MOBA draft |
@@ -343,7 +349,7 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a loop when the game open
 - Live match simulation on a three-lane map, with play-by-play text and a scoreboard
 - Ranked Mode with stars, 12-week seasons and live strategy calls
 - Turtle and Lord fights, and a Lord March that can end the game
-- Separate Balanghai and UAAP banners, each with a weekly featured card
+- Balanghai, UAAP, FPS and Eternity banners, each with a featured card
 - Weekly events, daily and weekly missions, and manager levels
 - SR recycler
 - Card trade with a 7-digit code
