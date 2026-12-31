@@ -2,7 +2,7 @@
 
 ## Game music (`audio/music/`)
 
-Every song in this folder plays in a loop from the moment the game opens, in the order of the number in its file name. The rest of the name is the title players see. Players can turn it off in the Music tab, or play their own mp3 and m4a files or YT Music links.
+Every song in this folder plays in a random order from the moment the game opens. With Shuffle off, they follow the number in the file name. The rest of the name is the title players see. Players can turn it off in the Music tab, or play their own mp3 and m4a files or YT Music links.
 
 | Song | Artist | Source | License |
 |---|---|---|---|
