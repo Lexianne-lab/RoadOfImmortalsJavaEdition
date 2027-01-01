@@ -5,7 +5,16 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Tutorial photo
+## This version · New buttons
+
+- **New buttons everywhere:** the whole game now has **football game style** buttons. The main action is a filled violet pill, and every other button is black with a thin violet line.
+- **Clear choices:** the one you picked has a **frame and a tick**, so it never looks like the main button.
+- **Sharper mode tiles:** Ranked, the Immortals League, the boss, the Chaos Run and the FPS switch have straight corners, slanted shapes and **bigger titles**.
+- **New bottom bar:** the open tab is marked with a line and a slanted cut.
+- **Matching pop-ups:** questions like Merge, Sell and Leave now use the game's own buttons.
+- **Same places:** every button is **where it was**, and the maps, matches and cards did not change.
+
+## Beta 347 · Dec 31, 2026 · Tutorial photo
 
 - **Kaldryx's photo:** it now sits higher in the tutorial box, and his shoulder **fades softly** into the background beside the text.
 
