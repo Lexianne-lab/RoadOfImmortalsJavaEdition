@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Loading screen
+## This version · Every Eternity moment
+
+- **Cards of Eternity:** their reveals **can't be skipped** anymore, just like UR and UR+. Skip still jumps over all the other cards.
+
+## Beta 360 · Jan 1, 2027 · Loading screen
 
 - **Loading screen:** every match now opens with a short **loading screen**, so you can see that your game is on its way. It takes **3 to 5 seconds**.
 - **Tips:** each one shows a **tip** for your club, your draft or your FPS maps.
