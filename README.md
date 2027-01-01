@@ -260,6 +260,7 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 <img src="docs/christmas.jpg" align="right" width="230" alt="The Christmas login with the six Balanghai Esports players at OVR 99">
 
 - **💎 Holiday diamonds:** on **December 25** and **January 1**, get **1,000,000 diamonds for five minutes** and spend them on scouts, UR level ups or one UR+ card on sale. Your own diamonds come back untouched.
+- **🎁 Surprise diamonds:** the same five minutes also come **once a month at a completely random moment**, different for every player. Your surprise waits until you start it or the month ends.
 - **🎄 Christmas login:** log in on six days, in a row or not, and claim all six Balanghai Esports Men's players as SSR cards at **OVR 99**. It ends on **February 28, 2027**.
 - **Daily login:** the reward claims itself when a new day starts. Day 4 adds a Golden Ticket. Day 7 of your first week adds a **UR card**, and day 7 of every later week a Rainbow Ticket.
 - **🌈 Rainbow Ticket:** pick any player from any team and get them as an SSR at OVR 100. You also earn one at 1,000 weekly event points, by winning 10 Cups and by beating the boss.
@@ -280,6 +281,7 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 | Version | Changes |
 |:--|:--|
 | **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A smaller loading icon and waves of dots on the loading screen |
+| **[Beta 366](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-366)** | A smaller loading icon below the tip, with waves of dots behind |
 | **[Beta 363](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-363)** | Card of Eternity reveals can't be skipped, like UR and UR+ |
 | **[Beta 360](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-360)** | A loading screen with tips before every match |
 | **[Beta 356](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-356)** | A Skip button for scouting, and a results screen with every card of a scout |
