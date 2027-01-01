@@ -13,6 +13,16 @@ Only the lines under the first heading become the release notes.
 - **Turtle and Lord:** the Turtle appears at **2:30** and the Lord at **9:00**. Before that, their icons are not on the map.
 - **Match text:** it now tells you what each player does on the map, like waves, camps, recalls and pushes.
 
+## Beta 372 · Jan 1, 2027 · Real gunshots
+
+- **Gunshots:** in **FPS** matches you now **hear every gun**. All **14 guns** have a sound of their own, from the quick **MP7** to the loud **AWM** with its bolt.
+- **Your loadout:** the sounds follow the guns that both teams carry. The **volume slider** in Music changes them too.
+
+## Beta 370 · Jan 1, 2027 · Surprise millionaire
+
+- **Surprise diamonds:** once a month, at a **completely random moment**, you get **1,000,000 diamonds for 5 minutes**. Every player's moment is **different**, and nobody knows when it comes.
+- **No rush:** your surprise **waits for you** until you start it or the month ends. December 25 and January 1 stay as they are.
+
 ## Beta 366 · Jan 1, 2027 · Calmer loading screen
 
 - **Smaller icon:** the loading animation is now **small** and sits **below the tip**.
