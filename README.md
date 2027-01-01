@@ -280,6 +280,7 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 | Version | Changes |
 |:--|:--|
 | **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A loading screen with tips before every match |
+| **[Beta 356](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-356)** | A Skip button for scouting, and a results screen with every card of a scout |
 | **[Beta 353](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-353)** | The main buttons are gold again, in the new pill shape |
 | **[Beta 350](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-350)** | New buttons, mode tiles and bottom bar in a football game style, still violet and black |
 | **[Beta 347](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-347)** | Kaldryx's tutorial photo sits higher and fades softly beside the text |

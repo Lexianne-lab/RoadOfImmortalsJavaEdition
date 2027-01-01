@@ -11,6 +11,11 @@ Only the lines under the first heading become the release notes.
 - **Tips:** each one shows a **tip** for your club, your draft or your FPS maps.
 - **Power. Glory. Honor.:** the words and the **CSU GaMEE crest** move in a loop while you wait.
 
+## Beta 356 · Jan 1, 2027 · Skip scouting
+
+- **Skip button:** tap **Skip** in the corner while you scout to jump over the card reveals. **UR and UR+** reveals still play, so you never miss one.
+- **Scout results:** every scout now ends with **all your cards on one screen**, best first, with the **new ones** marked and what each **duplicate** gave you.
+
 ## Beta 353 · Jan 1, 2027 · Gold buttons
 
 - **Gold is back:** the most important button on each screen, like **Play**, **Scout ×10** and **Claim**, is **gold** again, in the new pill shape.
