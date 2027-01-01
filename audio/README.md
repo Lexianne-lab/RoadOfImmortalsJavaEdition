@@ -36,5 +36,6 @@ All generated from scratch for this project with a Python synth script (no sampl
 | sfx_glory_rise.ogg, sfx_glory_burst.ogg | Eternal Glory pull: choir, drums and brass, then the fanfare |
 | sfx_coe_rise.ogg | Card of Eternity pull: three knocks on the doors and a rising chord before the burst |
 | sfx_coe_skill.ogg | A manager uses their Immortal Skill, and the card lands in the pull |
+| sfx_gun_*.ogg | One gunshot for each FPS gun. The rest of the file name is the gun's name in small letters without signs: AK-47 is `sfx_gun_ak47.ogg`. A new gun in `Fps.KITS` needs a file here |
 
 `ur_plus.ogg` is the sound of the whole UR+ pull (23.5 seconds): the first 9.5 seconds play under the film. It is made the same way. License: CC0.

@@ -5,7 +5,12 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Surprise millionaire
+## This version · Real gunshots
+
+- **Gunshots:** in **FPS** matches you now **hear every gun**. All **14 guns** have a sound of their own, from the quick **MP7** to the loud **AWM** with its bolt.
+- **Your loadout:** the sounds follow the guns that both teams carry. The **volume slider** in Music changes them too.
+
+## Beta 370 · Jan 1, 2027 · Surprise millionaire
 
 - **Surprise diamonds:** once a month, at a **completely random moment**, you get **1,000,000 diamonds for 5 minutes**. Every player's moment is **different**, and nobody knows when it comes.
 - **No rush:** your surprise **waits for you** until you start it or the month ends. December 25 and January 1 stay as they are.
