@@ -5,7 +5,13 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Gold buttons
+## This version · Loading screen
+
+- **Loading screen:** every match now opens with a short **loading screen**, so you can see that your game is on its way. It takes **3 to 5 seconds**.
+- **Tips:** each one shows a **tip** for your club, your draft or your FPS maps.
+- **Power. Glory. Honor.:** the words and the **CSU GaMEE crest** move in a loop while you wait.
+
+## Beta 353 · Jan 1, 2027 · Gold buttons
 
 - **Gold is back:** the most important button on each screen, like **Play**, **Scout ×10** and **Claim**, is **gold** again, in the new pill shape.
 
