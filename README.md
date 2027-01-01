@@ -279,7 +279,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Card of Eternity reveals can't be skipped, like UR and UR+ |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A smaller loading icon and waves of dots on the loading screen |
+| **[Beta 363](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-363)** | Card of Eternity reveals can't be skipped, like UR and UR+ |
 | **[Beta 360](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-360)** | A loading screen with tips before every match |
 | **[Beta 356](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-356)** | A Skip button for scouting, and a results screen with every card of a scout |
 | **[Beta 353](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-353)** | The main buttons are gold again, in the new pill shape |

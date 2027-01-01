@@ -5,7 +5,12 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Every Eternity moment
+## This version · Calmer loading screen
+
+- **Smaller icon:** the loading animation is now **small** and sits **below the tip**.
+- **Dot waves:** soft, see-through dots move like **waves** behind the loading screen.
+
+## Beta 363 · Jan 1, 2027 · Every Eternity moment
 
 - **Cards of Eternity:** their reveals **can't be skipped** anymore, just like UR and UR+. Skip still jumps over all the other cards.
 
