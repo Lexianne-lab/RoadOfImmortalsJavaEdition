@@ -5,7 +5,13 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Skip scouting
+## This version · Loading screen
+
+- **Loading screen:** every match now opens with a short **loading screen**, so you can see that your game is on its way. It takes **3 to 5 seconds**.
+- **Tips:** each one shows a **tip** for your club, your draft or your FPS maps.
+- **Power. Glory. Honor.:** the words and the **CSU GaMEE crest** move in a loop while you wait.
+
+## Beta 356 · Jan 1, 2027 · Skip scouting
 
 - **Skip button:** tap **Skip** in the corner while you scout to jump over the card reveals. **UR and UR+** reveals still play, so you never miss one.
 - **Scout results:** every scout now ends with **all your cards on one screen**, best first, with the **new ones** marked and what each **duplicate** gave you.
