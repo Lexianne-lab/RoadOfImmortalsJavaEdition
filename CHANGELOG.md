@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · New buttons
+## This version · Gold buttons
+
+- **Gold is back:** the most important button on each screen, like **Play**, **Scout ×10** and **Claim**, is **gold** again, in the new pill shape.
+
+## Beta 350 · Jan 1, 2027 · New buttons
 
 - **New buttons everywhere:** the whole game now has **football game style** buttons. The main action is a filled violet pill, and every other button is black with a thin violet line.
 - **Clear choices:** the one you picked has a **frame and a tick**, so it never looks like the main button.
