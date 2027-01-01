@@ -281,6 +281,7 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 | Version | Changes |
 |:--|:--|
 | **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A smaller loading icon and waves of dots on the loading screen |
+| **[Beta 370](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-370)** | A surprise 1,000,000 diamond event at a random moment each month |
 | **[Beta 366](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-366)** | A smaller loading icon below the tip, with waves of dots behind |
 | **[Beta 363](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-363)** | Card of Eternity reveals can't be skipped, like UR and UR+ |
 | **[Beta 360](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-360)** | A loading screen with tips before every match |
