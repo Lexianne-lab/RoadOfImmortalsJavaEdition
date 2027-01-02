@@ -280,7 +280,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Your own playlist in the Music tab, which can play when the game opens |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A picture of the real CSU-GaMEE webpage in its pop-up |
+| **[Beta 389](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-389)** | Your own playlist in the Music tab, which can play when the game opens |
 | **[Beta 386](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-386)** | Picture pop-ups when you enter the game: a game mode, the weekly event and the CSU-GaMEE webpage |
 | **[Beta 382](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-382)** | A motivation quote in the notification bar about every 3 hours while you are away |
 | **[Beta 379](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-379)** | The loading animation sits at the bottom of the loading screen |

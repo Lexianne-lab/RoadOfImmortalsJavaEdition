@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Your own playlist
+## This version · Our webpage in the news
+
+- **CSU-GaMEE webpage:** its pop-up now shows a picture of the **real page**. Tap it to meet the **varsity** and **join the crew**.
+
+## Beta 389 · Jan 2, 2027 · Your own playlist
 
 - **Playlist:** make **your own playlist** in the Music tab. Tap **+** next to a song, from the **game's music** or the files on **your phone**.
 - **When the game starts:** choose what plays by itself: **Game music**, **My playlist** or **No music**.
