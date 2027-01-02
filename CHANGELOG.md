@@ -11,6 +11,11 @@ Only the lines under the first heading become the release notes.
 - **When the game starts:** choose what plays by itself: **Game music**, **My playlist** or **No music**.
 - **Tutorial:** **Kaldryx** shows you how the first time you open the Music tab. Tap **How it works** to see it again.
 
+## Beta 386 · Jan 2, 2027 · Picture news
+
+- **Picture pop-ups:** when you enter the game, a pop-up shows **3 pictures**: a **game mode**, the **event of the week** and the **CSU-GaMEE webpage**. One tap takes you there.
+- **Something new each time:** every visit brings another mode, from **Chaos Run** and **Ranked** to the **Immortals League**. Swipe or use the arrows to see all three.
+
 ## Beta 382 · Jan 2, 2027 · Motivation quotes
 
 - **Motivation quotes:** your phone now sends an **esports quote** about **every 3 hours** between 8 AM and 9 PM while you are away. There are **30** of them, and a tap opens **Play**.
