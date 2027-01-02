@@ -5,7 +5,13 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Our webpage in the news
+## This version · Rarer SSR pulls
+
+- **SSR pulls are special again:** expect about **2 or 3 SSRs in every 100 scouts**. The 10th card of a **Scout ×10** is still an **SR or better**, now with the same **1%** SSR chance as the other nine.
+- **Still fair:** an SSR stays guaranteed **within 50 scouts**, your **wishlist** SSR within 150, and a **Golden Ticket** is still **half SSR**.
+- **Honest reveals:** an SR or lower duplicate of your SSR no longer shows up as another SSR. It still **upgrades your card** as before.
+
+## Beta 392 · Jan 2, 2027 · Our webpage in the news
 
 - **CSU-GaMEE webpage:** its pop-up now shows a picture of the **real page**. Tap it to meet the **varsity** and **join the crew**.
 
