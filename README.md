@@ -274,13 +274,14 @@ The scenes take place at Batok Hall, the Library, the CSU Gymnasium, BBC Food, t
 
 ### 🎧 Music
 
-Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the game opens. Turn them off in the music player, or play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. A slider sets the volume of all music and sounds. Bass boost and Vocal clear are optional.
+Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the game opens. Make your own playlist in the Music tab and choose what plays at the start: the game's music, your playlist or nothing. You can also play the mp3 and m4a files on your phone at their original quality, or paste a YT Music link. A slider sets the volume of all music and sounds. Bass boost and Vocal clear are optional.
 
 ## 🆕 What's new in the Beta
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Picture pop-ups when you enter the game: a game mode, the weekly event and the CSU-GaMEE webpage |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | Your own playlist in the Music tab, which can play when the game opens |
+| **[Beta 386](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-386)** | Picture pop-ups when you enter the game: a game mode, the weekly event and the CSU-GaMEE webpage |
 | **[Beta 382](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-382)** | A motivation quote in the notification bar about every 3 hours while you are away |
 | **[Beta 379](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-379)** | The loading animation sits at the bottom of the loading screen |
 | **[Beta 376](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-376)** | Smarter players in MOBA matches, minion waves that towers need, and camps, Turtle and Lord that come and go |
