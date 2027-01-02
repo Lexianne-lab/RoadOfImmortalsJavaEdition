@@ -79,7 +79,7 @@ Four banners: **Balanghai**, **UAPL**, **FPS** and **Eternity**. Each has a feat
 - With at least one UR card, you can also use your own photo as your profile cover.
 - One pull costs 💎 300 and ten cost 💎 3,000. The 10th card is always SR or better.
 - **🎁 Free Scouts:** get 10 free Scouts every 5 hours. They add up without a limit and never run out. They count for the guarantees and missions, but not for weekly event points.
-- An SSR is guaranteed within 50 pulls.
+- Every scout has a **1%** chance of an SSR, and one is guaranteed within 50 pulls: about 2 or 3 in every 100 scouts.
 - **⭐ Wishlist:** pick one SSR and you are sure to get that player within 150 scouts. Free Scouts count.
 - A duplicate of any card below UR upgrades the first card you got: **+1 OVR and stats** up to OVR 105, or **OVR 120 for an SSR**, and **a star** up to ★5. Once a card is fully upgraded, duplicates pay diamonds.
 - **🏋️ Training:** tap a card in Club, choose Train and pay diamonds for +1 OVR and stats. A card has 5 levels and stops at OVR 104. Each player trains once a day, and your club 3 times a day.
