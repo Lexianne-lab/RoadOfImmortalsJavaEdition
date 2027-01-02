@@ -280,7 +280,8 @@ Hip-hop and rap by Shane Ivers and HoliznaRAPS play in a random order when the g
 
 | Version | Changes |
 |:--|:--|
-| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | The loading animation sits at the bottom of the loading screen |
+| **[Latest](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/latest)** | A motivation quote in the notification bar about every 3 hours while you are away |
+| **[Beta 379](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-379)** | The loading animation sits at the bottom of the loading screen |
 | **[Beta 376](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-376)** | Smarter players in MOBA matches, minion waves that towers need, and camps, Turtle and Lord that come and go |
 | **[Beta 372](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-372)** | A gunshot sound for each of the 14 FPS guns |
 | **[Beta 370](https://github.com/Lexianne-lab/RoadOfImmortalsJavaEdition/releases/tag/beta-370)** | A surprise 1,000,000 diamond event at a random moment each month |
