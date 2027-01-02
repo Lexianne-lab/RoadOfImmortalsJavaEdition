@@ -5,7 +5,13 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Motivation quotes
+## This version · Your own playlist
+
+- **Playlist:** make **your own playlist** in the Music tab. Tap **+** next to a song, from the **game's music** or the files on **your phone**.
+- **When the game starts:** choose what plays by itself: **Game music**, **My playlist** or **No music**.
+- **Tutorial:** **Kaldryx** shows you how the first time you open the Music tab. Tap **How it works** to see it again.
+
+## Beta 382 · Jan 2, 2027 · Motivation quotes
 
 - **Motivation quotes:** your phone now sends an **esports quote** about **every 3 hours** between 8 AM and 9 PM while you are away. There are **30** of them, and a tap opens **Play**.
 - **Your choice:** turn only the quotes off in **Help → Phone notifications**.
