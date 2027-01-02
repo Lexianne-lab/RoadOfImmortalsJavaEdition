@@ -5,7 +5,11 @@ The game shows this whole file on **Help → Patch Notes**, and the newest versi
 Before you add a change, look at the first heading. If `This version` is already published, rename it to its number and date, like the ones below it, and start a new `## This version · Short title` above it. Add one short line per change, starting with `- `, and put `**` around the words to highlight.
 Only the lines under the first heading become the release notes.
 
-## This version · Real MOBA matches
+## This version · Lower loading animation
+
+- **Loading screen:** the loading animation is now at the **bottom** of the screen, away from the tip.
+
+## Beta 376 · Jan 1, 2027 · Real MOBA matches
 
 - **Smarter players:** they **clear waves**, take camps, cover empty lanes, **recall** when their health is low and group up for the Turtle and the Lord. They no longer **freeze** on the map.
 - **Minion waves:** minions walk down every lane, fight each other and can be **slain**. A tower only falls while **minions** are in front of it.
